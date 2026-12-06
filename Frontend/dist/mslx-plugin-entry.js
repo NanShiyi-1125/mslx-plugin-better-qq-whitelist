@@ -1,4 +1,4 @@
-(function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode("@keyframes t-spin{0%{transform:rotate(0)}to{transform:rotate(360deg)}}.t-icon{display:inline-block;vertical-align:middle;width:1em;height:1em}.t-icon:before{font-family:unset}.t-icon-loading{animation:t-spin 1s linear infinite}.t-icon.t-size-s,i.t-size-s{font-size:14px}.t-icon.t-size-m,i.t-size-m{font-size:16px}.t-icon.t-size-l,i.t-size-l{font-size:18px}.smtp-dialog-content[data-v-d14b38ef]{width:100%}.visible[data-v-d14b38ef]{visibility:visible}.absolute[data-v-d14b38ef]{position:absolute}.grid[data-v-d14b38ef]{display:grid}.grid-cols-1[data-v-d14b38ef]{grid-template-columns:repeat(1,minmax(0,1fr))}.mt-0\\.5[data-v-d14b38ef]{margin-top:.125rem}.hidden[data-v-d14b38ef]{display:none}.w-full[data-v-d14b38ef]{width:100%}.flex[data-v-d14b38ef]{display:flex}.flex-1[data-v-d14b38ef]{flex:1 1 0%}.shrink-0[data-v-d14b38ef]{flex-shrink:0}.flex-col[data-v-d14b38ef]{flex-direction:column}.flex-wrap[data-v-d14b38ef]{flex-wrap:wrap}.cursor-pointer[data-v-d14b38ef]{cursor:pointer}.items-start[data-v-d14b38ef]{align-items:flex-start}.items-center[data-v-d14b38ef]{align-items:center}.justify-end[data-v-d14b38ef]{justify-content:flex-end}.justify-between[data-v-d14b38ef]{justify-content:space-between}.gap-1\\.5[data-v-d14b38ef]{gap:.375rem}.gap-2[data-v-d14b38ef]{gap:.5rem}.gap-2\\.5[data-v-d14b38ef]{gap:.625rem}.gap-3[data-v-d14b38ef]{gap:.75rem}.gap-4[data-v-d14b38ef]{gap:1rem}.break-all[data-v-d14b38ef]{word-break:break-all}.border[data-v-d14b38ef]{border-width:1px}.border-t[data-v-d14b38ef]{border-top-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-d14b38ef]{border-color:var(--td-component-border)}.border-blue-500\\/20[data-v-d14b38ef]{border-color:#3b82f633}.border-emerald-500\\/20[data-v-d14b38ef]{border-color:#10b98133}.border-rose-500\\/20[data-v-d14b38ef]{border-color:#f43f5e33}.rounded-lg[data-v-d14b38ef]{border-radius:.5rem}.rounded-xl[data-v-d14b38ef]{border-radius:.75rem}.bg-\\[var\\(--td-bg-color-container\\)\\][data-v-d14b38ef]{background-color:var(--td-bg-color-container)}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-d14b38ef]{background-color:var(--td-bg-color-secondarycontainer)}.bg-blue-500\\/10[data-v-d14b38ef]{background-color:#3b82f61a}.bg-emerald-500\\/10[data-v-d14b38ef]{background-color:#10b9811a}.bg-rose-500\\/10[data-v-d14b38ef]{background-color:#f43f5e1a}.p-2\\.5[data-v-d14b38ef]{padding:.625rem}.p-3[data-v-d14b38ef]{padding:.75rem}.p-3\\.5[data-v-d14b38ef]{padding:.875rem}.p-4[data-v-d14b38ef]{padding:1rem}.py-1[data-v-d14b38ef]{padding-top:.25rem;padding-bottom:.25rem}.pt-3[data-v-d14b38ef]{padding-top:.75rem}.text-\\[11px\\][data-v-d14b38ef]{font-size:11px}.text-xs[data-v-d14b38ef]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-blue-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.dark .dark\\:text-emerald-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(52 211 153 / var(--un-text-opacity))}.dark .dark\\:text-rose-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(251 113 133 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-d14b38ef]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-d14b38ef]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-d14b38ef]{color:var(--td-text-color-secondary)}.text-blue-500[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(5 150 105 / var(--un-text-opacity))}.text-rose-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(225 29 72 / var(--un-text-opacity))}.hover\\:text-\\[var\\(--td-text-color-primary\\)\\][data-v-d14b38ef]:hover{color:var(--td-text-color-primary)}.font-bold[data-v-d14b38ef]{font-weight:700}.font-medium[data-v-d14b38ef]{font-weight:500}.leading-relaxed[data-v-d14b38ef]{line-height:1.625}.outline[data-v-d14b38ef]{outline-style:solid}.transition-colors[data-v-d14b38ef]{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}@media(min-width:640px){.sm\\:col-span-2[data-v-d14b38ef]{grid-column:span 2/span 2}.sm\\:grid-cols-2[data-v-d14b38ef]{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\\:grid-cols-3[data-v-d14b38ef]{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\\:text-sm[data-v-d14b38ef]{font-size:.875rem;line-height:1.25rem}}.instance-whitelist-settings[data-v-4179605e]{width:100%}.grid[data-v-4179605e]{display:grid}.grid-cols-2[data-v-4179605e]{grid-template-columns:repeat(2,minmax(0,1fr))}.m-0[data-v-4179605e]{margin:0}.mx-auto[data-v-4179605e]{margin-left:auto;margin-right:auto}.mb-3[data-v-4179605e]{margin-bottom:.75rem}.mb-4[data-v-4179605e]{margin-bottom:1rem}.mb-5[data-v-4179605e]{margin-bottom:1.25rem}.mt-0\\.5[data-v-4179605e]{margin-top:.125rem}.mt-1[data-v-4179605e]{margin-top:.25rem}.mt-2[data-v-4179605e]{margin-top:.5rem}.mt-8[data-v-4179605e]{margin-top:2rem}.h-4[data-v-4179605e]{height:1rem}.min-w-\\[200px\\][data-v-4179605e]{min-width:200px}.w-1[data-v-4179605e]{width:.25rem}.w-48[data-v-4179605e]{width:12rem}.w-full[data-v-4179605e]{width:100%}.flex[data-v-4179605e]{display:flex}.flex-1[data-v-4179605e]{flex:1 1 0%}.shrink-0[data-v-4179605e]{flex-shrink:0}.flex-col[data-v-4179605e]{flex-direction:column}.select-all[data-v-4179605e]{-webkit-user-select:all;user-select:all}.select-none[data-v-4179605e]{-webkit-user-select:none;user-select:none}.items-start[data-v-4179605e]{align-items:flex-start}.items-center[data-v-4179605e]{align-items:center}.justify-end[data-v-4179605e]{justify-content:flex-end}.justify-between[data-v-4179605e]{justify-content:space-between}.gap-1[data-v-4179605e]{gap:.25rem}.gap-1\\.5[data-v-4179605e]{gap:.375rem}.gap-2[data-v-4179605e]{gap:.5rem}.gap-2\\.5[data-v-4179605e]{gap:.625rem}.gap-3[data-v-4179605e]{gap:.75rem}.overflow-x-auto[data-v-4179605e]{overflow-x:auto}.break-all[data-v-4179605e]{word-break:break-all}.border[data-v-4179605e]{border-width:1px}.border-b[data-v-4179605e]{border-bottom-width:1px}.border-t[data-v-4179605e]{border-top-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-4179605e]{border-color:var(--td-component-border)}.border-amber-500\\/20[data-v-4179605e]{border-color:#f59e0b33}.border-blue-500\\/20[data-v-4179605e]{border-color:#3b82f633}.rounded[data-v-4179605e]{border-radius:.25rem}.rounded-full[data-v-4179605e]{border-radius:9999px}.rounded-lg[data-v-4179605e]{border-radius:.5rem}.rounded-xl[data-v-4179605e]{border-radius:.75rem}.border-dashed[data-v-4179605e]{border-style:dashed}.bg-\\[var\\(--color-primary\\)\\][data-v-4179605e]{background-color:var(--color-primary)}.bg-\\[var\\(--td-bg-color-component\\)\\][data-v-4179605e]{background-color:var(--td-bg-color-component)}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-4179605e]{background-color:var(--td-bg-color-secondarycontainer)}.bg-amber-500\\/10[data-v-4179605e]{background-color:#f59e0b1a}.bg-blue-500\\/10[data-v-4179605e]{background-color:#3b82f61a}.hover\\:bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-4179605e]:hover{background-color:var(--td-bg-color-secondarycontainer)}.p-2[data-v-4179605e]{padding:.5rem}.p-2\\.5[data-v-4179605e]{padding:.625rem}.p-3[data-v-4179605e]{padding:.75rem}.p-3\\.5[data-v-4179605e]{padding:.875rem}.p-4[data-v-4179605e]{padding:1rem}.px-1[data-v-4179605e]{padding-left:.25rem;padding-right:.25rem}.py-0\\.5[data-v-4179605e]{padding-top:.125rem;padding-bottom:.125rem}.pb-2[data-v-4179605e]{padding-bottom:.5rem}.pb-8[data-v-4179605e]{padding-bottom:2rem}.pr-0[data-v-4179605e]{padding-right:0}.pt-1[data-v-4179605e]{padding-top:.25rem}.pt-4[data-v-4179605e]{padding-top:1rem}.text-\\[11px\\][data-v-4179605e]{font-size:11px}.text-base[data-v-4179605e]{font-size:1rem;line-height:1.5rem}.text-sm[data-v-4179605e]{font-size:.875rem;line-height:1.25rem}.text-xs[data-v-4179605e]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-amber-400[data-v-4179605e]{--un-text-opacity:1;color:rgb(251 191 36 / var(--un-text-opacity))}.dark .dark\\:text-blue-400[data-v-4179605e]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-4179605e]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-4179605e]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-4179605e]{color:var(--td-text-color-secondary)}.text-amber-500[data-v-4179605e]{--un-text-opacity:1;color:rgb(245 158 11 / var(--un-text-opacity))}.text-amber-600[data-v-4179605e]{--un-text-opacity:1;color:rgb(217 119 6 / var(--un-text-opacity))}.text-blue-500[data-v-4179605e]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-4179605e]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-500[data-v-4179605e]{--un-text-opacity:1;color:rgb(16 185 129 / var(--un-text-opacity))}.font-bold[data-v-4179605e]{font-weight:700}.font-medium[data-v-4179605e]{font-weight:500}.leading-relaxed[data-v-4179605e]{line-height:1.625}.leading-snug[data-v-4179605e]{line-height:1.375}.font-mono[data-v-4179605e]{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.outline[data-v-4179605e]{outline-style:solid}.transition-colors[data-v-4179605e]{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}@media(min-width:640px){.sm\\:flex-row[data-v-4179605e]{flex-direction:row}.sm\\:items-center[data-v-4179605e]{align-items:center}.sm\\:text-sm[data-v-4179605e]{font-size:.875rem;line-height:1.25rem}}@media(min-width:768px){.md\\:mb-0[data-v-4179605e]{margin-bottom:0}.md\\:w-\\[340px\\][data-v-4179605e]{width:340px}.md\\:flex-row[data-v-4179605e]{flex-direction:row}.md\\:items-start[data-v-4179605e]{align-items:flex-start}.md\\:p-4[data-v-4179605e]{padding:1rem}.md\\:pr-8[data-v-4179605e]{padding-right:2rem}}.public-whitelist-wrapper[data-v-61a9d351]{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif}.absolute[data-v-61a9d351]{position:absolute}.relative[data-v-61a9d351]{position:relative}.z-10[data-v-61a9d351]{z-index:10}.m-0[data-v-61a9d351]{margin:0}.mt-0\\.5[data-v-61a9d351]{margin-top:.125rem}.mt-1[data-v-61a9d351]{margin-top:.25rem}.mt-2[data-v-61a9d351]{margin-top:.5rem}.block[data-v-61a9d351]{display:block}.hidden[data-v-61a9d351]{display:none}.h-1\\.5[data-v-61a9d351]{height:.375rem}.h-10[data-v-61a9d351]{height:2.5rem}.h-11[data-v-61a9d351]{height:2.75rem}.h-12[data-v-61a9d351]{height:3rem}.h-16[data-v-61a9d351]{height:4rem}.h-full[data-v-61a9d351]{height:100%}.max-w-\\[200px\\][data-v-61a9d351]{max-width:200px}.max-w-lg[data-v-61a9d351]{max-width:32rem}.max-w-md[data-v-61a9d351]{max-width:28rem}.min-w-\\[110px\\][data-v-61a9d351]{min-width:110px}.w-1\\.5[data-v-61a9d351]{width:.375rem}.w-10[data-v-61a9d351]{width:2.5rem}.w-11[data-v-61a9d351]{width:2.75rem}.w-16[data-v-61a9d351]{width:4rem}.w-full[data-v-61a9d351]{width:100%}.flex[data-v-61a9d351]{display:flex}.flex-1[data-v-61a9d351]{flex:1 1 0%}.shrink-0[data-v-61a9d351]{flex-shrink:0}.flex-col[data-v-61a9d351]{flex-direction:column}@keyframes fade-in-61a9d351{0%{opacity:0}to{opacity:1}}@keyframes pulse-61a9d351{0%,to{opacity:1}50%{opacity:.5}}.animate-fade-in[data-v-61a9d351]{animation:fade-in-61a9d351 1s linear 1}.animate-pulse[data-v-61a9d351]{animation:pulse-61a9d351 2s cubic-bezier(.4,0,.6,1) infinite}.items-start[data-v-61a9d351]{align-items:flex-start}.items-center[data-v-61a9d351]{align-items:center}.justify-center[data-v-61a9d351]{justify-content:center}.justify-between[data-v-61a9d351]{justify-content:space-between}.gap-1\\.5[data-v-61a9d351]{gap:.375rem}.gap-2[data-v-61a9d351]{gap:.5rem}.gap-2\\.5[data-v-61a9d351]{gap:.625rem}.gap-3[data-v-61a9d351]{gap:.75rem}.gap-4[data-v-61a9d351]{gap:1rem}.gap-6[data-v-61a9d351]{gap:1.5rem}.overflow-hidden[data-v-61a9d351]{overflow:hidden}.truncate[data-v-61a9d351]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-words[data-v-61a9d351]{overflow-wrap:break-word}.border[data-v-61a9d351]{border-width:1px}.border-b[data-v-61a9d351]{border-bottom-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-61a9d351]{border-color:var(--td-component-border)}.border-blue-100[data-v-61a9d351]{--un-border-opacity:1;border-color:rgb(219 234 254 / var(--un-border-opacity))}.border-emerald-500\\/20[data-v-61a9d351]{border-color:#10b98133}.border-rose-500\\/20[data-v-61a9d351]{border-color:#f43f5e33}.border-slate-100[data-v-61a9d351]{--un-border-opacity:1;border-color:rgb(241 245 249 / var(--un-border-opacity))}.border-slate-200[data-v-61a9d351]{--un-border-opacity:1;border-color:rgb(226 232 240 / var(--un-border-opacity))}.border-slate-200\\/80[data-v-61a9d351]{border-color:#e2e8f0cc}.border-slate-500\\/20[data-v-61a9d351]{border-color:#64748b33}.dark .dark\\:border-slate-700[data-v-61a9d351]{--un-border-opacity:1;border-color:rgb(51 65 85 / var(--un-border-opacity))}.dark .dark\\:border-slate-700\\/60[data-v-61a9d351]{border-color:#33415599}.dark .dark\\:border-slate-700\\/80[data-v-61a9d351]{border-color:#334155cc}.dark .dark\\:border-slate-800\\/80[data-v-61a9d351]{border-color:#1e293bcc}.rounded-2xl[data-v-61a9d351]{border-radius:1rem}.rounded-3xl[data-v-61a9d351]{border-radius:1.5rem}.rounded-full[data-v-61a9d351]{border-radius:9999px}.rounded-lg[data-v-61a9d351]{border-radius:.5rem}.rounded-xl[data-v-61a9d351]{border-radius:.75rem}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-61a9d351]{background-color:var(--td-bg-color-secondarycontainer)}.bg-blue-50\\/60[data-v-61a9d351]{background-color:#eff6ff99}.bg-blue-600[data-v-61a9d351]{--un-bg-opacity:1;background-color:rgb(37 99 235 / var(--un-bg-opacity))}.bg-emerald-500[data-v-61a9d351]{--un-bg-opacity:1;background-color:rgb(16 185 129 / var(--un-bg-opacity))}.bg-emerald-500\\/10[data-v-61a9d351]{background-color:#10b9811a}.bg-rose-500\\/10[data-v-61a9d351]{background-color:#f43f5e1a}.bg-slate-100[data-v-61a9d351]{--un-bg-opacity:1;background-color:rgb(241 245 249 / var(--un-bg-opacity))}.bg-slate-400[data-v-61a9d351]{--un-bg-opacity:1;background-color:rgb(148 163 184 / var(--un-bg-opacity))}.bg-slate-500\\/10[data-v-61a9d351]{background-color:#64748b1a}.dark .dark\\:bg-slate-800[data-v-61a9d351]{--un-bg-opacity:1;background-color:rgb(30 41 59 / var(--un-bg-opacity))}.dark .dark\\:bg-slate-800\\/50[data-v-61a9d351]{background-color:#1e293b80}.object-cover[data-v-61a9d351]{object-fit:cover}.object-contain[data-v-61a9d351]{object-fit:contain}.p-0\\.5[data-v-61a9d351]{padding:.125rem}.p-3[data-v-61a9d351]{padding:.75rem}.p-4[data-v-61a9d351]{padding:1rem}.p-6[data-v-61a9d351]{padding:1.5rem}.p-8[data-v-61a9d351]{padding:2rem}.p\\[0\\][data-v-61a9d351]{padding:0}.px-2\\.5[data-v-61a9d351]{padding-left:.625rem;padding-right:.625rem}.py-1[data-v-61a9d351]{padding-top:.25rem;padding-bottom:.25rem}.pb-5[data-v-61a9d351]{padding-bottom:1.25rem}.pt-2[data-v-61a9d351]{padding-top:.5rem}.text-center[data-v-61a9d351]{text-align:center}.text-left[data-v-61a9d351]{text-align:left}.text-\\[11px\\][data-v-61a9d351]{font-size:11px}.text-lg[data-v-61a9d351]{font-size:1.125rem;line-height:1.75rem}.text-sm[data-v-61a9d351]{font-size:.875rem;line-height:1.25rem}.text-xl[data-v-61a9d351]{font-size:1.25rem;line-height:1.75rem}.text-xs[data-v-61a9d351]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-blue-400[data-v-61a9d351]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.dark .dark\\:text-emerald-400[data-v-61a9d351]{--un-text-opacity:1;color:rgb(52 211 153 / var(--un-text-opacity))}.dark .dark\\:text-rose-400[data-v-61a9d351]{--un-text-opacity:1;color:rgb(251 113 133 / var(--un-text-opacity))}.dark .dark\\:text-slate-300[data-v-61a9d351]{--un-text-opacity:1;color:rgb(203 213 225 / var(--un-text-opacity))}.dark .dark\\:text-slate-400[data-v-61a9d351],.text-slate-400[data-v-61a9d351]{--un-text-opacity:1;color:rgb(148 163 184 / var(--un-text-opacity))}.dark .dark\\:text-white[data-v-61a9d351],.text-white[data-v-61a9d351]{--un-text-opacity:1;color:rgb(255 255 255 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-61a9d351]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-61a9d351]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-61a9d351]{color:var(--td-text-color-secondary)}.text-amber-500[data-v-61a9d351]{--un-text-opacity:1;color:rgb(245 158 11 / var(--un-text-opacity))}.text-blue-500[data-v-61a9d351]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-61a9d351]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-500[data-v-61a9d351]{--un-text-opacity:1;color:rgb(16 185 129 / var(--un-text-opacity))}.text-emerald-600[data-v-61a9d351]{--un-text-opacity:1;color:rgb(5 150 105 / var(--un-text-opacity))}.text-rose-500[data-v-61a9d351]{--un-text-opacity:1;color:rgb(244 63 94 / var(--un-text-opacity))}.text-rose-600[data-v-61a9d351]{--un-text-opacity:1;color:rgb(225 29 72 / var(--un-text-opacity))}.text-slate-500[data-v-61a9d351]{--un-text-opacity:1;color:rgb(100 116 139 / var(--un-text-opacity))}.text-slate-600[data-v-61a9d351]{--un-text-opacity:1;color:rgb(71 85 105 / var(--un-text-opacity))}.text-slate-700[data-v-61a9d351]{--un-text-opacity:1;color:rgb(51 65 85 / var(--un-text-opacity))}.text-slate-900[data-v-61a9d351]{--un-text-opacity:1;color:rgb(15 23 42 / var(--un-text-opacity))}.font-bold[data-v-61a9d351]{font-weight:700}.font-medium[data-v-61a9d351]{font-weight:500}.font-normal[data-v-61a9d351]{font-weight:400}.font-semibold[data-v-61a9d351]{font-weight:600}.leading-relaxed[data-v-61a9d351]{line-height:1.625}.leading-tight[data-v-61a9d351]{line-height:1.25}.tracking-tight[data-v-61a9d351]{letter-spacing:-.025em}.tracking-wide[data-v-61a9d351]{letter-spacing:.025em}.font-mono[data-v-61a9d351]{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.shadow-2xl[data-v-61a9d351]{--un-shadow:var(--un-shadow-inset) 0 25px 50px -12px var(--un-shadow-color, rgb(0 0 0 / .25));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-blue-500\\/20[data-v-61a9d351]{--un-shadow-color:rgb(59 130 246 / .2)}.shadow-inner[data-v-61a9d351]{--un-shadow:inset 0 2px 4px 0 var(--un-shadow-color, rgb(0 0 0 / .05));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-md[data-v-61a9d351]{--un-shadow:var(--un-shadow-inset) 0 4px 6px -1px var(--un-shadow-color, rgb(0 0 0 / .1)),var(--un-shadow-inset) 0 2px 4px -2px var(--un-shadow-color, rgb(0 0 0 / .1));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-xl[data-v-61a9d351]{--un-shadow:var(--un-shadow-inset) 0 20px 25px -5px var(--un-shadow-color, rgb(0 0 0 / .1)),var(--un-shadow-inset) 0 8px 10px -6px var(--un-shadow-color, rgb(0 0 0 / .1));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.outline[data-v-61a9d351]{outline-style:solid}.backdrop-blur-xl[data-v-61a9d351]{--un-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--un-backdrop-blur) var(--un-backdrop-brightness) var(--un-backdrop-contrast) var(--un-backdrop-grayscale) var(--un-backdrop-hue-rotate) var(--un-backdrop-invert) var(--un-backdrop-opacity) var(--un-backdrop-saturate) var(--un-backdrop-sepia);backdrop-filter:var(--un-backdrop-blur) var(--un-backdrop-brightness) var(--un-backdrop-contrast) var(--un-backdrop-grayscale) var(--un-backdrop-hue-rotate) var(--un-backdrop-invert) var(--un-backdrop-opacity) var(--un-backdrop-saturate) var(--un-backdrop-sepia)}@media(min-width:640px){.sm\\:p-6[data-v-61a9d351]{padding:1.5rem}.sm\\:p-8[data-v-61a9d351]{padding:2rem}.sm\\:text-sm[data-v-61a9d351]{font-size:.875rem;line-height:1.25rem}.sm\\:text-xl[data-v-61a9d351]{font-size:1.25rem;line-height:1.75rem}}")),document.head.appendChild(a)}}catch(t){console.error("vite-plugin-css-injected-by-js",t)}})();
+(function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode("@keyframes t-spin{0%{transform:rotate(0)}to{transform:rotate(360deg)}}.t-icon{display:inline-block;vertical-align:middle;width:1em;height:1em}.t-icon:before{font-family:unset}.t-icon-loading{animation:t-spin 1s linear infinite}.t-icon.t-size-s,i.t-size-s{font-size:14px}.t-icon.t-size-m,i.t-size-m{font-size:16px}.t-icon.t-size-l,i.t-size-l{font-size:18px}.smtp-dialog-content[data-v-d14b38ef]{width:100%}.visible[data-v-d14b38ef]{visibility:visible}.absolute[data-v-d14b38ef]{position:absolute}.grid[data-v-d14b38ef]{display:grid}.grid-cols-1[data-v-d14b38ef]{grid-template-columns:repeat(1,minmax(0,1fr))}.mt-0\\.5[data-v-d14b38ef]{margin-top:.125rem}.hidden[data-v-d14b38ef]{display:none}.w-full[data-v-d14b38ef]{width:100%}.flex[data-v-d14b38ef]{display:flex}.flex-1[data-v-d14b38ef]{flex:1 1 0%}.shrink-0[data-v-d14b38ef]{flex-shrink:0}.flex-col[data-v-d14b38ef]{flex-direction:column}.flex-wrap[data-v-d14b38ef]{flex-wrap:wrap}.cursor-pointer[data-v-d14b38ef]{cursor:pointer}.items-start[data-v-d14b38ef]{align-items:flex-start}.items-center[data-v-d14b38ef]{align-items:center}.justify-end[data-v-d14b38ef]{justify-content:flex-end}.justify-between[data-v-d14b38ef]{justify-content:space-between}.gap-1\\.5[data-v-d14b38ef]{gap:.375rem}.gap-2[data-v-d14b38ef]{gap:.5rem}.gap-2\\.5[data-v-d14b38ef]{gap:.625rem}.gap-3[data-v-d14b38ef]{gap:.75rem}.gap-4[data-v-d14b38ef]{gap:1rem}.break-all[data-v-d14b38ef]{word-break:break-all}.border[data-v-d14b38ef]{border-width:1px}.border-t[data-v-d14b38ef]{border-top-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-d14b38ef]{border-color:var(--td-component-border)}.border-blue-500\\/20[data-v-d14b38ef]{border-color:#3b82f633}.border-emerald-500\\/20[data-v-d14b38ef]{border-color:#10b98133}.border-rose-500\\/20[data-v-d14b38ef]{border-color:#f43f5e33}.rounded-lg[data-v-d14b38ef]{border-radius:.5rem}.rounded-xl[data-v-d14b38ef]{border-radius:.75rem}.bg-\\[var\\(--td-bg-color-container\\)\\][data-v-d14b38ef]{background-color:var(--td-bg-color-container)}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-d14b38ef]{background-color:var(--td-bg-color-secondarycontainer)}.bg-blue-500\\/10[data-v-d14b38ef]{background-color:#3b82f61a}.bg-emerald-500\\/10[data-v-d14b38ef]{background-color:#10b9811a}.bg-rose-500\\/10[data-v-d14b38ef]{background-color:#f43f5e1a}.p-2\\.5[data-v-d14b38ef]{padding:.625rem}.p-3[data-v-d14b38ef]{padding:.75rem}.p-3\\.5[data-v-d14b38ef]{padding:.875rem}.p-4[data-v-d14b38ef]{padding:1rem}.py-1[data-v-d14b38ef]{padding-top:.25rem;padding-bottom:.25rem}.pt-3[data-v-d14b38ef]{padding-top:.75rem}.text-\\[11px\\][data-v-d14b38ef]{font-size:11px}.text-xs[data-v-d14b38ef]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-blue-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.dark .dark\\:text-emerald-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(52 211 153 / var(--un-text-opacity))}.dark .dark\\:text-rose-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(251 113 133 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-d14b38ef]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-d14b38ef]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-d14b38ef]{color:var(--td-text-color-secondary)}.text-blue-500[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(5 150 105 / var(--un-text-opacity))}.text-rose-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(225 29 72 / var(--un-text-opacity))}.hover\\:text-\\[var\\(--td-text-color-primary\\)\\][data-v-d14b38ef]:hover{color:var(--td-text-color-primary)}.font-bold[data-v-d14b38ef]{font-weight:700}.font-medium[data-v-d14b38ef]{font-weight:500}.leading-relaxed[data-v-d14b38ef]{line-height:1.625}.outline[data-v-d14b38ef]{outline-style:solid}.transition-colors[data-v-d14b38ef]{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}@media(min-width:640px){.sm\\:col-span-2[data-v-d14b38ef]{grid-column:span 2/span 2}.sm\\:grid-cols-2[data-v-d14b38ef]{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\\:grid-cols-3[data-v-d14b38ef]{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\\:text-sm[data-v-d14b38ef]{font-size:.875rem;line-height:1.25rem}}.instance-whitelist-settings[data-v-4179605e]{width:100%}.grid[data-v-4179605e]{display:grid}.grid-cols-2[data-v-4179605e]{grid-template-columns:repeat(2,minmax(0,1fr))}.m-0[data-v-4179605e]{margin:0}.mx-auto[data-v-4179605e]{margin-left:auto;margin-right:auto}.mb-3[data-v-4179605e]{margin-bottom:.75rem}.mb-4[data-v-4179605e]{margin-bottom:1rem}.mb-5[data-v-4179605e]{margin-bottom:1.25rem}.mt-0\\.5[data-v-4179605e]{margin-top:.125rem}.mt-1[data-v-4179605e]{margin-top:.25rem}.mt-2[data-v-4179605e]{margin-top:.5rem}.mt-8[data-v-4179605e]{margin-top:2rem}.h-4[data-v-4179605e]{height:1rem}.min-w-\\[200px\\][data-v-4179605e]{min-width:200px}.w-1[data-v-4179605e]{width:.25rem}.w-48[data-v-4179605e]{width:12rem}.w-full[data-v-4179605e]{width:100%}.flex[data-v-4179605e]{display:flex}.flex-1[data-v-4179605e]{flex:1 1 0%}.shrink-0[data-v-4179605e]{flex-shrink:0}.flex-col[data-v-4179605e]{flex-direction:column}.select-all[data-v-4179605e]{-webkit-user-select:all;user-select:all}.select-none[data-v-4179605e]{-webkit-user-select:none;user-select:none}.items-start[data-v-4179605e]{align-items:flex-start}.items-center[data-v-4179605e]{align-items:center}.justify-end[data-v-4179605e]{justify-content:flex-end}.justify-between[data-v-4179605e]{justify-content:space-between}.gap-1[data-v-4179605e]{gap:.25rem}.gap-1\\.5[data-v-4179605e]{gap:.375rem}.gap-2[data-v-4179605e]{gap:.5rem}.gap-2\\.5[data-v-4179605e]{gap:.625rem}.gap-3[data-v-4179605e]{gap:.75rem}.overflow-x-auto[data-v-4179605e]{overflow-x:auto}.break-all[data-v-4179605e]{word-break:break-all}.border[data-v-4179605e]{border-width:1px}.border-b[data-v-4179605e]{border-bottom-width:1px}.border-t[data-v-4179605e]{border-top-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-4179605e]{border-color:var(--td-component-border)}.border-amber-500\\/20[data-v-4179605e]{border-color:#f59e0b33}.border-blue-500\\/20[data-v-4179605e]{border-color:#3b82f633}.rounded[data-v-4179605e]{border-radius:.25rem}.rounded-full[data-v-4179605e]{border-radius:9999px}.rounded-lg[data-v-4179605e]{border-radius:.5rem}.rounded-xl[data-v-4179605e]{border-radius:.75rem}.border-dashed[data-v-4179605e]{border-style:dashed}.bg-\\[var\\(--color-primary\\)\\][data-v-4179605e]{background-color:var(--color-primary)}.bg-\\[var\\(--td-bg-color-component\\)\\][data-v-4179605e]{background-color:var(--td-bg-color-component)}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-4179605e]{background-color:var(--td-bg-color-secondarycontainer)}.bg-amber-500\\/10[data-v-4179605e]{background-color:#f59e0b1a}.bg-blue-500\\/10[data-v-4179605e]{background-color:#3b82f61a}.hover\\:bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-4179605e]:hover{background-color:var(--td-bg-color-secondarycontainer)}.p-2[data-v-4179605e]{padding:.5rem}.p-2\\.5[data-v-4179605e]{padding:.625rem}.p-3[data-v-4179605e]{padding:.75rem}.p-3\\.5[data-v-4179605e]{padding:.875rem}.p-4[data-v-4179605e]{padding:1rem}.px-1[data-v-4179605e]{padding-left:.25rem;padding-right:.25rem}.py-0\\.5[data-v-4179605e]{padding-top:.125rem;padding-bottom:.125rem}.pb-2[data-v-4179605e]{padding-bottom:.5rem}.pb-8[data-v-4179605e]{padding-bottom:2rem}.pr-0[data-v-4179605e]{padding-right:0}.pt-1[data-v-4179605e]{padding-top:.25rem}.pt-4[data-v-4179605e]{padding-top:1rem}.text-\\[11px\\][data-v-4179605e]{font-size:11px}.text-base[data-v-4179605e]{font-size:1rem;line-height:1.5rem}.text-sm[data-v-4179605e]{font-size:.875rem;line-height:1.25rem}.text-xs[data-v-4179605e]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-amber-400[data-v-4179605e]{--un-text-opacity:1;color:rgb(251 191 36 / var(--un-text-opacity))}.dark .dark\\:text-blue-400[data-v-4179605e]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-4179605e]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-4179605e]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-4179605e]{color:var(--td-text-color-secondary)}.text-amber-500[data-v-4179605e]{--un-text-opacity:1;color:rgb(245 158 11 / var(--un-text-opacity))}.text-amber-600[data-v-4179605e]{--un-text-opacity:1;color:rgb(217 119 6 / var(--un-text-opacity))}.text-blue-500[data-v-4179605e]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-4179605e]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-500[data-v-4179605e]{--un-text-opacity:1;color:rgb(16 185 129 / var(--un-text-opacity))}.font-bold[data-v-4179605e]{font-weight:700}.font-medium[data-v-4179605e]{font-weight:500}.leading-relaxed[data-v-4179605e]{line-height:1.625}.leading-snug[data-v-4179605e]{line-height:1.375}.font-mono[data-v-4179605e]{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.outline[data-v-4179605e]{outline-style:solid}.transition-colors[data-v-4179605e]{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}@media(min-width:640px){.sm\\:flex-row[data-v-4179605e]{flex-direction:row}.sm\\:items-center[data-v-4179605e]{align-items:center}.sm\\:text-sm[data-v-4179605e]{font-size:.875rem;line-height:1.25rem}}@media(min-width:768px){.md\\:mb-0[data-v-4179605e]{margin-bottom:0}.md\\:w-\\[340px\\][data-v-4179605e]{width:340px}.md\\:flex-row[data-v-4179605e]{flex-direction:row}.md\\:items-start[data-v-4179605e]{align-items:flex-start}.md\\:p-4[data-v-4179605e]{padding:1rem}.md\\:pr-8[data-v-4179605e]{padding-right:2rem}}.public-whitelist-wrapper[data-v-3b41de0b]{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif}.absolute[data-v-3b41de0b]{position:absolute}.relative[data-v-3b41de0b]{position:relative}.z-10[data-v-3b41de0b]{z-index:10}.m-0[data-v-3b41de0b]{margin:0}.mt-0\\.5[data-v-3b41de0b]{margin-top:.125rem}.mt-1[data-v-3b41de0b]{margin-top:.25rem}.mt-2[data-v-3b41de0b]{margin-top:.5rem}.block[data-v-3b41de0b]{display:block}.hidden[data-v-3b41de0b]{display:none}.h-1\\.5[data-v-3b41de0b]{height:.375rem}.h-10[data-v-3b41de0b]{height:2.5rem}.h-11[data-v-3b41de0b]{height:2.75rem}.h-12[data-v-3b41de0b]{height:3rem}.h-16[data-v-3b41de0b]{height:4rem}.h-full[data-v-3b41de0b]{height:100%}.max-w-\\[200px\\][data-v-3b41de0b]{max-width:200px}.max-w-lg[data-v-3b41de0b]{max-width:32rem}.max-w-md[data-v-3b41de0b]{max-width:28rem}.min-w-\\[110px\\][data-v-3b41de0b]{min-width:110px}.w-1\\.5[data-v-3b41de0b]{width:.375rem}.w-10[data-v-3b41de0b]{width:2.5rem}.w-11[data-v-3b41de0b]{width:2.75rem}.w-16[data-v-3b41de0b]{width:4rem}.w-full[data-v-3b41de0b]{width:100%}.flex[data-v-3b41de0b]{display:flex}.flex-1[data-v-3b41de0b]{flex:1 1 0%}.shrink-0[data-v-3b41de0b]{flex-shrink:0}.flex-col[data-v-3b41de0b]{flex-direction:column}@keyframes fade-in-3b41de0b{0%{opacity:0}to{opacity:1}}@keyframes pulse-3b41de0b{0%,to{opacity:1}50%{opacity:.5}}.animate-fade-in[data-v-3b41de0b]{animation:fade-in-3b41de0b 1s linear 1}.animate-pulse[data-v-3b41de0b]{animation:pulse-3b41de0b 2s cubic-bezier(.4,0,.6,1) infinite}.items-start[data-v-3b41de0b]{align-items:flex-start}.items-center[data-v-3b41de0b]{align-items:center}.justify-center[data-v-3b41de0b]{justify-content:center}.justify-between[data-v-3b41de0b]{justify-content:space-between}.gap-1\\.5[data-v-3b41de0b]{gap:.375rem}.gap-2[data-v-3b41de0b]{gap:.5rem}.gap-2\\.5[data-v-3b41de0b]{gap:.625rem}.gap-3[data-v-3b41de0b]{gap:.75rem}.gap-4[data-v-3b41de0b]{gap:1rem}.gap-6[data-v-3b41de0b]{gap:1.5rem}.overflow-hidden[data-v-3b41de0b]{overflow:hidden}.truncate[data-v-3b41de0b]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-words[data-v-3b41de0b]{overflow-wrap:break-word}.border[data-v-3b41de0b]{border-width:1px}.border-b[data-v-3b41de0b]{border-bottom-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-3b41de0b]{border-color:var(--td-component-border)}.border-blue-100[data-v-3b41de0b]{--un-border-opacity:1;border-color:rgb(219 234 254 / var(--un-border-opacity))}.border-emerald-500\\/20[data-v-3b41de0b]{border-color:#10b98133}.border-rose-500\\/20[data-v-3b41de0b]{border-color:#f43f5e33}.border-slate-100[data-v-3b41de0b]{--un-border-opacity:1;border-color:rgb(241 245 249 / var(--un-border-opacity))}.border-slate-200[data-v-3b41de0b]{--un-border-opacity:1;border-color:rgb(226 232 240 / var(--un-border-opacity))}.border-slate-200\\/80[data-v-3b41de0b]{border-color:#e2e8f0cc}.border-slate-500\\/20[data-v-3b41de0b]{border-color:#64748b33}.dark .dark\\:border-slate-700[data-v-3b41de0b]{--un-border-opacity:1;border-color:rgb(51 65 85 / var(--un-border-opacity))}.dark .dark\\:border-slate-700\\/60[data-v-3b41de0b]{border-color:#33415599}.dark .dark\\:border-slate-700\\/80[data-v-3b41de0b]{border-color:#334155cc}.dark .dark\\:border-slate-800\\/80[data-v-3b41de0b]{border-color:#1e293bcc}.rounded-2xl[data-v-3b41de0b]{border-radius:1rem}.rounded-3xl[data-v-3b41de0b]{border-radius:1.5rem}.rounded-full[data-v-3b41de0b]{border-radius:9999px}.rounded-lg[data-v-3b41de0b]{border-radius:.5rem}.rounded-xl[data-v-3b41de0b]{border-radius:.75rem}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-3b41de0b]{background-color:var(--td-bg-color-secondarycontainer)}.bg-blue-50\\/60[data-v-3b41de0b]{background-color:#eff6ff99}.bg-blue-600[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(37 99 235 / var(--un-bg-opacity))}.bg-emerald-500[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(16 185 129 / var(--un-bg-opacity))}.bg-emerald-500\\/10[data-v-3b41de0b]{background-color:#10b9811a}.bg-rose-500\\/10[data-v-3b41de0b]{background-color:#f43f5e1a}.bg-slate-100[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(241 245 249 / var(--un-bg-opacity))}.bg-slate-400[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(148 163 184 / var(--un-bg-opacity))}.bg-slate-500\\/10[data-v-3b41de0b]{background-color:#64748b1a}.dark .dark\\:bg-slate-800[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(30 41 59 / var(--un-bg-opacity))}.dark .dark\\:bg-slate-800\\/50[data-v-3b41de0b]{background-color:#1e293b80}.object-cover[data-v-3b41de0b]{object-fit:cover}.object-contain[data-v-3b41de0b]{object-fit:contain}.p-0\\.5[data-v-3b41de0b]{padding:.125rem}.p-3[data-v-3b41de0b]{padding:.75rem}.p-4[data-v-3b41de0b]{padding:1rem}.p-6[data-v-3b41de0b]{padding:1.5rem}.p-8[data-v-3b41de0b]{padding:2rem}.p\\[0\\][data-v-3b41de0b]{padding:0}.px-2\\.5[data-v-3b41de0b]{padding-left:.625rem;padding-right:.625rem}.py-1[data-v-3b41de0b]{padding-top:.25rem;padding-bottom:.25rem}.pb-5[data-v-3b41de0b]{padding-bottom:1.25rem}.pt-2[data-v-3b41de0b]{padding-top:.5rem}.text-center[data-v-3b41de0b]{text-align:center}.text-left[data-v-3b41de0b]{text-align:left}.text-\\[11px\\][data-v-3b41de0b]{font-size:11px}.text-lg[data-v-3b41de0b]{font-size:1.125rem;line-height:1.75rem}.text-sm[data-v-3b41de0b]{font-size:.875rem;line-height:1.25rem}.text-xl[data-v-3b41de0b]{font-size:1.25rem;line-height:1.75rem}.text-xs[data-v-3b41de0b]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-blue-400[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.dark .dark\\:text-emerald-400[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(52 211 153 / var(--un-text-opacity))}.dark .dark\\:text-rose-400[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(251 113 133 / var(--un-text-opacity))}.dark .dark\\:text-slate-300[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(203 213 225 / var(--un-text-opacity))}.dark .dark\\:text-slate-400[data-v-3b41de0b],.text-slate-400[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(148 163 184 / var(--un-text-opacity))}.dark .dark\\:text-white[data-v-3b41de0b],.text-white[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(255 255 255 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-3b41de0b]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-3b41de0b]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-3b41de0b]{color:var(--td-text-color-secondary)}.text-amber-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(245 158 11 / var(--un-text-opacity))}.text-blue-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(16 185 129 / var(--un-text-opacity))}.text-emerald-600[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(5 150 105 / var(--un-text-opacity))}.text-rose-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(244 63 94 / var(--un-text-opacity))}.text-rose-600[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(225 29 72 / var(--un-text-opacity))}.text-slate-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(100 116 139 / var(--un-text-opacity))}.text-slate-600[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(71 85 105 / var(--un-text-opacity))}.text-slate-700[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(51 65 85 / var(--un-text-opacity))}.text-slate-900[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(15 23 42 / var(--un-text-opacity))}.font-bold[data-v-3b41de0b]{font-weight:700}.font-medium[data-v-3b41de0b]{font-weight:500}.font-normal[data-v-3b41de0b]{font-weight:400}.font-semibold[data-v-3b41de0b]{font-weight:600}.leading-relaxed[data-v-3b41de0b]{line-height:1.625}.leading-tight[data-v-3b41de0b]{line-height:1.25}.tracking-tight[data-v-3b41de0b]{letter-spacing:-.025em}.tracking-wide[data-v-3b41de0b]{letter-spacing:.025em}.font-mono[data-v-3b41de0b]{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.shadow-2xl[data-v-3b41de0b]{--un-shadow:var(--un-shadow-inset) 0 25px 50px -12px var(--un-shadow-color, rgb(0 0 0 / .25));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-blue-500\\/20[data-v-3b41de0b]{--un-shadow-color:rgb(59 130 246 / .2)}.shadow-inner[data-v-3b41de0b]{--un-shadow:inset 0 2px 4px 0 var(--un-shadow-color, rgb(0 0 0 / .05));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-md[data-v-3b41de0b]{--un-shadow:var(--un-shadow-inset) 0 4px 6px -1px var(--un-shadow-color, rgb(0 0 0 / .1)),var(--un-shadow-inset) 0 2px 4px -2px var(--un-shadow-color, rgb(0 0 0 / .1));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-xl[data-v-3b41de0b]{--un-shadow:var(--un-shadow-inset) 0 20px 25px -5px var(--un-shadow-color, rgb(0 0 0 / .1)),var(--un-shadow-inset) 0 8px 10px -6px var(--un-shadow-color, rgb(0 0 0 / .1));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.outline[data-v-3b41de0b]{outline-style:solid}.backdrop-blur-xl[data-v-3b41de0b]{--un-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--un-backdrop-blur) var(--un-backdrop-brightness) var(--un-backdrop-contrast) var(--un-backdrop-grayscale) var(--un-backdrop-hue-rotate) var(--un-backdrop-invert) var(--un-backdrop-opacity) var(--un-backdrop-saturate) var(--un-backdrop-sepia);backdrop-filter:var(--un-backdrop-blur) var(--un-backdrop-brightness) var(--un-backdrop-contrast) var(--un-backdrop-grayscale) var(--un-backdrop-hue-rotate) var(--un-backdrop-invert) var(--un-backdrop-opacity) var(--un-backdrop-saturate) var(--un-backdrop-sepia)}@media(min-width:640px){.sm\\:p-6[data-v-3b41de0b]{padding:1.5rem}.sm\\:p-8[data-v-3b41de0b]{padding:2rem}.sm\\:text-sm[data-v-3b41de0b]{font-size:.875rem;line-height:1.25rem}.sm\\:text-xl[data-v-3b41de0b]{font-size:1.25rem;line-height:1.75rem}}")),document.head.appendChild(a)}}catch(e){console.error("vite-plugin-css-injected-by-js",e)}})();
 function Ge(t) {
   return t && t.__esModule && Object.prototype.hasOwnProperty.call(t, "default") ? t.default : t;
 }
@@ -11,27 +11,27 @@ function Je() {
   return te || (te = 1, H = TDesign), H;
 }
 var O = Je();
-function D(t) {
+function q(t) {
   "@babel/helpers - typeof";
-  return D = typeof Symbol == "function" && typeof Symbol.iterator == "symbol" ? function(o) {
+  return q = typeof Symbol == "function" && typeof Symbol.iterator == "symbol" ? function(o) {
     return typeof o;
   } : function(o) {
     return o && typeof Symbol == "function" && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o;
-  }, D(t);
+  }, q(t);
 }
 function et(t, o) {
-  if (D(t) != "object" || !t) return t;
+  if (q(t) != "object" || !t) return t;
   var r = t[Symbol.toPrimitive];
   if (r !== void 0) {
     var l = r.call(t, o);
-    if (D(l) != "object") return l;
+    if (q(l) != "object") return l;
     throw new TypeError("@@toPrimitive must return a primitive value.");
   }
   return (o === "string" ? String : Number)(t);
 }
 function tt(t) {
   var o = et(t, "string");
-  return D(o) == "symbol" ? o : o + "";
+  return q(o) == "symbol" ? o : o + "";
 }
 function E(t, o, r) {
   return (o = tt(o)) in t ? Object.defineProperty(t, o, {
@@ -72,17 +72,17 @@ var oe = (t) => {
     return l[1] === "Url" ? "url(#".concat(n, ")") : n;
   }
   return o[r];
-}, De = (t, o) => {
+}, qe = (t, o) => {
   var r = {};
   if (t.attrs)
     for (var [l, n] of Object.entries(t.attrs))
       typeof n == "string" && n.startsWith("props.") ? r[oe(l)] = rt(n, o) : r[oe(l)] = n;
   t.tag === "svg" && (r.class = o.class, r.style = o.style, r.onClick = o.onClick);
-  var d = t.children ? t.children.map((f) => De(f, o)) : [];
+  var d = t.children ? t.children.map((f) => qe(f, o)) : [];
   return e.h(t.tag, r, d);
 }, I = (t, o) => {
   var r = "t-icon-".concat(o.iconId, "-instance-").concat(o.overlapMaskInstanceId);
-  return De(t, le(le({}, o), {}, {
+  return qe(t, le(le({}, o), {}, {
     overlapMaskPrefix: r
   }));
 }, lt = "t", ot = {
@@ -241,7 +241,7 @@ var nt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -250,7 +250,7 @@ var nt = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-browse-off", b.value]), V = e.computed(() => ne(ne({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-browse-off", b.value]), V = e.computed(() => ne(ne({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -262,7 +262,7 @@ var nt = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -448,7 +448,7 @@ var it = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -457,7 +457,7 @@ var it = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-browse", b.value]), V = e.computed(() => ie(ie({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-browse", b.value]), V = e.computed(() => ie(ie({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -469,7 +469,7 @@ var it = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -538,7 +538,7 @@ var ct = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -547,7 +547,7 @@ var ct = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-check-circle-filled", b.value]), V = e.computed(() => de(de({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-check-circle-filled", b.value]), V = e.computed(() => de(de({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -559,7 +559,7 @@ var ct = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -698,7 +698,7 @@ var ut = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -707,7 +707,7 @@ var ut = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-check-circle", b.value]), V = e.computed(() => me(me({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-check-circle", b.value]), V = e.computed(() => me(me({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -719,7 +719,7 @@ var ut = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -788,7 +788,7 @@ var ft = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -797,7 +797,7 @@ var ft = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-error-circle-filled", b.value]), V = e.computed(() => ve(ve({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-error-circle-filled", b.value]), V = e.computed(() => ve(ve({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -809,7 +809,7 @@ var ft = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -948,7 +948,7 @@ var Ct = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -957,7 +957,7 @@ var Ct = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-info-circle", b.value]), V = e.computed(() => pe(pe({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-info-circle", b.value]), V = e.computed(() => pe(pe({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -969,7 +969,7 @@ var Ct = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -1047,7 +1047,7 @@ var pt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -1056,7 +1056,7 @@ var pt = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-link", b.value]), V = e.computed(() => ke(ke({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-link", b.value]), V = e.computed(() => ke(ke({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -1068,7 +1068,7 @@ var pt = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -1216,7 +1216,7 @@ var kt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -1225,7 +1225,7 @@ var kt = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-lock-on", b.value]), V = e.computed(() => he(he({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-lock-on", b.value]), V = e.computed(() => he(he({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -1237,7 +1237,7 @@ var kt = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -1404,7 +1404,7 @@ var yt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -1413,7 +1413,7 @@ var yt = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-mail", b.value]), V = e.computed(() => be(be({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-mail", b.value]), V = e.computed(() => be(be({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -1425,7 +1425,7 @@ var yt = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -1503,7 +1503,7 @@ var ht = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -1512,7 +1512,7 @@ var ht = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-refresh", b.value]), V = e.computed(() => Ve(Ve({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-refresh", b.value]), V = e.computed(() => Ve(Ve({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -1524,7 +1524,7 @@ var ht = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -1695,7 +1695,7 @@ var bt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -1704,7 +1704,7 @@ var bt = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-search", b.value]), V = e.computed(() => Oe(Oe({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-search", b.value]), V = e.computed(() => Oe(Oe({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -1716,7 +1716,7 @@ var bt = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -1861,7 +1861,7 @@ var Vt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -1870,7 +1870,7 @@ var Vt = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-secured", b.value]), V = e.computed(() => _e(_e({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-secured", b.value]), V = e.computed(() => _e(_e({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -1882,7 +1882,7 @@ var Vt = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -2004,7 +2004,7 @@ var Ot = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -2013,7 +2013,7 @@ var Ot = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-send", b.value]), V = e.computed(() => Ie(Ie({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-send", b.value]), V = e.computed(() => Ie(Ie({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -2025,7 +2025,7 @@ var Ot = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -2166,7 +2166,7 @@ var _t = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -2175,7 +2175,7 @@ var _t = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-server", b.value]), V = e.computed(() => Ae(Ae({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-server", b.value]), V = e.computed(() => Ae(Ae({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -2187,7 +2187,7 @@ var _t = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -2367,7 +2367,7 @@ var Et = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -2376,7 +2376,7 @@ var Et = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-setting", b.value]), V = e.computed(() => Me(Me({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-setting", b.value]), V = e.computed(() => Me(Me({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -2388,7 +2388,7 @@ var Et = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -2518,7 +2518,7 @@ var jt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -2527,7 +2527,7 @@ var jt = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-user-add", b.value]), V = e.computed(() => Le(Le({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-user-add", b.value]), V = e.computed(() => Le(Le({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -2539,7 +2539,7 @@ var jt = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -2680,7 +2680,7 @@ var Pt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, f = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), v = f.replace(/[^a-zA-Z0-9_]/g, ""), s = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), i = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), k = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), x = e.computed(() => {
@@ -2689,7 +2689,7 @@ var Pt = {
     }), m = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: b,
       style: y
-    } = j(i), h = e.computed(() => ["t-icon", "t-icon-user", b.value]), V = e.computed(() => Ue(Ue({
+    } = j(s), h = e.computed(() => ["t-icon", "t-icon-user", b.value]), V = e.computed(() => Ue(Ue({
       fill: "none"
     }, y.value), n.style)), u = e.computed(() => ({
       class: h.value,
@@ -2701,7 +2701,7 @@ var Pt = {
         });
       },
       strokeColor1: g.value,
-      strokeColor2: s.value,
+      strokeColor2: i.value,
       fillColor1: k.value,
       fillColor2: x.value,
       strokeWidth: t.strokeWidth || 2,
@@ -2733,13 +2733,13 @@ async function zt(t = A) {
     url: `${P}/smtp-config`
   });
 }
-async function qt(t, o = A) {
+async function Dt(t, o = A) {
   return await o.post({
     url: `${P}/smtp-config`,
     data: t
   });
 }
-async function Dt(t, o, r = A) {
+async function qt(t, o, r = A) {
   return (await r.post({
     url: `${P}/test-smtp`,
     data: {
@@ -2790,7 +2790,7 @@ const Kt = /* @__PURE__ */ e.defineComponent({
   __name: "SmtpSettingsDialog",
   emits: ["saved"],
   setup(t, { expose: o, emit: r }) {
-    const l = e.ref(!1), n = e.ref(!1), d = e.ref(!1), f = e.ref(!1), v = e.ref(!1), i = e.ref({
+    const l = e.ref(!1), n = e.ref(!1), d = e.ref(!1), f = e.ref(!1), v = e.ref(!1), s = e.ref({
       host: "smtp.qq.com",
       port: 465,
       enableSsl: !0,
@@ -2801,12 +2801,12 @@ const Kt = /* @__PURE__ */ e.defineComponent({
       hasPassword: !1,
       subjectTemplate: "【{server_name}】白名单申请验证码",
       customHtmlTemplate: ""
-    }), g = e.ref(""), s = e.ref(null), k = r, m = window.MSLX_NodeContext?.use?.()?.request;
+    }), g = e.ref(""), i = e.ref(null), k = r, m = window.MSLX_NodeContext?.use?.()?.request;
     o({ open: async () => {
-      l.value = !0, s.value = null, n.value = !0;
+      l.value = !0, i.value = null, n.value = !0;
       try {
         const u = await zt(m);
-        u && (i.value = {
+        u && (s.value = {
           host: u.host || "smtp.qq.com",
           port: u.port || 465,
           enableSsl: u.enableSsl ?? !0,
@@ -2825,50 +2825,50 @@ const Kt = /* @__PURE__ */ e.defineComponent({
       }
     } });
     const y = (u) => {
-      u === "qq" ? (i.value.host = "smtp.qq.com", i.value.port = 465, i.value.enableSsl = !0, O.MessagePlugin.success("已填入 QQ 邮箱 SMTP 标准参数（端口 465 SSL）")) : u === "163" ? (i.value.host = "smtp.163.com", i.value.port = 465, i.value.enableSsl = !0, O.MessagePlugin.success("已填入 163 网易邮箱 SMTP 标准参数（端口 465 SSL）")) : u === "outlook" && (i.value.host = "smtp.office365.com", i.value.port = 587, i.value.enableSsl = !0, O.MessagePlugin.success("已填入 Outlook / Microsoft 365 标准参数（端口 587 STARTTLS）"));
+      u === "qq" ? (s.value.host = "smtp.qq.com", s.value.port = 465, s.value.enableSsl = !0, O.MessagePlugin.success("已填入 QQ 邮箱 SMTP 标准参数（端口 465 SSL）")) : u === "163" ? (s.value.host = "smtp.163.com", s.value.port = 465, s.value.enableSsl = !0, O.MessagePlugin.success("已填入 163 网易邮箱 SMTP 标准参数（端口 465 SSL）")) : u === "outlook" && (s.value.host = "smtp.office365.com", s.value.port = 587, s.value.enableSsl = !0, O.MessagePlugin.success("已填入 Outlook / Microsoft 365 标准参数（端口 587 STARTTLS）"));
     }, h = async () => {
       const u = g.value.trim();
       if (!u || !u.includes("@")) {
         O.MessagePlugin.warning("请输入有效的测试收件邮箱地址");
         return;
       }
-      f.value = !0, s.value = null;
+      f.value = !0, i.value = null;
       try {
-        const a = await Dt(
+        const a = await qt(
           u,
           {
-            host: i.value.host,
-            port: i.value.port,
-            enableSsl: i.value.enableSsl,
-            fromEmail: i.value.fromEmail,
-            fromName: i.value.fromName,
-            username: i.value.username,
-            password: i.value.password
+            host: s.value.host,
+            port: s.value.port,
+            enableSsl: s.value.enableSsl,
+            fromEmail: s.value.fromEmail,
+            fromName: s.value.fromName,
+            username: s.value.username,
+            password: s.value.password
           },
           m
         );
-        s.value = { success: !0, message: a }, O.MessagePlugin.success("测试邮件发送成功，请查收收件箱");
+        i.value = { success: !0, message: a }, O.MessagePlugin.success("测试邮件发送成功，请查收收件箱");
       } catch (a) {
-        s.value = { success: !1, message: a?.message || "测试连接失败" }, O.MessagePlugin.error(a?.message || "测试邮件发送失败");
+        i.value = { success: !1, message: a?.message || "测试连接失败" }, O.MessagePlugin.error(a?.message || "测试邮件发送失败");
       } finally {
         f.value = !1;
       }
     }, V = async () => {
-      if (!i.value.host.trim()) {
+      if (!s.value.host.trim()) {
         O.MessagePlugin.warning("请输入 SMTP 服务器地址");
         return;
       }
-      if (!i.value.fromEmail.trim()) {
+      if (!s.value.fromEmail.trim()) {
         O.MessagePlugin.warning("请输入发件人邮箱地址");
         return;
       }
-      if (!i.value.hasPassword && !i.value.password?.trim()) {
+      if (!s.value.hasPassword && !s.value.password?.trim()) {
         O.MessagePlugin.warning("请输入发信认证密码或授权码");
         return;
       }
       d.value = !0;
       try {
-        await qt(i.value, m), O.MessagePlugin.success("发信策略已成功保存"), l.value = !1, k("saved");
+        await Dt(s.value, m), O.MessagePlugin.success("发信策略已成功保存"), l.value = !1, k("saved");
       } catch (u) {
         O.MessagePlugin.error(u?.message || "保存发信策略失败");
       } finally {
@@ -2948,8 +2948,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                     e.createElementVNode("div", { class: "sm:col-span-2 flex flex-col gap-1.5" }, [
                       e.createElementVNode("label", { class: "text-xs font-medium text-[var(--td-text-color-secondary)]" }, "SMTP 服务器地址"),
                       e.createVNode(M, {
-                        modelValue: i.value.host,
-                        "onUpdate:modelValue": a[3] || (a[3] = (N) => i.value.host = N),
+                        modelValue: s.value.host,
+                        "onUpdate:modelValue": a[3] || (a[3] = (N) => s.value.host = N),
                         placeholder: "例如 smtp.qq.com",
                         clearable: ""
                       }, {
@@ -2962,8 +2962,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                     e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
                       e.createElementVNode("label", { class: "text-xs font-medium text-[var(--td-text-color-secondary)]" }, "端口号"),
                       e.createVNode(W, {
-                        modelValue: i.value.port,
-                        "onUpdate:modelValue": a[4] || (a[4] = (N) => i.value.port = N),
+                        modelValue: s.value.port,
+                        "onUpdate:modelValue": a[4] || (a[4] = (N) => s.value.port = N),
                         min: 1,
                         max: 65535,
                         theme: "column",
@@ -2977,16 +2977,16 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                       e.createElementVNode("div", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "465 端口请开启 SSL；587 端口走 STARTTLS")
                     ]),
                     e.createVNode(_, {
-                      modelValue: i.value.enableSsl,
-                      "onUpdate:modelValue": a[5] || (a[5] = (N) => i.value.enableSsl = N)
+                      modelValue: s.value.enableSsl,
+                      "onUpdate:modelValue": a[5] || (a[5] = (N) => s.value.enableSsl = N)
                     }, null, 8, ["modelValue"])
                   ]),
                   e.createElementVNode("div", { class: "grid grid-cols-1 sm:grid-cols-2 gap-3" }, [
                     e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
                       e.createElementVNode("label", { class: "text-xs font-medium text-[var(--td-text-color-secondary)]" }, "发件人邮箱"),
                       e.createVNode(M, {
-                        modelValue: i.value.fromEmail,
-                        "onUpdate:modelValue": a[6] || (a[6] = (N) => i.value.fromEmail = N),
+                        modelValue: s.value.fromEmail,
+                        "onUpdate:modelValue": a[6] || (a[6] = (N) => s.value.fromEmail = N),
                         placeholder: "例如 bot@qq.com",
                         name: "smtp_from_email_field",
                         autocomplete: "off",
@@ -3001,8 +3001,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                     e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
                       e.createElementVNode("label", { class: "text-xs font-medium text-[var(--td-text-color-secondary)]" }, "发件人显示名称"),
                       e.createVNode(M, {
-                        modelValue: i.value.fromName,
-                        "onUpdate:modelValue": a[7] || (a[7] = (N) => i.value.fromName = N),
+                        modelValue: s.value.fromName,
+                        "onUpdate:modelValue": a[7] || (a[7] = (N) => s.value.fromName = N),
                         placeholder: "例如 MSLX 白名单助手",
                         name: "smtp_from_name_field",
                         autocomplete: "off",
@@ -3014,8 +3014,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                     e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
                       e.createElementVNode("label", { class: "text-xs font-medium text-[var(--td-text-color-secondary)]" }, "认证账号 (Username)"),
                       e.createVNode(M, {
-                        modelValue: i.value.username,
-                        "onUpdate:modelValue": a[8] || (a[8] = (N) => i.value.username = N),
+                        modelValue: s.value.username,
+                        "onUpdate:modelValue": a[8] || (a[8] = (N) => s.value.username = N),
                         placeholder: "留空默认同发件人邮箱",
                         name: "smtp_auth_user_field",
                         autocomplete: "off",
@@ -3027,10 +3027,10 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                     e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
                       e.createElementVNode("label", { class: "text-xs font-medium text-[var(--td-text-color-secondary)]" }, "认证密码 / 邮箱授权码"),
                       e.createVNode(M, {
-                        modelValue: i.value.password,
-                        "onUpdate:modelValue": a[10] || (a[10] = (N) => i.value.password = N),
+                        modelValue: s.value.password,
+                        "onUpdate:modelValue": a[10] || (a[10] = (N) => s.value.password = N),
                         type: v.value ? "text" : "password",
-                        placeholder: i.value.hasPassword ? "已配置授权码，留空保持不变" : "请输入授权码",
+                        placeholder: s.value.hasPassword ? "已配置授权码，留空保持不变" : "请输入授权码",
                         name: "smtp_auth_token_field",
                         autocomplete: "new-password",
                         autocapitalize: "off",
@@ -3056,8 +3056,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                   e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
                     e.createElementVNode("label", { class: "text-xs font-medium text-[var(--td-text-color-secondary)]" }, "邮件主题模板"),
                     e.createVNode(M, {
-                      modelValue: i.value.subjectTemplate,
-                      "onUpdate:modelValue": a[11] || (a[11] = (N) => i.value.subjectTemplate = N),
+                      modelValue: s.value.subjectTemplate,
+                      "onUpdate:modelValue": a[11] || (a[11] = (N) => s.value.subjectTemplate = N),
                       placeholder: "支持占位符 {server_name}",
                       clearable: ""
                     }, null, 8, ["modelValue"])
@@ -3090,18 +3090,18 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                       _: 1
                     }, 8, ["loading"])
                   ]),
-                  s.value ? (e.openBlock(), e.createElementBlock("div", {
+                  i.value ? (e.openBlock(), e.createElementBlock("div", {
                     key: 0,
                     class: e.normalizeClass([
                       "p-2.5 rounded-lg text-xs leading-relaxed flex items-start gap-2",
-                      s.value.success ? "bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400" : "bg-rose-500/10 border border-rose-500/20 text-rose-600 dark:text-rose-400"
+                      i.value.success ? "bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400" : "bg-rose-500/10 border border-rose-500/20 text-rose-600 dark:text-rose-400"
                     ])
                   }, [
-                    s.value.success ? (e.openBlock(), e.createBlock(e.unref(mt), {
+                    i.value.success ? (e.openBlock(), e.createBlock(e.unref(mt), {
                       key: 0,
                       class: "shrink-0 mt-0.5"
                     })) : e.createCommentVNode("", !0),
-                    e.createElementVNode("div", { class: "break-all" }, e.toDisplayString(s.value.message), 1)
+                    e.createElementVNode("div", { class: "break-all" }, e.toDisplayString(i.value.message), 1)
                   ], 2)) : e.createCommentVNode("", !0)
                 ]),
                 e.createElementVNode("div", { class: "pt-3 flex items-center justify-end gap-2 border-t border-[var(--td-component-border)]" }, [
@@ -3148,7 +3148,7 @@ const Kt = /* @__PURE__ */ e.defineComponent({
   },
   emits: ["success", "saved"],
   setup(t, { emit: o }) {
-    const r = t, l = o, n = e.computed(() => r.serverId || r.instanceId || 0), d = window.MSLX_NodeContext?.use?.(), f = d?.request, v = e.ref(!1), i = e.ref(!1), g = e.ref(null), s = e.ref({
+    const r = t, l = o, n = e.computed(() => r.serverId || r.instanceId || 0), d = window.MSLX_NodeContext?.use?.(), f = d?.request, v = e.ref(!1), s = e.ref(!1), g = e.ref(null), i = e.ref({
       serverId: 0,
       enabled: !1,
       slug: "",
@@ -3177,7 +3177,7 @@ const Kt = /* @__PURE__ */ e.defineComponent({
       }
       return typeof window < "u" ? window.location.origin : "";
     }), h = e.computed(() => {
-      const C = s.value.slug.trim() || `server-${n.value}`;
+      const C = i.value.slug.trim() || `server-${n.value}`;
       return `${y.value}/public/whitelist/${C}`;
     }), V = e.computed(() => {
       const C = m.value.trim().toLowerCase();
@@ -3189,7 +3189,7 @@ const Kt = /* @__PURE__ */ e.defineComponent({
         v.value = !0;
         try {
           const C = await Wt(n.value, f);
-          C && (s.value = {
+          C && (i.value = {
             serverId: n.value,
             enabled: C.enabled ?? !1,
             slug: C.slug || `server-${n.value}`,
@@ -3243,7 +3243,7 @@ const Kt = /* @__PURE__ */ e.defineComponent({
     }, W = () => {
       g.value?.open();
     }, _ = () => {
-      s.value.isSmtpConfigured = !0;
+      i.value.isSmtpConfigured = !0;
     }, S = async (C) => {
       try {
         await Zt(n.value, C.id, f), O.MessagePlugin.success(`已撤销玩家 ${C.playerName} 的白名单`), await a();
@@ -3264,34 +3264,34 @@ const Kt = /* @__PURE__ */ e.defineComponent({
       } catch (p) {
         O.MessagePlugin.error(p?.message || "驳回失败");
       }
-    }, q = async () => {
+    }, D = async () => {
       if (!n.value) return;
-      const C = s.value.slug.trim();
+      const C = i.value.slug.trim();
       if (!/^[a-zA-Z0-9_-]{1,32}$/.test(C)) {
         O.MessagePlugin.warning("路径别名仅支持 1-32 位英文字母、数字、下划线及短横线");
         return;
       }
-      i.value = !0;
+      s.value = !0;
       try {
         await Ut(
           n.value,
           {
-            ...s.value,
+            ...i.value,
             slug: C,
-            title: s.value.title.trim(),
-            notice: s.value.notice.trim(),
-            commandTemplate: s.value.commandTemplate.trim(),
-            onlineCommandTemplate: s.value.onlineCommandTemplate.trim(),
-            offlineCommandTemplate: s.value.offlineCommandTemplate.trim(),
-            reviewEmail: s.value.reviewEmail.trim(),
-            allowedNameRegex: s.value.allowedNameRegex.trim()
+            title: i.value.title.trim(),
+            notice: i.value.notice.trim(),
+            commandTemplate: i.value.commandTemplate.trim(),
+            onlineCommandTemplate: i.value.onlineCommandTemplate.trim(),
+            offlineCommandTemplate: i.value.offlineCommandTemplate.trim(),
+            reviewEmail: i.value.reviewEmail.trim(),
+            allowedNameRegex: i.value.allowedNameRegex.trim()
           },
           f
         ), O.MessagePlugin.success("白名单设置已成功保存"), l("success"), l("saved");
       } catch (p) {
         O.MessagePlugin.error(p?.message || "保存设置失败");
       } finally {
-        i.value = !1;
+        s.value = !1;
       }
     }, T = [
       { colKey: "qq", title: "QQ 号", width: 120 },
@@ -3307,7 +3307,7 @@ const Kt = /* @__PURE__ */ e.defineComponent({
       return e.openBlock(), e.createElementBlock("div", { class: "instance-whitelist-settings flex flex-col mx-auto w-full pb-8 text-xs sm:text-sm text-[var(--td-text-color-primary)]" }, [
         e.createVNode(Xe, { loading: v.value }, {
           default: e.withCtx(() => [
-            s.value.isSmtpConfigured ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
+            i.value.isSmtpConfigured ? e.createCommentVNode("", !0) : (e.openBlock(), e.createElementBlock("div", {
               key: 0,
               class: "mb-5 p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-xs text-amber-600 dark:text-amber-400 flex flex-col sm:flex-row sm:items-center justify-between gap-3 leading-relaxed"
             }, [
@@ -3341,8 +3341,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex items-center justify-end" }, [
                 e.createVNode(Re, {
-                  modelValue: s.value.enabled,
-                  "onUpdate:modelValue": p[0] || (p[0] = (w) => s.value.enabled = w),
+                  modelValue: i.value.enabled,
+                  "onUpdate:modelValue": p[0] || (p[0] = (w) => i.value.enabled = w),
                   size: "large"
                 }, null, 8, ["modelValue"])
               ])
@@ -3354,8 +3354,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0" }, [
                 e.createVNode(z, {
-                  modelValue: s.value.title,
-                  "onUpdate:modelValue": p[1] || (p[1] = (w) => s.value.title = w),
+                  modelValue: i.value.title,
+                  "onUpdate:modelValue": p[1] || (p[1] = (w) => i.value.title = w),
                   placeholder: "留空默认使用实例名称",
                   clearable: ""
                 }, null, 8, ["modelValue"])
@@ -3368,8 +3368,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex flex-col gap-2" }, [
                 e.createVNode(z, {
-                  modelValue: s.value.slug,
-                  "onUpdate:modelValue": p[2] || (p[2] = (w) => s.value.slug = w),
+                  modelValue: i.value.slug,
+                  "onUpdate:modelValue": p[2] || (p[2] = (w) => i.value.slug = w),
                   placeholder: "例如 survival",
                   clearable: ""
                 }, {
@@ -3431,8 +3431,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0" }, [
                 e.createVNode(He, {
-                  modelValue: s.value.notice,
-                  "onUpdate:modelValue": p[3] || (p[3] = (w) => s.value.notice = w),
+                  modelValue: i.value.notice,
+                  "onUpdate:modelValue": p[3] || (p[3] = (w) => i.value.notice = w),
                   autosize: { minRows: 2, maxRows: 4 },
                   placeholder: "请输入申请须知说明"
                 }, null, 8, ["modelValue"])
@@ -3449,8 +3449,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex flex-col gap-2" }, [
                 e.createVNode(Qe, {
-                  modelValue: s.value.executionMode,
-                  "onUpdate:modelValue": p[4] || (p[4] = (w) => s.value.executionMode = w)
+                  modelValue: i.value.executionMode,
+                  "onUpdate:modelValue": p[4] || (p[4] = (w) => i.value.executionMode = w)
                 }, {
                   default: e.withCtx(() => [
                     e.createVNode(B, {
@@ -3469,15 +3469,15 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                   _: 1
                 }, 8, ["modelValue"]),
                 e.createElementVNode("div", { class: "p-2.5 rounded-lg bg-[var(--td-bg-color-secondarycontainer)] border border-[var(--td-component-border)] text-xs text-[var(--td-text-color-secondary)] leading-relaxed" }, [
-                  s.value.executionMode === 1 ? (e.openBlock(), e.createElementBlock(e.Fragment, { key: 0 }, [
+                  i.value.executionMode === 1 ? (e.openBlock(), e.createElementBlock(e.Fragment, { key: 0 }, [
                     e.createElementVNode("span", { class: "font-medium text-[var(--td-text-color-primary)]" }, "配置文件模式 (推荐)："),
                     e.createTextVNode(" 服务器在线时通过控制台执行指令；离线时直接写入 "),
                     e.createElementVNode("code", { class: "px-1 py-0.5 rounded bg-[var(--td-bg-color-component)] font-mono text-[11px]" }, "whitelist.json"),
                     e.createTextVNode("，支持离线 UUIDv3 与正版 Mojang API 精准映射。 ")
-                  ], 64)) : s.value.executionMode === 2 ? (e.openBlock(), e.createElementBlock(e.Fragment, { key: 1 }, [
+                  ], 64)) : i.value.executionMode === 2 ? (e.openBlock(), e.createElementBlock(e.Fragment, { key: 1 }, [
                     e.createElementVNode("span", { class: "font-medium text-[var(--td-text-color-primary)]" }, "仅在线模式："),
                     e.createTextVNode(" 仅在服务器处于运行状态时接受申请；关机或维护时公共申请页面将直接提示暂停申请。 ")
-                  ], 64)) : s.value.executionMode === 3 ? (e.openBlock(), e.createElementBlock(e.Fragment, { key: 2 }, [
+                  ], 64)) : i.value.executionMode === 3 ? (e.openBlock(), e.createElementBlock(e.Fragment, { key: 2 }, [
                     e.createElementVNode("span", { class: "font-medium text-[var(--td-text-color-primary)]" }, "开启后填充重放模式："),
                     e.createTextVNode(" 离线期间申请的白名单将写入安全队列暂存；等待下一次启动就绪后由后台自动批量执行加入指令。 ")
                   ], 64)) : e.createCommentVNode("", !0)
@@ -3493,8 +3493,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("div", { class: "flex flex-col gap-1" }, [
                   e.createElementVNode("span", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "正版账号指令模板"),
                   e.createVNode(z, {
-                    modelValue: s.value.onlineCommandTemplate,
-                    "onUpdate:modelValue": p[5] || (p[5] = (w) => s.value.onlineCommandTemplate = w),
+                    modelValue: i.value.onlineCommandTemplate,
+                    "onUpdate:modelValue": p[5] || (p[5] = (w) => i.value.onlineCommandTemplate = w),
                     placeholder: "whitelist add {username}",
                     clearable: ""
                   }, null, 8, ["modelValue"])
@@ -3502,8 +3502,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("div", { class: "flex flex-col gap-1" }, [
                   e.createElementVNode("span", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "离线账号指令模板"),
                   e.createVNode(z, {
-                    modelValue: s.value.offlineCommandTemplate,
-                    "onUpdate:modelValue": p[6] || (p[6] = (w) => s.value.offlineCommandTemplate = w),
+                    modelValue: i.value.offlineCommandTemplate,
+                    "onUpdate:modelValue": p[6] || (p[6] = (w) => i.value.offlineCommandTemplate = w),
                     placeholder: "whitelist add {username}",
                     clearable: ""
                   }, null, 8, ["modelValue"])
@@ -3517,8 +3517,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0" }, [
                 e.createVNode(z, {
-                  modelValue: s.value.reviewEmail,
-                  "onUpdate:modelValue": p[7] || (p[7] = (w) => s.value.reviewEmail = w),
+                  modelValue: i.value.reviewEmail,
+                  "onUpdate:modelValue": p[7] || (p[7] = (w) => i.value.reviewEmail = w),
                   placeholder: "admin@example.com",
                   clearable: ""
                 }, null, 8, ["modelValue"])
@@ -3533,8 +3533,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("div", { class: "flex flex-col gap-1" }, [
                   e.createElementVNode("span", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "单 QQ 绑定上限"),
                   e.createVNode(Y, {
-                    modelValue: s.value.maxAccountsPerQq,
-                    "onUpdate:modelValue": p[8] || (p[8] = (w) => s.value.maxAccountsPerQq = w),
+                    modelValue: i.value.maxAccountsPerQq,
+                    "onUpdate:modelValue": p[8] || (p[8] = (w) => i.value.maxAccountsPerQq = w),
                     min: 1,
                     max: 10,
                     theme: "column",
@@ -3544,8 +3544,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("div", { class: "flex flex-col gap-1" }, [
                   e.createElementVNode("span", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "验证码有效期 (分)"),
                   e.createVNode(Y, {
-                    modelValue: s.value.codeExpireMinutes,
-                    "onUpdate:modelValue": p[9] || (p[9] = (w) => s.value.codeExpireMinutes = w),
+                    modelValue: i.value.codeExpireMinutes,
+                    "onUpdate:modelValue": p[9] || (p[9] = (w) => i.value.codeExpireMinutes = w),
                     min: 1,
                     max: 60,
                     theme: "column",
@@ -3583,7 +3583,7 @@ const Kt = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("div", null, [
                   e.createElementVNode("div", { class: "font-medium text-xs sm:text-sm" }, [
                     e.createTextVNode(" 发件通道状态： "),
-                    s.value.isSmtpConfigured ? (e.openBlock(), e.createElementBlock("span", {
+                    i.value.isSmtpConfigured ? (e.openBlock(), e.createElementBlock("span", {
                       key: 0,
                       class: "text-emerald-500 font-bold"
                     }, "已配置就绪")) : (e.openBlock(), e.createElementBlock("span", {
@@ -3796,8 +3796,8 @@ const Kt = /* @__PURE__ */ e.defineComponent({
               }),
               e.createVNode($, {
                 theme: "primary",
-                loading: i.value,
-                onClick: q
+                loading: s.value,
+                onClick: D
               }, {
                 default: e.withCtx(() => [
                   e.createTextVNode(" 保存设置 ")
@@ -3817,16 +3817,16 @@ const Kt = /* @__PURE__ */ e.defineComponent({
     };
   }
 }), Yt = /* @__PURE__ */ G(Gt, [["__scopeId", "data-v-4179605e"]]);
-var F, qe;
+var F, De;
 function Jt() {
-  return qe || (qe = 1, F = VueRouter), F;
+  return De || (De = 1, F = VueRouter), F;
 }
 var er = Jt();
 const tr = /* @__PURE__ */ e.defineComponent({
   __name: "PublicWhitelistPage",
   setup(t) {
-    const o = er.useRoute(), r = e.ref(!0), l = e.ref(null), n = e.ref(""), d = e.ref(""), f = e.ref(""), v = e.ref(""), i = e.ref("online"), g = e.ref(0);
-    let s = null;
+    const o = er.useRoute(), r = e.ref(!0), l = e.ref(null), n = e.ref(""), d = e.ref(""), f = e.ref(""), v = e.ref(""), s = e.ref(""), g = e.ref(0);
+    let i = null;
     const k = e.ref(!1), x = e.ref(!1), m = e.ref(null), b = e.ref(!1), y = e.ref(!1), h = e.computed(() => {
       const _ = o.params.slug;
       return Array.isArray(_) ? _[0] || "" : _ || "";
@@ -3835,7 +3835,7 @@ const tr = /* @__PURE__ */ e.defineComponent({
       return _ ? `验证码邮件将发送至 ${_}@qq.com` : "请输入您的常用 QQ 号码";
     }), u = e.computed(() => {
       const _ = v.value.trim();
-      return !_ || _.length < 3 || i.value === "offline" ? "" : `https://mc-heads.net/avatar/${encodeURIComponent(_)}/64`;
+      return !_ || _.length < 3 || s.value !== "online" ? "" : `https://mc-heads.net/avatar/${encodeURIComponent(_)}/64`;
     });
     e.watch(
       () => v.value,
@@ -3876,8 +3876,8 @@ const tr = /* @__PURE__ */ e.defineComponent({
             serverId: l.value?.serverId,
             qq: _
           });
-          O.MessagePlugin.success(S || "验证码已发送至 QQ 邮箱"), g.value = 60, s && clearInterval(s), s = setInterval(() => {
-            g.value--, g.value <= 0 && clearInterval(s);
+          O.MessagePlugin.success(S || "验证码已发送至 QQ 邮箱"), g.value = 60, i && clearInterval(i), i = setInterval(() => {
+            g.value--, g.value <= 0 && clearInterval(i);
           }, 1e3);
         } catch (S) {
           O.MessagePlugin.error(S?.message || "发送验证码失败");
@@ -3899,6 +3899,10 @@ const tr = /* @__PURE__ */ e.defineComponent({
         O.MessagePlugin.warning("请输入 Minecraft 游戏角色名");
         return;
       }
+      if (!s.value) {
+        O.MessagePlugin.warning("请先选择账号类型：正版账号或离线账号");
+        return;
+      }
       if (l.value?.allowedNameRegex && !new RegExp(l.value.allowedNameRegex).test(L)) {
         O.MessagePlugin.warning("游戏角色名不符合规范（仅限 3-16 位字母、数字及下划线）");
         return;
@@ -3911,7 +3915,7 @@ const tr = /* @__PURE__ */ e.defineComponent({
           qq: _,
           code: S,
           username: L,
-          accountType: i.value
+          accountType: s.value
         });
         m.value = N, O.MessagePlugin.success(N.message || "白名单申请成功");
       } catch (N) {
@@ -3923,7 +3927,7 @@ const tr = /* @__PURE__ */ e.defineComponent({
       m.value = null, f.value = "", v.value = "";
     };
     return (_, S) => {
-      const L = e.resolveComponent("t-loading"), N = e.resolveComponent("t-button"), q = e.resolveComponent("t-input"), T = e.resolveComponent("t-radio-button"), C = e.resolveComponent("t-radio-group");
+      const L = e.resolveComponent("t-loading"), N = e.resolveComponent("t-button"), D = e.resolveComponent("t-input"), T = e.resolveComponent("t-radio-button"), C = e.resolveComponent("t-radio-group");
       return e.openBlock(), e.createElementBlock("div", { class: "public-whitelist-wrapper flex-1 w-full flex flex-col items-center justify-center p-4 sm:p-6" }, [
         r.value ? (e.openBlock(), e.createElementBlock("div", {
           key: 0,
@@ -3963,7 +3967,7 @@ const tr = /* @__PURE__ */ e.defineComponent({
             ]),
             e.createElementVNode("div", { class: "flex items-center justify-between" }, [
               e.createElementVNode("span", { class: "text-[var(--td-text-color-placeholder)]" }, "账号类型:"),
-              e.createElementVNode("span", { class: "font-medium text-[var(--td-text-color-primary)]" }, e.toDisplayString(i.value === "online" ? "正版账号" : "离线账号"), 1)
+              e.createElementVNode("span", { class: "font-medium text-[var(--td-text-color-primary)]" }, e.toDisplayString(s.value === "online" ? "正版账号" : "离线账号"), 1)
             ]),
             e.createElementVNode("div", { class: "flex items-center justify-between" }, [
               e.createElementVNode("span", { class: "text-[var(--td-text-color-placeholder)]" }, "绑定 QQ:"),
@@ -4077,7 +4081,7 @@ const tr = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("span", { class: "text-[11px] font-normal text-slate-400" }, e.toDisplayString(V.value), 1)
               ]),
               e.createElementVNode("div", { class: "flex items-center gap-2" }, [
-                e.createVNode(q, {
+                e.createVNode(D, {
                   modelValue: d.value,
                   "onUpdate:modelValue": S[1] || (S[1] = (p) => d.value = p),
                   placeholder: "请输入您的 5-10 位 QQ 号",
@@ -4113,7 +4117,7 @@ const tr = /* @__PURE__ */ e.defineComponent({
             ]),
             e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
               e.createElementVNode("label", { class: "text-xs font-semibold text-slate-700 dark:text-slate-300" }, " 6 位邮箱验证码 "),
-              e.createVNode(q, {
+              e.createVNode(D, {
                 modelValue: f.value,
                 "onUpdate:modelValue": S[2] || (S[2] = (p) => f.value = p),
                 placeholder: "请输入 QQ 邮箱收到的 6 位验证码",
@@ -4135,8 +4139,8 @@ const tr = /* @__PURE__ */ e.defineComponent({
             e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
               e.createElementVNode("label", { class: "text-xs font-semibold text-slate-700 dark:text-slate-300" }, " 账号类型 "),
               e.createVNode(C, {
-                modelValue: i.value,
-                "onUpdate:modelValue": S[3] || (S[3] = (p) => i.value = p),
+                modelValue: s.value,
+                "onUpdate:modelValue": S[3] || (S[3] = (p) => s.value = p),
                 variant: "default-filled",
                 size: "large"
               }, {
@@ -4156,12 +4160,12 @@ const tr = /* @__PURE__ */ e.defineComponent({
                 ]),
                 _: 1
               }, 8, ["modelValue"]),
-              e.createElementVNode("p", { class: "text-[11px] leading-relaxed text-slate-400 m-0" }, e.toDisplayString(i.value === "online" ? "将通过 Mojang 官方档案核对并写入正版 UUID，请填写正版账号的游戏 ID。" : "将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。"), 1)
+              e.createElementVNode("p", { class: "text-[11px] leading-relaxed text-slate-400 m-0" }, e.toDisplayString(s.value === "online" ? "将通过 Mojang 官方档案核对并写入正版 UUID，请填写正版账号的游戏 ID。" : s.value === "offline" ? "将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。" : "请先确认自己使用的是正版账号还是离线账号，两种类型的 UUID 不同，选错会进不了服务器。"), 1)
             ]),
             e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
               e.createElementVNode("label", { class: "text-xs font-semibold text-slate-700 dark:text-slate-300" }, " Minecraft 游戏角色名 (Game ID) "),
               e.createElementVNode("div", { class: "flex items-center gap-3" }, [
-                e.createVNode(q, {
+                e.createVNode(D, {
                   modelValue: v.value,
                   "onUpdate:modelValue": S[4] || (S[4] = (p) => v.value = p),
                   placeholder: "例如 Steve / Alex",
@@ -4197,6 +4201,7 @@ const tr = /* @__PURE__ */ e.defineComponent({
                 block: "",
                 size: "large",
                 theme: "primary",
+                disabled: !s.value,
                 loading: x.value,
                 onClick: M,
                 class: "h-12 text-sm font-semibold tracking-wide"
@@ -4208,14 +4213,14 @@ const tr = /* @__PURE__ */ e.defineComponent({
                   e.createTextVNode(" 提交申请并加入白名单 ")
                 ]),
                 _: 1
-              }, 8, ["loading"])
+              }, 8, ["disabled", "loading"])
             ])
           ])
         ]))
       ]);
     };
   }
-}), Z = /* @__PURE__ */ G(tr, [["__scopeId", "data-v-61a9d351"]]), rr = {
+}), Z = /* @__PURE__ */ G(tr, [["__scopeId", "data-v-3b41de0b"]]), rr = {
   name: "MSLX.Plugin.QqWhitelist",
   version: "1.0.0",
   // 免登录独立全屏公开页面路由 (使用官方专属公共布局 PLUGINS_PUBLIC_LAYOUT)

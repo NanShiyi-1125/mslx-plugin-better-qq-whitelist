@@ -29,7 +29,7 @@ const errorMessage = ref('');
 const inputQq = ref('');
 const inputCode = ref('');
 const inputUsername = ref('');
-const inputAccountType = ref<'online' | 'offline'>('online');
+const inputAccountType = ref<'' | 'online' | 'offline'>('');
 
 // 验证码倒计时状态
 const countdown = ref(0);
@@ -61,8 +61,8 @@ const qqMailHint = computed(() => {
 const avatarUrl = computed(() => {
   const u = inputUsername.value.trim();
   if (!u || u.length < 3) return '';
-  // 离线账号没有官方皮肤档案，直接回退到默认头像，避免显示成破损图
-  if (inputAccountType.value === 'offline') return '';
+  // 只有明确选择正版账号时才请求官方皮肤头像，避免离线账号显示破损图
+  if (inputAccountType.value !== 'online') return '';
   return `https://mc-heads.net/avatar/${encodeURIComponent(u)}/64`;
 });
 
@@ -159,6 +159,11 @@ const handleSubmit = async () => {
     return;
   }
 
+  if (!inputAccountType.value) {
+    MessagePlugin.warning('请先选择账号类型：正版账号或离线账号');
+    return;
+  }
+
   if (serverInfo.value?.allowedNameRegex) {
     const regex = new RegExp(serverInfo.value.allowedNameRegex);
     if (!regex.test(u)) {
@@ -175,7 +180,7 @@ const handleSubmit = async () => {
       qq: q,
       code: c,
       username: u,
-      accountType: inputAccountType.value,
+      accountType: inputAccountType.value as 'online' | 'offline',
     });
 
     applyResult.value = res;
@@ -416,7 +421,9 @@ const handleReset = () => {
           <p class="text-[11px] leading-relaxed text-slate-400 m-0">
             {{ inputAccountType === 'online'
               ? '将通过 Mojang 官方档案核对并写入正版 UUID，请填写正版账号的游戏 ID。'
-              : '将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。' }}
+              : inputAccountType === 'offline'
+                ? '将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。'
+                : '请先确认自己使用的是正版账号还是离线账号，两种类型的 UUID 不同，选错会进不了服务器。' }}
           </p>
         </div>
 
@@ -462,6 +469,7 @@ const handleReset = () => {
             block
             size="large"
             theme="primary"
+            :disabled="!inputAccountType"
             :loading="submitting"
             @click="handleSubmit"
             class="h-12 text-sm font-semibold tracking-wide"
