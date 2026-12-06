@@ -226,11 +226,11 @@ public class WhitelistController : ControllerBase
     /// 管理端：通过离线账号申请
     /// </summary>
     [HttpPost("review/{serverId}/{recordId}/approve")]
-    public IActionResult ApproveReview(uint serverId, string recordId)
+    public async Task<IActionResult> ApproveReview(uint serverId, string recordId)
     {
         try
         {
-            var (success, message) = _applicationService.ReviewById(serverId, recordId, true);
+            var (success, message) = await _applicationService.ReviewByIdAsync(serverId, recordId, true);
             return success
                 ? Ok(new { code = 200, message })
                 : BadRequest(new { code = 400, message });
@@ -245,11 +245,11 @@ public class WhitelistController : ControllerBase
     /// 管理端：驳回离线账号申请
     /// </summary>
     [HttpPost("review/{serverId}/{recordId}/reject")]
-    public IActionResult RejectReview(uint serverId, string recordId)
+    public async Task<IActionResult> RejectReview(uint serverId, string recordId)
     {
         try
         {
-            var (success, message) = _applicationService.ReviewById(serverId, recordId, false);
+            var (success, message) = await _applicationService.ReviewByIdAsync(serverId, recordId, false);
             return success
                 ? Ok(new { code = 200, message })
                 : BadRequest(new { code = 400, message });
@@ -422,13 +422,13 @@ public class WhitelistController : ControllerBase
     /// </summary>
     [HttpGet("public/review")]
     [AllowAnonymous]
-    public IActionResult ReviewByToken([FromQuery] string? token, [FromQuery] string? action)
+    public async Task<IActionResult> ReviewByToken([FromQuery] string? token, [FromQuery] string? action)
     {
         var approve = string.Equals(action, "approve", StringComparison.OrdinalIgnoreCase);
         (bool Success, string Message) result;
         try
         {
-            result = _applicationService.ReviewByToken(token, approve);
+            result = await _applicationService.ReviewByTokenAsync(token, approve);
         }
         catch (Exception ex)
         {

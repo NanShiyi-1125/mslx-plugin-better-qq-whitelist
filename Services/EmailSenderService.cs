@@ -361,4 +361,100 @@ public class EmailSenderService
             return (false, $"审核通知邮件发送失败: {ex.Message}");
         }
     }
+
+    /// <summary>
+    /// 生成申请人审核结果通知邮件 HTML 正文
+    /// </summary>
+    public static string BuildResultHtmlTemplate(
+        string serverName,
+        string playerName,
+        bool approved,
+        string detail)
+    {
+        var accent = approved ? "#10b981" : "#ef4444";
+        var badgeBg = approved ? "#ecfdf5" : "#fef2f2";
+        var badgeBorder = approved ? "#a7f3d0" : "#fecaca";
+        var badgeText = approved ? "#047857" : "#b91c1c";
+        var title = approved ? "白名单申请已通过" : "白名单申请未通过";
+        var summary = approved
+            ? "管理员已审核通过您的离线账号申请，现在可以使用该游戏 ID 进入服务器。"
+            : "很抱歉，管理员审核后未通过您的离线账号申请。";
+
+        return $@"<!DOCTYPE html>
+<html lang=""zh-CN"">
+<head>
+  <meta charset=""UTF-8"">
+  <title>【{serverName}】{title}</title>
+</head>
+<body style=""margin:0;padding:28px 16px;background-color:#f4f6f8;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2937;"">
+  <table role=""presentation"" border=""0"" cellpadding=""0"" cellspacing=""0"" width=""100%"" style=""max-width:520px;margin:0 auto;background-color:#ffffff;border:1px solid #e5e7eb;border-radius:16px;padding:32px;"">
+    <tr>
+      <td>
+        <div style=""display:inline-block;padding:3px 8px;background-color:{badgeBg};border:1px solid {badgeBorder};border-radius:6px;font-size:11px;font-weight:600;color:{badgeText};letter-spacing:.5px;"">
+          {title}
+        </div>
+        <h2 style=""margin:12px 0 6px;font-size:20px;font-weight:700;color:#0052d9;line-height:1.3;"">{serverName}</h2>
+        <p style=""margin:0 0 20px;font-size:14px;color:#4b5563;line-height:1.6;"">{summary}</p>
+        <table border=""0"" cellpadding=""7"" cellspacing=""0"" width=""100%"" style=""background-color:#f8fafc;border-radius:8px;font-size:13px;color:#475569;margin-bottom:20px;"">
+          <tr><td width=""96"" style=""color:#64748b;"">游戏 ID:</td><td><strong style=""color:#1f2937;font-size:14px;"">{playerName}</strong></td></tr>
+          <tr><td style=""color:#64748b;"">审核结果:</td><td><strong style=""color:{accent};"">{(approved ? "已通过" : "未通过")}</strong></td></tr>
+          <tr><td style=""color:#64748b;"">说明:</td><td>{detail}</td></tr>
+        </table>
+        <div style=""padding-top:16px;border-top:1px solid #f1f5f9;text-align:center;font-size:12px;color:#9ca3af;line-height:1.5;"">
+          此邮件由 MSLX 白名单助手系统自动投递，请勿直接回复。
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>";
+    }
+
+    /// <summary>
+    /// 向申请人投递审核结果通知（申请邮箱为 QQ 邮箱）
+    /// </summary>
+    public async Task<(bool Success, string Message)> SendApplicationResultAsync(
+        SmtpConfig config,
+        string toEmail,
+        string serverName,
+        string playerName,
+        bool approved,
+        string detail)
+    {
+        if (string.IsNullOrWhiteSpace(toEmail) || !toEmail.Contains('@'))
+        {
+            return (false, "收件邮箱无效");
+        }
+
+        if (string.IsNullOrWhiteSpace(config.FromEmail))
+        {
+            return (false, "系统尚未配置发件邮箱");
+        }
+
+        try
+        {
+            using var client = await CreateConnectedClientAsync(config);
+
+            var message = new MimeMessage();
+            message.From.Add(new MailboxAddress(config.FromName, config.FromEmail));
+            message.To.Add(new MailboxAddress(toEmail, toEmail));
+            message.Subject = $"【{serverName}】{(approved ? "白名单申请已通过" : "白名单申请未通过")}：{playerName}";
+
+            var bodyBuilder = new BodyBuilder
+            {
+                HtmlBody = BuildResultHtmlTemplate(serverName, playerName, approved, detail)
+            };
+            message.Body = bodyBuilder.ToMessageBody();
+
+            await client.SendAsync(message);
+            await client.DisconnectAsync(true);
+
+            return (true, $"结果通知已发送至 {toEmail}");
+        }
+        catch (Exception ex)
+        {
+            SDK.MSLX.Logger.Error($"[QqWhitelist] 向 {toEmail} 发送审核结果通知失败: {ex.Message}");
+            return (false, $"结果通知发送失败: {ex.Message}");
+        }
+    }
 }

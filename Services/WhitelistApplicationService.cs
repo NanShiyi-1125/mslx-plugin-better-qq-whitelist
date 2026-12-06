@@ -491,7 +491,7 @@ public class WhitelistApplicationService
     /// <summary>
     /// 按审核令牌处理离线账号申请（邮件一键审核）
     /// </summary>
-    public (bool Success, string Message) ReviewByToken(string? token, bool approve)
+    public async Task<(bool Success, string Message)> ReviewByTokenAsync(string? token, bool approve)
     {
         if (string.IsNullOrWhiteSpace(token))
         {
@@ -511,28 +511,29 @@ public class WhitelistApplicationService
             return (false, "该申请已被处理，无需重复审核");
         }
 
-        return ReviewRecord(record, approve);
+        return await ReviewRecordAsync(record, approve);
     }
 
     /// <summary>
     /// 管理员在面板中按记录 ID 处理离线账号申请
     /// </summary>
-    public (bool Success, string Message) ReviewById(uint serverId, string recordId, bool approve)
+    public async Task<(bool Success, string Message)> ReviewByIdAsync(uint serverId, string recordId, bool approve)
     {
         var record = _configService.GetRecordsByServerId(serverId).FirstOrDefault(x => x.Id == recordId);
         if (record == null) return (false, "目标记录不存在");
         if (record.Status != "PendingReview") return (false, "该申请不是待审核状态");
 
-        return ReviewRecord(record, approve);
+        return await ReviewRecordAsync(record, approve);
     }
 
-    private (bool Success, string Message) ReviewRecord(WhitelistRecord record, bool approve)
+    private async Task<(bool Success, string Message)> ReviewRecordAsync(WhitelistRecord record, bool approve)
     {
         if (!approve)
         {
             record.Status = "Rejected";
             record.ReviewToken = "";
             _configService.UpdateRecord(record);
+            await NotifyApplicantAsync(record, false, "管理员审核后未通过，如有疑问请联系服务器管理员");
             return (true, $"已驳回玩家 {record.PlayerName} 的离线账号申请");
         }
 
@@ -606,9 +607,49 @@ public class WhitelistApplicationService
         if (newStatus == "Pending")
         {
             _pendingQueue.Enqueue(record);
+            await NotifyApplicantAsync(record, true, "已通过审核，服务器开机就绪后将自动载入白名单");
             return (true, $"已通过 {record.PlayerName} 的申请，服务器开机就绪后将自动载入白名单");
         }
 
+        await NotifyApplicantAsync(record, true, "已通过审核，白名单已生效，现在即可进服");
         return (true, $"已通过 {record.PlayerName} 的离线账号申请，白名单已生效");
+    }
+
+    /// <summary>
+    /// 向申请人的 QQ 邮箱投递审核结果通知，失败仅记录日志，不影响审核结果
+    /// </summary>
+    private async Task NotifyApplicantAsync(WhitelistRecord record, bool approved, string detail)
+    {
+        try
+        {
+            var smtp = _configService.GetSmtpConfig();
+            if (string.IsNullOrWhiteSpace(smtp.FromEmail) || string.IsNullOrWhiteSpace(smtp.Password))
+            {
+                return;
+            }
+
+            var config = _configService.GetInstanceConfig(record.ServerId);
+            var server = SDK.MSLX.Config.Servers.GetServer(record.ServerId);
+            var title = string.IsNullOrWhiteSpace(config.Title)
+                ? (server?.Name ?? $"实例 #{record.ServerId}")
+                : config.Title;
+
+            var (ok, msg) = await _emailService.SendApplicationResultAsync(
+                smtp,
+                $"{record.Qq}@qq.com",
+                title,
+                record.PlayerName,
+                approved,
+                detail);
+
+            if (!ok)
+            {
+                SDK.MSLX.Logger.Warn($"[QqWhitelist] {msg}");
+            }
+        }
+        catch (Exception ex)
+        {
+            SDK.MSLX.Logger.Warn($"[QqWhitelist] 发送审核结果通知异常: {ex.Message}");
+        }
     }
 }
