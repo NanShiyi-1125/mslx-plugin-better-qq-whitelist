@@ -457,4 +457,94 @@ public class EmailSenderService
             return (false, $"结果通知发送失败: {ex.Message}");
         }
     }
+
+    /// <summary>
+    /// 向管理员投递正版账号自动通过的知会邮件（仅通知，无需处理）
+    /// </summary>
+    public async Task<(bool Success, string Message)> SendAdminNoticeAsync(
+        SmtpConfig config,
+        IEnumerable<string> toEmails,
+        string serverName,
+        string playerName,
+        string uuid,
+        string qq,
+        string appliedAt,
+        string statusNote)
+    {
+        if (string.IsNullOrWhiteSpace(config.FromEmail))
+        {
+            return (false, "系统尚未配置发件邮箱");
+        }
+
+        var targets = toEmails
+            .Where(x => !string.IsNullOrWhiteSpace(x) && x.Contains('@'))
+            .Select(x => x.Trim())
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .ToList();
+
+        if (targets.Count == 0)
+        {
+            return (false, "未配置有效的管理员通知邮箱");
+        }
+
+        try
+        {
+            using var client = await CreateConnectedClientAsync(config);
+
+            var message = new MimeMessage();
+            message.From.Add(new MailboxAddress(config.FromName, config.FromEmail));
+            foreach (var mail in targets)
+            {
+                message.To.Add(new MailboxAddress(mail, mail));
+            }
+
+            message.Subject = $"【{serverName}】正版账号已自动加入白名单：{playerName}";
+
+            var html = $@"<!DOCTYPE html>
+<html lang=""zh-CN"">
+<head>
+  <meta charset=""UTF-8"">
+  <title>正版账号已自动加入白名单</title>
+</head>
+<body style=""margin:0;padding:28px 16px;background-color:#f4f6f8;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#1f2937;"">
+  <table role=""presentation"" border=""0"" cellpadding=""0"" cellspacing=""0"" width=""100%"" style=""max-width:520px;margin:0 auto;background-color:#ffffff;border:1px solid #e5e7eb;border-radius:16px;padding:32px;"">
+    <tr>
+      <td>
+        <div style=""display:inline-block;padding:3px 8px;background-color:#eff6ff;border:1px solid #dbeafe;border-radius:6px;font-size:11px;font-weight:600;color:#0052d9;letter-spacing:.5px;"">
+          正版账号 · 自动通过
+        </div>
+        <h2 style=""margin:12px 0 6px;font-size:20px;font-weight:700;color:#0052d9;line-height:1.3;"">{serverName}</h2>
+        <p style=""margin:0 0 20px;font-size:14px;color:#4b5563;line-height:1.6;"">
+          有玩家以正版账号身份申请白名单，系统已按 Mojang 档案校验通过并自动写入。<strong>此邮件仅作知会，无需任何操作。</strong>
+        </p>
+        <table border=""0"" cellpadding=""7"" cellspacing=""0"" width=""100%"" style=""background-color:#f8fafc;border-radius:8px;font-size:13px;color:#475569;margin-bottom:20px;"">
+          <tr><td width=""96"" style=""color:#64748b;"">游戏 ID:</td><td><strong style=""color:#1f2937;font-size:14px;"">{playerName}</strong></td></tr>
+          <tr><td style=""color:#64748b;"">正版 UUID:</td><td style=""font-family:Consolas,monospace;font-size:12px;"">{uuid}</td></tr>
+          <tr><td style=""color:#64748b;"">申请 QQ:</td><td>{qq}</td></tr>
+          <tr><td style=""color:#64748b;"">提交时间:</td><td>{appliedAt}</td></tr>
+          <tr><td style=""color:#64748b;"">处理结果:</td><td style=""color:#10b981;font-weight:600;"">{statusNote}</td></tr>
+        </table>
+        <div style=""padding-top:16px;border-top:1px solid #f1f5f9;text-align:center;font-size:12px;color:#9ca3af;line-height:1.5;"">
+          此邮件由 MSLX 白名单助手系统自动投递。
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>";
+
+            var bodyBuilder = new BodyBuilder { HtmlBody = html };
+            message.Body = bodyBuilder.ToMessageBody();
+
+            await client.SendAsync(message);
+            await client.DisconnectAsync(true);
+
+            return (true, $"知会邮件已投递至 {string.Join("、", targets)}");
+        }
+        catch (Exception ex)
+        {
+            SDK.MSLX.Logger.Error($"[QqWhitelist] 投递正版账号知会邮件失败: {ex.Message}");
+            return (false, $"知会邮件发送失败: {ex.Message}");
+        }
+    }
 }

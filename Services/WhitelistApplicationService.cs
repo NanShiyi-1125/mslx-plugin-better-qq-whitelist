@@ -416,6 +416,9 @@ public class WhitelistApplicationService
                 ? "申请已登记，服务器开机就绪后将自动载入白名单"
                 : "白名单已生效，现在即可使用该游戏 ID 进服");
 
+        // 同时知会管理员（仅通知，不阻塞申请结果）
+        await NotifyAdminsForOnlineApplyAsync(config, publicInfo.Title, record, finalStatus);
+
         var successMsg = finalStatus == "Pending"
             ? $"白名单申请已登记！当前服务器离线，系统将在开机就绪后自动为您载入白名单。"
             : $"恭喜，白名单申请成功！已按{accountLabel}的 UUID 写入白名单，您现在可以使用游戏 ID '{cleanName}' 登录服务器。";
@@ -622,6 +625,54 @@ public class WhitelistApplicationService
 
         await NotifyApplicantAsync(record, true, "已通过审核，白名单已生效，现在即可进服");
         return (true, $"已通过 {record.PlayerName} 的离线账号申请，白名单已生效");
+    }
+
+    /// <summary>
+    /// 正版账号自动通过后知会管理员，仅作通知，失败不影响申请结果
+    /// </summary>
+    private async Task NotifyAdminsForOnlineApplyAsync(
+        InstanceWhitelistConfig config,
+        string serverTitle,
+        WhitelistRecord record,
+        string status)
+    {
+        try
+        {
+            var smtp = _configService.GetSmtpConfig();
+            if (string.IsNullOrWhiteSpace(smtp.FromEmail) || string.IsNullOrWhiteSpace(smtp.Password))
+            {
+                return;
+            }
+
+            var adminMails = SplitEmails(config.ReviewEmail);
+            if (adminMails.Count == 0)
+            {
+                adminMails = SplitEmails(smtp.FromEmail);
+            }
+
+            var note = status == "Pending"
+                ? "已登记，等待服务器开机就绪后自动载入"
+                : "已即时写入白名单";
+
+            var (ok, msg) = await _emailService.SendAdminNoticeAsync(
+                smtp,
+                adminMails,
+                serverTitle,
+                record.PlayerName,
+                record.PlayerUuid,
+                record.Qq,
+                record.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss"),
+                note);
+
+            if (!ok)
+            {
+                SDK.MSLX.Logger.Warn($"[QqWhitelist] {msg}");
+            }
+        }
+        catch (Exception ex)
+        {
+            SDK.MSLX.Logger.Warn($"[QqWhitelist] 发送正版账号知会邮件异常: {ex.Message}");
+        }
     }
 
     /// <summary>
