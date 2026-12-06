@@ -14,6 +14,9 @@ export interface InstanceWhitelistConfig {
   codeCooldownSeconds: number;
   reviewEmail: string;
   hybridServer: boolean;
+  reviewPassword?: string;
+  clearReviewPassword?: boolean;
+  hasReviewPassword: boolean;
   isSmtpConfigured: boolean;
 }
 

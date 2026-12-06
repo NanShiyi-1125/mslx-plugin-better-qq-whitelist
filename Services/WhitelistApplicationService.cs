@@ -503,7 +503,23 @@ public class WhitelistApplicationService
     /// <summary>
     /// 按审核令牌处理离线账号申请（邮件一键审核）
     /// </summary>
-    public async Task<(bool Success, string Message)> ReviewByTokenAsync(string? token, bool approve)
+    /// <summary>
+    /// 该审核令牌对应的实例是否设置了审核口令
+    /// </summary>
+    public bool IsReviewPasswordRequired(string? token)
+    {
+        if (string.IsNullOrWhiteSpace(token)) return false;
+
+        var record = _configService.GetAllRecords()
+            .FirstOrDefault(x => string.Equals(x.ReviewToken, token.Trim(), StringComparison.Ordinal));
+
+        if (record == null) return false;
+
+        var config = _configService.GetInstanceConfig(record.ServerId);
+        return !string.IsNullOrWhiteSpace(config.ReviewPasswordHash);
+    }
+
+    public async Task<(bool Success, string Message)> ReviewByTokenAsync(string? token, bool approve, string? password)
     {
         if (string.IsNullOrWhiteSpace(token))
         {
@@ -521,6 +537,13 @@ public class WhitelistApplicationService
         if (record.Status != "PendingReview")
         {
             return (false, "该申请已被处理，无需重复审核");
+        }
+
+        var config = _configService.GetInstanceConfig(record.ServerId);
+        if (!string.IsNullOrWhiteSpace(config.ReviewPasswordHash) &&
+            !QqWhitelistConfigService.VerifyPassword(password, config.ReviewPasswordHash))
+        {
+            return (false, "审核口令错误，本次审核未执行");
         }
 
         return await ReviewRecordAsync(record, approve);

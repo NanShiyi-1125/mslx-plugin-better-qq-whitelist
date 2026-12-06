@@ -59,6 +59,9 @@ const formData = ref<InstanceWhitelistConfig>({
   codeCooldownSeconds: 60,
   reviewEmail: '',
   hybridServer: false,
+  reviewPassword: '',
+  clearReviewPassword: false,
+  hasReviewPassword: false,
   isSmtpConfigured: false,
 });
 
@@ -122,6 +125,9 @@ const loadConfig = async () => {
         codeCooldownSeconds: res.codeCooldownSeconds || 60,
         reviewEmail: res.reviewEmail || '',
         hybridServer: res.hybridServer ?? false,
+        reviewPassword: '',
+        clearReviewPassword: false,
+        hasReviewPassword: res.hasReviewPassword ?? false,
         isSmtpConfigured: res.isSmtpConfigured ?? false,
       };
     }
@@ -232,6 +238,7 @@ const handleSave = async () => {
       httpClient
     );
     MessagePlugin.success('白名单设置已成功保存');
+    await loadConfig();
     emits('success');
     emits('saved');
   } catch (err: any) {
@@ -443,6 +450,32 @@ const tableColumns = [
         </div>
         <div class="w-full md:w-[340px] shrink-0">
           <t-input v-model="formData.reviewEmail" placeholder="admin@example.com" clearable />
+        </div>
+      </div>
+
+      <!-- 离线审核口令 -->
+      <div class="flex flex-col md:flex-row md:items-start justify-between p-3 md:p-4 border-b border-dashed border-[var(--td-component-border)] hover:bg-[var(--td-bg-color-secondarycontainer)] transition-colors rounded-xl">
+        <div class="flex-1 pr-0 md:pr-8 mb-3 md:mb-0 min-w-[200px]">
+          <div class="text-sm font-medium text-[var(--td-text-color-primary)] leading-snug">离线审核口令</div>
+          <div class="text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed">
+            设置后，邮件里的通过/驳回链接只会打开确认页，必须输入该口令才会真正执行，避免邮箱被盗或链接被转发后直接放行。留空表示不修改已设置的口令。
+          </div>
+        </div>
+        <div class="w-full md:w-[340px] shrink-0 flex flex-col gap-2">
+          <t-input
+            v-model="formData.reviewPassword"
+            type="password"
+            :placeholder="formData.hasReviewPassword ? '已设置，留空则不修改' : '请输入审核口令'"
+            clearable
+          />
+          <div class="flex items-center justify-between text-[11px] text-[var(--td-text-color-secondary)]">
+            <span>
+              {{ formData.hasReviewPassword ? '当前已设置口令' : '当前未设置口令，审核链接可直接执行' }}
+            </span>
+            <t-checkbox v-if="formData.hasReviewPassword" v-model="formData.clearReviewPassword">
+              清除口令
+            </t-checkbox>
+          </div>
         </div>
       </div>
 

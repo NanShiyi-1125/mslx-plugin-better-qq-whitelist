@@ -20,6 +20,9 @@ public class InstanceWhitelistConfigDto
     public int CodeCooldownSeconds { get; set; } = 60;
     public string ReviewEmail { get; set; } = "";
     public bool HybridServer { get; set; }
+    public string ReviewPassword { get; set; } = "";
+    public bool ClearReviewPassword { get; set; }
+    public bool HasReviewPassword { get; set; }
     public bool IsSmtpConfigured { get; set; }
 }
 

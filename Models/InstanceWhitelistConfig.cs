@@ -108,6 +108,12 @@ public class InstanceWhitelistConfig
     public bool HybridServer { get; set; } = false;
 
     /// <summary>
+    /// 离线账号邮件审核口令的哈希（格式：salt:hash，PBKDF2-SHA256）
+    /// 为空表示未设置口令，邮件审核链接可直接处理；设置后必须在审核页面输入口令
+    /// </summary>
+    public string ReviewPasswordHash { get; set; } = "";
+
+    /// <summary>
     /// 按账号类型取用对应的控制台指令模板，未单独配置时回退到通用模板
     /// </summary>
     public string GetCommandTemplate(bool isOnlineAccount)

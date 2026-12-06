@@ -60,6 +60,7 @@ public class WhitelistController : ControllerBase
                 CodeCooldownSeconds = config.CodeCooldownSeconds,
                 ReviewEmail = config.ReviewEmail,
                 HybridServer = config.HybridServer,
+                HasReviewPassword = !string.IsNullOrWhiteSpace(config.ReviewPasswordHash),
                 IsSmtpConfigured = _configService.IsSmtpConfigured()
             };
 
@@ -418,17 +419,35 @@ public class WhitelistController : ControllerBase
     }
 
     /// <summary>
-    /// 公开：管理员邮件内的一键审核入口（通过 / 驳回）
+    /// 公开：邮件内审核入口的确认页（表单 POST 提交，避免邮件预取链接直接触发审核）
     /// </summary>
     [HttpGet("public/review")]
     [AllowAnonymous]
-    public async Task<IActionResult> ReviewByToken([FromQuery] string? token, [FromQuery] string? action)
+    public IActionResult ReviewPage([FromQuery] string? token, [FromQuery] string? action)
     {
         var approve = string.Equals(action, "approve", StringComparison.OrdinalIgnoreCase);
+        if (string.IsNullOrWhiteSpace(token))
+        {
+            return Content(BuildReviewResultHtml(false, "审核未完成", "审核链接缺少令牌"), "text/html; charset=utf-8");
+        }
+
+        var needPassword = _applicationService.IsReviewPasswordRequired(token);
+        return Content(BuildReviewConfirmHtml(token.Trim(), approve, needPassword), "text/html; charset=utf-8");
+    }
+
+    /// <summary>
+    /// 公开：提交审核口令并执行审核
+    /// </summary>
+    [HttpPost("public/review")]
+    [AllowAnonymous]
+    public async Task<IActionResult> ReviewSubmit([FromForm] string? token, [FromForm] string? action, [FromForm] string? password)
+    {
+        var approve = string.Equals(action, "approve", StringComparison.OrdinalIgnoreCase);
+
         (bool Success, string Message) result;
         try
         {
-            result = await _applicationService.ReviewByTokenAsync(token, approve);
+            result = await _applicationService.ReviewByTokenAsync(token, approve, password);
         }
         catch (Exception ex)
         {
@@ -436,12 +455,17 @@ public class WhitelistController : ControllerBase
         }
 
         var title = result.Success ? (approve ? "审核已通过" : "申请已驳回") : "审核未完成";
-        var color = result.Success ? "#10b981" : "#ef4444";
-        var icon = result.Success ? "✓" : "!";
-        var safeTitle = System.Net.WebUtility.HtmlEncode(title);
-        var safeMessage = System.Net.WebUtility.HtmlEncode(result.Message);
+        return Content(BuildReviewResultHtml(result.Success, title, result.Message), "text/html; charset=utf-8");
+    }
 
-        var html = $@"<!DOCTYPE html>
+    private static string BuildReviewResultHtml(bool success, string title, string message)
+    {
+        var color = success ? "#10b981" : "#ef4444";
+        var icon = success ? "✓" : "!";
+        var safeTitle = System.Net.WebUtility.HtmlEncode(title);
+        var safeMessage = System.Net.WebUtility.HtmlEncode(message);
+
+        return $@"<!DOCTYPE html>
 <html lang=""zh-CN"">
 <head>
   <meta charset=""UTF-8"">
@@ -457,8 +481,45 @@ public class WhitelistController : ControllerBase
   </div>
 </body>
 </html>";
+    }
 
-        return Content(html, "text/html; charset=utf-8");
+    private static string BuildReviewConfirmHtml(string token, bool approve, bool needPassword)
+    {
+        var safeToken = System.Net.WebUtility.HtmlEncode(token);
+        var actionValue = approve ? "approve" : "reject";
+        var title = approve ? "确认通过该离线账号申请？" : "确认驳回该离线账号申请？";
+        var buttonText = approve ? "确认通过" : "确认驳回";
+        var buttonColor = approve ? "#0052d9" : "#dc2626";
+        var tip = needPassword
+            ? "该服务器开启了审核口令，输入正确口令后才会执行审核。"
+            : "该服务器未设置审核口令，点击按钮即可执行审核。";
+
+        var passwordHtml = needPassword
+            ? @"<label style=""display:block;font-size:13px;color:#374151;margin-bottom:6px;"">审核口令</label>
+      <input type=""password"" name=""password"" required autocomplete=""off"" placeholder=""请输入后台设置的审核口令"" style=""width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:14px;margin-bottom:18px;"" />"
+            : "";
+
+        return $@"<!DOCTYPE html>
+<html lang=""zh-CN"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>{title}</title>
+</head>
+<body style=""margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f4f6f8;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;"">
+  <div style=""max-width:440px;width:calc(100% - 32px);background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:32px;box-shadow:0 4px 20px rgba(0,0,0,.05);box-sizing:border-box;"">
+    <h1 style=""margin:0 0 8px;font-size:20px;color:#1f2937;"">{title}</h1>
+    <p style=""margin:0 0 20px;font-size:13px;line-height:1.7;color:#6b7280;"">{tip}</p>
+    <form method=""post"" action="""">
+      <input type=""hidden"" name=""token"" value=""{safeToken}"" />
+      <input type=""hidden"" name=""action"" value=""{actionValue}"" />
+      {passwordHtml}
+      <button type=""submit"" style=""width:100%;padding:12px 0;background:{buttonColor};color:#fff;border:none;border-radius:8px;font-size:15px;font-weight:600;cursor:pointer;"">{buttonText}</button>
+    </form>
+    <p style=""margin:20px 0 0;text-align:center;font-size:12px;color:#9ca3af;"">MSLX 白名单助手</p>
+  </div>
+</body>
+</html>";
     }
 
     #endregion

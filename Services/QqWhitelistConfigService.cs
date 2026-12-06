@@ -1,4 +1,5 @@
 using System.Text.Encodings.Web;
+using System.Security.Cryptography;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using Newtonsoft.Json.Linq;
@@ -216,6 +217,15 @@ public class QqWhitelistConfigService
             current.ReviewEmail = dto.ReviewEmail?.Trim() ?? "";
             current.HybridServer = dto.HybridServer;
 
+            if (dto.ClearReviewPassword)
+            {
+                current.ReviewPasswordHash = "";
+            }
+            else if (!string.IsNullOrWhiteSpace(dto.ReviewPassword))
+            {
+                current.ReviewPasswordHash = HashPassword(dto.ReviewPassword.Trim());
+            }
+
             container[serverId.ToString()] = JObject.FromObject(current);
             SaveRootConfig(root);
         }
@@ -268,6 +278,57 @@ public class QqWhitelistConfigService
         }
 
         return GetInstanceConfigBySlug(clean);
+    }
+
+    #endregion
+
+    #region 审核口令
+
+    private const int PasswordIterations = 120000;
+
+    /// <summary>
+    /// 生成 PBKDF2-SHA256 口令哈希，存储格式为 salt:hash
+    /// </summary>
+    public static string HashPassword(string password)
+    {
+        var salt = RandomNumberGenerator.GetBytes(16);
+        var hash = Rfc2898DeriveBytes.Pbkdf2(
+            password,
+            salt,
+            PasswordIterations,
+            HashAlgorithmName.SHA256,
+            32);
+
+        return $"{Convert.ToBase64String(salt)}:{Convert.ToBase64String(hash)}";
+    }
+
+    /// <summary>
+    /// 常量时间校验审核口令
+    /// </summary>
+    public static bool VerifyPassword(string? password, string? stored)
+    {
+        if (string.IsNullOrWhiteSpace(password) || string.IsNullOrWhiteSpace(stored)) return false;
+
+        var parts = stored.Split(':', 2);
+        if (parts.Length != 2) return false;
+
+        try
+        {
+            var salt = Convert.FromBase64String(parts[0]);
+            var expected = Convert.FromBase64String(parts[1]);
+            var actual = Rfc2898DeriveBytes.Pbkdf2(
+                password,
+                salt,
+                PasswordIterations,
+                HashAlgorithmName.SHA256,
+                expected.Length);
+
+            return CryptographicOperations.FixedTimeEquals(actual, expected);
+        }
+        catch
+        {
+            return false;
+        }
     }
 
     #endregion
