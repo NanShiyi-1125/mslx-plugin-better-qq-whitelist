@@ -102,6 +102,12 @@ public class InstanceWhitelistConfig
     public string ReviewEmail { get; set; } = "";
 
     /// <summary>
+    /// 是否为正版/离线混合服务器
+    /// 开启后正版与离线账号均可提交申请，不再按 server.properties 的 online-mode 阻断离线申请
+    /// </summary>
+    public bool HybridServer { get; set; } = false;
+
+    /// <summary>
     /// 按账号类型取用对应的控制台指令模板，未单独配置时回退到通用模板
     /// </summary>
     public string GetCommandTemplate(bool isOnlineAccount)

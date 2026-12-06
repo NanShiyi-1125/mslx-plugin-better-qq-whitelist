@@ -214,6 +214,7 @@ public class QqWhitelistConfigService
             current.CodeExpireMinutes = Math.Clamp(dto.CodeExpireMinutes, 1, 60);
             current.CodeCooldownSeconds = Math.Clamp(dto.CodeCooldownSeconds, 10, 300);
             current.ReviewEmail = dto.ReviewEmail?.Trim() ?? "";
+            current.HybridServer = dto.HybridServer;
 
             container[serverId.ToString()] = JObject.FromObject(current);
             SaveRootConfig(root);

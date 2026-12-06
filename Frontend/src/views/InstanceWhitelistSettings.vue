@@ -58,6 +58,7 @@ const formData = ref<InstanceWhitelistConfig>({
   codeExpireMinutes: 5,
   codeCooldownSeconds: 60,
   reviewEmail: '',
+  hybridServer: false,
   isSmtpConfigured: false,
 });
 
@@ -120,6 +121,7 @@ const loadConfig = async () => {
         codeExpireMinutes: res.codeExpireMinutes || 5,
         codeCooldownSeconds: res.codeCooldownSeconds || 60,
         reviewEmail: res.reviewEmail || '',
+        hybridServer: res.hybridServer ?? false,
         isSmtpConfigured: res.isSmtpConfigured ?? false,
       };
     }
@@ -363,6 +365,19 @@ const tableColumns = [
       <div class="flex items-center gap-2 mt-8 mb-4 pb-2 border-b border-dashed border-[var(--td-component-border)]">
         <div class="w-1 h-4 bg-[var(--color-primary)] rounded-full"></div>
         <h2 class="text-base font-bold text-[var(--td-text-color-primary)] m-0">白名单执行策略与规则</h2>
+      </div>
+
+      <!-- 正版 / 离线混合服务器开关 -->
+      <div class="flex flex-col md:flex-row md:items-start justify-between p-3 md:p-4 border-b border-dashed border-[var(--td-component-border)] hover:bg-[var(--td-bg-color-secondarycontainer)] transition-colors rounded-xl">
+        <div class="flex-1 pr-0 md:pr-8 mb-3 md:mb-0 min-w-[200px]">
+          <div class="text-sm font-medium text-[var(--td-text-color-primary)] leading-snug">正版 / 离线混合服务器</div>
+          <div class="text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed">
+            开启后正版与离线账号都可以提交申请，不再以 server.properties 的 online-mode 阻断离线账号。适用于 online-mode=true 但通过登录插件放行离线玩家的服务器。
+          </div>
+        </div>
+        <div class="w-full md:w-[340px] shrink-0 flex items-center justify-end">
+          <t-switch v-model="formData.hybridServer" size="large" />
+        </div>
       </div>
 
       <!-- 申请与执行模式 -->

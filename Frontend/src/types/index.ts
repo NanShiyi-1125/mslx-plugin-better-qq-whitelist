@@ -13,6 +13,7 @@ export interface InstanceWhitelistConfig {
   codeExpireMinutes: number;
   codeCooldownSeconds: number;
   reviewEmail: string;
+  hybridServer: boolean;
   isSmtpConfigured: boolean;
 }
 

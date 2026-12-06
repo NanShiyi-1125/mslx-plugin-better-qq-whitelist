@@ -19,6 +19,7 @@ public class InstanceWhitelistConfigDto
     public int CodeExpireMinutes { get; set; } = 5;
     public int CodeCooldownSeconds { get; set; } = 60;
     public string ReviewEmail { get; set; } = "";
+    public bool HybridServer { get; set; }
     public bool IsSmtpConfigured { get; set; }
 }
 

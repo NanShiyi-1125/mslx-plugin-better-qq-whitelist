@@ -247,7 +247,7 @@ public class WhitelistApplicationService
         }
 
         var serverOnlineMode = _uuidResolver.IsServerOnlineMode(server.Base);
-        if (declaredOnline == false && serverOnlineMode)
+        if (declaredOnline == false && serverOnlineMode && !config.HybridServer)
         {
             return new ApplyWhitelistResult
             {

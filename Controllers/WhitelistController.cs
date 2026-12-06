@@ -59,6 +59,7 @@ public class WhitelistController : ControllerBase
                 CodeExpireMinutes = config.CodeExpireMinutes,
                 CodeCooldownSeconds = config.CodeCooldownSeconds,
                 ReviewEmail = config.ReviewEmail,
+                HybridServer = config.HybridServer,
                 IsSmtpConfigured = _configService.IsSmtpConfigured()
             };
 
