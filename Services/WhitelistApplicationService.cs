@@ -407,6 +407,15 @@ public class WhitelistApplicationService
         }
 
         var accountLabel = isOnlineAccount ? "正版账号" : "离线账号";
+
+        // 正版账号即时生效，同样给申请人发一封结果通知
+        await NotifyApplicantAsync(
+            record,
+            true,
+            finalStatus == "Pending"
+                ? "申请已登记，服务器开机就绪后将自动载入白名单"
+                : "白名单已生效，现在即可使用该游戏 ID 进服");
+
         var successMsg = finalStatus == "Pending"
             ? $"白名单申请已登记！当前服务器离线，系统将在开机就绪后自动为您载入白名单。"
             : $"恭喜，白名单申请成功！已按{accountLabel}的 UUID 写入白名单，您现在可以使用游戏 ID '{cleanName}' 登录服务器。";
