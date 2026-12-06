@@ -132,9 +132,13 @@ public class PendingQueueManager
             {
                 try
                 {
+                    // 按记录声明的账号类型取用对应指令模板（正版 / 离线）
+                    var config = QqWhitelistConfigService.Instance.GetInstanceConfig(record.ServerId);
+                    var template = config.GetCommandTemplate(record.IsOnlineAccount);
+
                     _commandExecutor.ExecuteAddCommand(
                         record.ServerId,
-                        "whitelist add {username}",
+                        template,
                         record.PlayerName,
                         record.PlayerUuid
                     );

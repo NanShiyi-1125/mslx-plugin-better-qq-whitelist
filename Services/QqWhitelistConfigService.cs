@@ -147,6 +147,9 @@ public class QqWhitelistConfigService
                     config.ServerId = serverId;
                     if (string.IsNullOrWhiteSpace(config.Slug)) config.Slug = defaultSlug;
                     if (string.IsNullOrWhiteSpace(config.Title)) config.Title = defaultTitle;
+                    if (string.IsNullOrWhiteSpace(config.CommandTemplate)) config.CommandTemplate = "whitelist add {username}";
+                    if (string.IsNullOrWhiteSpace(config.OnlineCommandTemplate)) config.OnlineCommandTemplate = config.CommandTemplate;
+                    if (string.IsNullOrWhiteSpace(config.OfflineCommandTemplate)) config.OfflineCommandTemplate = config.CommandTemplate;
                     return config;
                 }
             }
@@ -163,6 +166,8 @@ public class QqWhitelistConfigService
                 Title = defaultTitle,
                 ExecutionMode = WhitelistExecutionMode.DirectFile,
                 CommandTemplate = "whitelist add {username}",
+                OnlineCommandTemplate = "whitelist add {username}",
+                OfflineCommandTemplate = "whitelist add {username}",
                 MaxAccountsPerQq = 1,
                 AllowedNameRegex = @"^[a-zA-Z0-9_]{3,16}$",
                 CodeExpireMinutes = 5,
@@ -198,10 +203,17 @@ public class QqWhitelistConfigService
             current.Notice = dto.Notice.Trim();
             current.ExecutionMode = (WhitelistExecutionMode)dto.ExecutionMode;
             current.CommandTemplate = string.IsNullOrWhiteSpace(dto.CommandTemplate) ? "whitelist add {username}" : dto.CommandTemplate.Trim();
+            current.OnlineCommandTemplate = string.IsNullOrWhiteSpace(dto.OnlineCommandTemplate)
+                ? current.CommandTemplate
+                : dto.OnlineCommandTemplate.Trim();
+            current.OfflineCommandTemplate = string.IsNullOrWhiteSpace(dto.OfflineCommandTemplate)
+                ? current.CommandTemplate
+                : dto.OfflineCommandTemplate.Trim();
             current.MaxAccountsPerQq = Math.Max(1, dto.MaxAccountsPerQq);
             current.AllowedNameRegex = string.IsNullOrWhiteSpace(dto.AllowedNameRegex) ? @"^[a-zA-Z0-9_]{3,16}$" : dto.AllowedNameRegex.Trim();
             current.CodeExpireMinutes = Math.Clamp(dto.CodeExpireMinutes, 1, 60);
             current.CodeCooldownSeconds = Math.Clamp(dto.CodeCooldownSeconds, 10, 300);
+            current.ReviewEmail = dto.ReviewEmail?.Trim() ?? "";
 
             container[serverId.ToString()] = JObject.FromObject(current);
             SaveRootConfig(root);
@@ -339,6 +351,23 @@ public class QqWhitelistConfigService
         }
     }
 
+    /// <summary>
+    /// 按记录 Id 覆盖更新单条审计记录（用于人工审核后回写状态与令牌）
+    /// </summary>
+    public bool UpdateRecord(WhitelistRecord record)
+    {
+        lock (_lock)
+        {
+            var list = GetAllRecords();
+            var index = list.FindIndex(x => x.Id == record.Id);
+            if (index < 0) return false;
+
+            list[index] = record;
+            SaveAllRecords(list);
+            return true;
+        }
+    }
+
     public void UpdateRecordsStatus(List<WhitelistRecord> updated)
     {
         lock (_lock)
@@ -364,6 +393,7 @@ public class QqWhitelistConfigService
         return GetAllRecords().Count(x => 
             x.ServerId == serverId && 
             x.Status != "Revoked" && 
+            x.Status != "Rejected" &&
             string.Equals(x.Qq.Trim(), cleanQq, StringComparison.OrdinalIgnoreCase)
         );
     }
@@ -374,6 +404,7 @@ public class QqWhitelistConfigService
         return GetAllRecords().Any(x =>
             x.ServerId == serverId &&
             x.Status != "Revoked" &&
+            x.Status != "Rejected" &&
             string.Equals(x.PlayerName.Trim(), clean, StringComparison.OrdinalIgnoreCase)
         );
     }

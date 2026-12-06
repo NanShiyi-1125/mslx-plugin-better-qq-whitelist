@@ -12,10 +12,13 @@ public class InstanceWhitelistConfigDto
     public string Notice { get; set; } = "";
     public int ExecutionMode { get; set; } = 1;
     public string CommandTemplate { get; set; } = "whitelist add {username}";
+    public string OnlineCommandTemplate { get; set; } = "";
+    public string OfflineCommandTemplate { get; set; } = "";
     public int MaxAccountsPerQq { get; set; } = 1;
     public string AllowedNameRegex { get; set; } = @"^[a-zA-Z0-9_]{3,16}$";
     public int CodeExpireMinutes { get; set; } = 5;
     public int CodeCooldownSeconds { get; set; } = 60;
+    public string ReviewEmail { get; set; } = "";
     public bool IsSmtpConfigured { get; set; }
 }
 
@@ -83,6 +86,11 @@ public class ApplyWhitelistRequest
     public string Qq { get; set; } = "";
     public string Code { get; set; } = "";
     public string Username { get; set; } = "";
+
+    /// <summary>
+    /// 账号类型：online = 正版账号；offline = 离线账号；留空时按服务器 online-mode 自动判断
+    /// </summary>
+    public string AccountType { get; set; } = "";
 }
 
 /// <summary>

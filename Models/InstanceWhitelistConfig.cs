@@ -60,9 +60,20 @@ public class InstanceWhitelistConfig
     public WhitelistExecutionMode ExecutionMode { get; set; } = WhitelistExecutionMode.DirectFile;
 
     /// <summary>
-    /// 控制台执行的白名单指令模板（支持占位符：{username}, {uuid}）
+    /// 通用控制台执行的白名单指令模板（支持占位符：{username}, {uuid}）
+    /// 保留用于旧配置兼容，新配置请优先使用按账号类型区分的模板
     /// </summary>
     public string CommandTemplate { get; set; } = "whitelist add {username}";
+
+    /// <summary>
+    /// 正版（在线验证）账号使用的控制台指令模板，留空时回退到通用模板
+    /// </summary>
+    public string OnlineCommandTemplate { get; set; } = "";
+
+    /// <summary>
+    /// 离线账号使用的控制台指令模板，留空时回退到通用模板
+    /// </summary>
+    public string OfflineCommandTemplate { get; set; } = "";
 
     /// <summary>
     /// 单个 QQ 号允许绑定的最大游戏角色数量（默认 1）
@@ -83,4 +94,21 @@ public class InstanceWhitelistConfig
     /// 发送验证码冷却时间（秒，默认 60）
     /// </summary>
     public int CodeCooldownSeconds { get; set; } = 60;
+
+    /// <summary>
+    /// 离线账号申请的人工审核收件邮箱，多个地址使用逗号、分号或空格分隔
+    /// 留空时回退到全局 SMTP 的发件邮箱
+    /// </summary>
+    public string ReviewEmail { get; set; } = "";
+
+    /// <summary>
+    /// 按账号类型取用对应的控制台指令模板，未单独配置时回退到通用模板
+    /// </summary>
+    public string GetCommandTemplate(bool isOnlineAccount)
+    {
+        var specific = isOnlineAccount ? OnlineCommandTemplate : OfflineCommandTemplate;
+        if (!string.IsNullOrWhiteSpace(specific)) return specific.Trim();
+
+        return string.IsNullOrWhiteSpace(CommandTemplate) ? "whitelist add {username}" : CommandTemplate.Trim();
+    }
 }

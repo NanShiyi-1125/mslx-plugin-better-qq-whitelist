@@ -93,6 +93,30 @@ export async function deleteWhitelistRecord(
   });
 }
 
+// 管理端：通过离线账号申请（待审核状态）
+export async function approveWhitelistRecord(
+  serverId: number,
+  recordId: string,
+  client: HttpClient = defaultRequest
+): Promise<string> {
+  const res: any = await client.post({
+    url: `${BASE_URL}/review/${serverId}/${recordId}/approve`,
+  });
+  return res?.message || '已通过该申请';
+}
+
+// 管理端：驳回离线账号申请（待审核状态）
+export async function rejectWhitelistRecord(
+  serverId: number,
+  recordId: string,
+  client: HttpClient = defaultRequest
+): Promise<string> {
+  const res: any = await client.post({
+    url: `${BASE_URL}/review/${serverId}/${recordId}/reject`,
+  });
+  return res?.message || '已驳回该申请';
+}
+
 // 公开端：获取公开申请页面信息
 export async function getPublicServerInfo(
   params: { slug?: string; serverId?: number },
@@ -127,6 +151,7 @@ export async function submitPublicApply(
     qq: string;
     code: string;
     username: string;
+    accountType: 'online' | 'offline';
   },
   client: HttpClient = defaultRequest
 ): Promise<ApplyWhitelistResult> {

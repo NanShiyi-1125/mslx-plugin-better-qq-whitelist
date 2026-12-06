@@ -29,6 +29,7 @@ const errorMessage = ref('');
 const inputQq = ref('');
 const inputCode = ref('');
 const inputUsername = ref('');
+const inputAccountType = ref<'online' | 'offline'>('online');
 
 // 验证码倒计时状态
 const countdown = ref(0);
@@ -60,6 +61,8 @@ const qqMailHint = computed(() => {
 const avatarUrl = computed(() => {
   const u = inputUsername.value.trim();
   if (!u || u.length < 3) return '';
+  // 离线账号没有官方皮肤档案，直接回退到默认头像，避免显示成破损图
+  if (inputAccountType.value === 'offline') return '';
   return `https://mc-heads.net/avatar/${encodeURIComponent(u)}/64`;
 });
 
@@ -172,6 +175,7 @@ const handleSubmit = async () => {
       qq: q,
       code: c,
       username: u,
+      accountType: inputAccountType.value,
     });
 
     applyResult.value = res;
@@ -222,7 +226,13 @@ const handleReset = () => {
 
       <div>
         <h2 class="text-xl font-bold text-[var(--td-text-color-primary)] m-0">
-          {{ applyResult.status === 'Pending' ? '申请已成功登记' : '白名单申请成功' }}
+          {{
+            applyResult.status === 'PendingReview'
+              ? '申请已提交，等待审核'
+              : applyResult.status === 'Pending'
+                ? '申请已成功登记'
+                : '白名单申请成功'
+          }}
         </h2>
         <p class="text-xs sm:text-sm text-[var(--td-text-color-secondary)] mt-1 leading-relaxed">
           {{ applyResult.message }}
@@ -240,6 +250,12 @@ const handleReset = () => {
           <span class="font-mono font-bold text-blue-600 dark:text-blue-400 text-sm">{{ applyResult.playerName }}</span>
         </div>
         <div class="flex items-center justify-between">
+          <span class="text-[var(--td-text-color-placeholder)]">账号类型:</span>
+          <span class="font-medium text-[var(--td-text-color-primary)]">
+            {{ inputAccountType === 'online' ? '正版账号' : '离线账号' }}
+          </span>
+        </div>
+        <div class="flex items-center justify-between">
           <span class="text-[var(--td-text-color-placeholder)]">绑定 QQ:</span>
           <span class="font-mono text-[var(--td-text-color-primary)]">{{ inputQq }}</span>
         </div>
@@ -252,6 +268,7 @@ const handleReset = () => {
         <div class="flex items-center justify-between">
           <span class="text-[var(--td-text-color-placeholder)]">状态:</span>
           <span v-if="applyResult.status === 'Pending'" class="text-amber-500 font-medium">待开机自动载入</span>
+          <span v-else-if="applyResult.status === 'PendingReview'" class="text-amber-500 font-medium">待管理员审核</span>
           <span v-else class="text-emerald-500 font-medium">已即时生效</span>
         </div>
       </div>
@@ -387,7 +404,23 @@ const handleReset = () => {
           </t-input>
         </div>
 
-        <!-- 步骤 3: 游戏角色名 -->
+        <!-- 步骤 3: 账号类型 -->
+        <div class="flex flex-col gap-1.5">
+          <label class="text-xs font-semibold text-slate-700 dark:text-slate-300">
+            账号类型
+          </label>
+          <t-radio-group v-model="inputAccountType" variant="default-filled" size="large">
+            <t-radio-button value="online">正版账号</t-radio-button>
+            <t-radio-button value="offline">离线账号</t-radio-button>
+          </t-radio-group>
+          <p class="text-[11px] leading-relaxed text-slate-400 m-0">
+            {{ inputAccountType === 'online'
+              ? '将通过 Mojang 官方档案核对并写入正版 UUID，请填写正版账号的游戏 ID。'
+              : '将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。' }}
+          </p>
+        </div>
+
+        <!-- 步骤 4: 游戏角色名 -->
         <div class="flex flex-col gap-1.5">
           <label class="text-xs font-semibold text-slate-700 dark:text-slate-300">
             Minecraft 游戏角色名 (Game ID)

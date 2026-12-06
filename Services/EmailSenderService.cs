@@ -242,4 +242,123 @@ public class EmailSenderService
             return (false, $"验证邮件发送失败: {ex.Message}");
         }
     }
+
+    /// <summary>
+    /// 生成离线账号人工审核邮件 HTML 正文（含一键通过 / 驳回链接）
+    /// </summary>
+    public static string BuildReviewHtmlTemplate(
+        string serverName,
+        string playerName,
+        string uuid,
+        string qq,
+        string appliedAt,
+        string approveUrl,
+        string rejectUrl)
+    {
+        return $@"<!DOCTYPE html>
+<html lang=""zh-CN"">
+<head>
+  <meta charset=""UTF-8"">
+  <title>【{serverName}】离线账号白名单审核</title>
+</head>
+<body style=""margin: 0; padding: 28px 16px; background-color: #f4f6f8; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1f2937;"">
+  <table role=""presentation"" border=""0"" cellpadding=""0"" cellspacing=""0"" width=""100%"" style=""max-width: 520px; margin: 0 auto; background-color: #ffffff; border-radius: 16px; border: 1px solid #e5e7eb; padding: 32px;"">
+    <tr>
+      <td>
+        <div style=""display: inline-block; padding: 3px 8px; background-color: #fff7ed; border: 1px solid #fed7aa; border-radius: 6px; font-size: 11px; font-weight: 600; color: #c2410c; letter-spacing: 0.5px;"">
+          离线账号 · 人工审核
+        </div>
+        <h2 style=""margin: 12px 0 6px 0; font-size: 20px; font-weight: 700; color: #0052d9; line-height: 1.3;"">
+          {serverName}
+        </h2>
+        <p style=""margin: 0 0 20px 0; font-size: 14px; color: #4b5563; line-height: 1.6;"">
+          有玩家以<strong>离线账号</strong>身份申请加入白名单，需要您确认后才会真正写入。请核对以下信息：
+        </p>
+        <table border=""0"" cellpadding=""7"" cellspacing=""0"" width=""100%"" style=""background-color: #f8fafc; border-radius: 8px; font-size: 13px; color: #475569; margin-bottom: 22px;"">
+          <tr><td width=""96"" style=""color: #64748b;"">游戏 ID:</td><td><strong style=""color: #1f2937; font-size: 14px;"">{playerName}</strong></td></tr>
+          <tr><td style=""color: #64748b;"">离线 UUID:</td><td style=""font-family: Consolas, monospace; font-size: 12px;"">{uuid}</td></tr>
+          <tr><td style=""color: #64748b;"">申请 QQ:</td><td>{qq}</td></tr>
+          <tr><td style=""color: #64748b;"">提交时间:</td><td>{appliedAt}</td></tr>
+        </table>
+        <div style=""margin-bottom: 10px;"">
+          <a href=""{approveUrl}"" style=""display: inline-block; padding: 11px 22px; margin: 0 8px 8px 0; background-color: #0052d9; color: #ffffff; text-decoration: none; border-radius: 8px; font-size: 14px; font-weight: 600;"">
+            通过并加入白名单
+          </a>
+          <a href=""{rejectUrl}"" style=""display: inline-block; padding: 11px 22px; margin: 0 0 8px 0; background-color: #f1f5f9; color: #b91c1c; border: 1px solid #e2e8f0; text-decoration: none; border-radius: 8px; font-size: 14px; font-weight: 600;"">
+            驳回申请
+          </a>
+        </div>
+        <p style=""margin: 0 0 18px 0; font-size: 12px; color: #94a3b8; line-height: 1.6;"">
+          链接为一次性凭证，处理后会立即失效；也可登录 MSLX 面板在「QQ白名单」的申请记录中直接审核。
+        </p>
+        <div style=""padding-top: 16px; border-top: 1px solid #f1f5f9; text-align: center; font-size: 12px; color: #9ca3af; line-height: 1.5;"">
+          此邮件由 MSLX 白名单助手系统自动投递。
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>";
+    }
+
+    /// <summary>
+    /// 向管理员投递离线账号审核通知邮件
+    /// </summary>
+    public async Task<(bool Success, string Message)> SendReviewRequestAsync(
+        SmtpConfig config,
+        IEnumerable<string> toEmails,
+        string serverName,
+        string playerName,
+        string uuid,
+        string qq,
+        string approveUrl,
+        string rejectUrl,
+        string appliedAt)
+    {
+        if (string.IsNullOrWhiteSpace(config.FromEmail))
+        {
+            return (false, "系统尚未配置发件邮箱，无法投递审核通知");
+        }
+
+        var targets = toEmails
+            .Where(x => !string.IsNullOrWhiteSpace(x) && x.Contains('@'))
+            .Select(x => x.Trim())
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .ToList();
+
+        if (targets.Count == 0)
+        {
+            return (false, "未配置有效的管理员审核邮箱");
+        }
+
+        try
+        {
+            using var client = await CreateConnectedClientAsync(config);
+
+            var message = new MimeMessage();
+            message.From.Add(new MailboxAddress(config.FromName, config.FromEmail));
+            foreach (var mail in targets)
+            {
+                message.To.Add(new MailboxAddress(mail, mail));
+            }
+
+            message.Subject = $"【{serverName}】离线账号白名单审核：{playerName}";
+
+            var bodyBuilder = new BodyBuilder
+            {
+                HtmlBody = BuildReviewHtmlTemplate(serverName, playerName, uuid, qq, appliedAt, approveUrl, rejectUrl)
+            };
+            message.Body = bodyBuilder.ToMessageBody();
+
+            await client.SendAsync(message);
+            await client.DisconnectAsync(true);
+
+            return (true, $"审核通知已投递至 {string.Join("、", targets)}");
+        }
+        catch (Exception ex)
+        {
+            SDK.MSLX.Logger.Error($"[QqWhitelist] 投递离线账号审核通知失败: {ex.Message}");
+            return (false, $"审核通知邮件发送失败: {ex.Message}");
+        }
+    }
 }

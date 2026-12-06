@@ -6,10 +6,13 @@ export interface InstanceWhitelistConfig {
   notice: string;
   executionMode: number; // 1: 在线离线均可(改写文件), 2: 仅在线, 3: 在线离线均可(开启后填充)
   commandTemplate: string;
+  onlineCommandTemplate: string;
+  offlineCommandTemplate: string;
   maxAccountsPerQq: number;
   allowedNameRegex: string;
   codeExpireMinutes: number;
   codeCooldownSeconds: number;
+  reviewEmail: string;
   isSmtpConfigured: boolean;
 }
 
@@ -36,6 +39,7 @@ export interface WhitelistRecord {
   clientIp: string;
   status: 'Active' | 'Pending' | 'Revoked' | string;
   appliedMode: number;
+  isOnlineAccount: boolean;
 }
 
 export interface PublicServerInfo {

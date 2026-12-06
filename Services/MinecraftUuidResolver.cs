@@ -165,6 +165,21 @@ public class MinecraftUuidResolver
     }
 
     /// <summary>
+    /// 按玩家自选的账号类型解析 UUID
+    /// 正版账号：优先 Mojang 官方档案，查不到时回退 usercache，仍为空则返回 null 交由调用方提示
+    /// 离线账号：直接使用标准离线 UUIDv3 秒算
+    /// </summary>
+    public async Task<string?> ResolveUuidByAccountTypeAsync(string serverBasePath, string username, bool isOnlineAccount)
+    {
+        if (!isOnlineAccount) return GetOfflinePlayerUuid(username);
+
+        var onlineUuid = await GetOnlinePlayerUuidAsync(username);
+        if (!string.IsNullOrWhiteSpace(onlineUuid)) return onlineUuid;
+
+        return TryGetUuidFromUserCache(serverBasePath, username);
+    }
+
+    /// <summary>
     /// 综合解析玩家 UUID：
     /// 1. 优先查 usercache.json；
     /// 2. 若是正版服，尝试联网查正版 UUID；若查不到则降级离线；

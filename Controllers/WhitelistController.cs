@@ -52,10 +52,13 @@ public class WhitelistController : ControllerBase
                 Notice = config.Notice,
                 ExecutionMode = (int)config.ExecutionMode,
                 CommandTemplate = config.CommandTemplate,
+                OnlineCommandTemplate = config.GetCommandTemplate(true),
+                OfflineCommandTemplate = config.GetCommandTemplate(false),
                 MaxAccountsPerQq = config.MaxAccountsPerQq,
                 AllowedNameRegex = config.AllowedNameRegex,
                 CodeExpireMinutes = config.CodeExpireMinutes,
                 CodeCooldownSeconds = config.CodeCooldownSeconds,
+                ReviewEmail = config.ReviewEmail,
                 IsSmtpConfigured = _configService.IsSmtpConfigured()
             };
 
@@ -188,7 +191,8 @@ public class WhitelistController : ControllerBase
                 CreatedAt = r.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss"),
                 r.ClientIp,
                 r.Status,
-                r.AppliedMode
+                r.AppliedMode,
+                r.IsOnlineAccount
             });
             return Ok(new { code = 200, data = dtos, message = "获取成功" });
         }
@@ -210,6 +214,44 @@ public class WhitelistController : ControllerBase
             }
 
             return BadRequest(new { code = 400, message = "目标记录不存在或撤销失败" });
+        }
+        catch (Exception ex)
+        {
+            return BadRequest(new { code = 400, message = ex.Message });
+        }
+    }
+
+    /// <summary>
+    /// 管理端：通过离线账号申请
+    /// </summary>
+    [HttpPost("review/{serverId}/{recordId}/approve")]
+    public IActionResult ApproveReview(uint serverId, string recordId)
+    {
+        try
+        {
+            var (success, message) = _applicationService.ReviewById(serverId, recordId, true);
+            return success
+                ? Ok(new { code = 200, message })
+                : BadRequest(new { code = 400, message });
+        }
+        catch (Exception ex)
+        {
+            return BadRequest(new { code = 400, message = ex.Message });
+        }
+    }
+
+    /// <summary>
+    /// 管理端：驳回离线账号申请
+    /// </summary>
+    [HttpPost("review/{serverId}/{recordId}/reject")]
+    public IActionResult RejectReview(uint serverId, string recordId)
+    {
+        try
+        {
+            var (success, message) = _applicationService.ReviewById(serverId, recordId, false);
+            return success
+                ? Ok(new { code = 200, message })
+                : BadRequest(new { code = 400, message });
         }
         catch (Exception ex)
         {
@@ -349,13 +391,16 @@ public class WhitelistController : ControllerBase
         try
         {
             var clientIp = GetClientIp();
+            var reviewBaseUrl = $"{Request.Scheme}://{Request.Host}";
             var result = await _applicationService.ApplyWhitelistAsync(
                 request.Slug,
                 request.ServerId,
                 request.Qq,
                 request.Code,
                 request.Username,
-                clientIp
+                request.AccountType,
+                clientIp,
+                reviewBaseUrl
             );
 
             if (result.Success)
@@ -369,6 +414,50 @@ public class WhitelistController : ControllerBase
         {
             return BadRequest(new { code = 400, message = $"申请白名单失败: {ex.Message}" });
         }
+    }
+
+    /// <summary>
+    /// 公开：管理员邮件内的一键审核入口（通过 / 驳回）
+    /// </summary>
+    [HttpGet("public/review")]
+    [AllowAnonymous]
+    public IActionResult ReviewByToken([FromQuery] string? token, [FromQuery] string? action)
+    {
+        var approve = string.Equals(action, "approve", StringComparison.OrdinalIgnoreCase);
+        (bool Success, string Message) result;
+        try
+        {
+            result = _applicationService.ReviewByToken(token, approve);
+        }
+        catch (Exception ex)
+        {
+            result = (false, $"审核处理异常: {ex.Message}");
+        }
+
+        var title = result.Success ? (approve ? "审核已通过" : "申请已驳回") : "审核未完成";
+        var color = result.Success ? "#10b981" : "#ef4444";
+        var icon = result.Success ? "✓" : "!";
+        var safeTitle = System.Net.WebUtility.HtmlEncode(title);
+        var safeMessage = System.Net.WebUtility.HtmlEncode(result.Message);
+
+        var html = $@"<!DOCTYPE html>
+<html lang=""zh-CN"">
+<head>
+  <meta charset=""UTF-8"">
+  <meta name=""viewport"" content=""width=device-width, initial-scale=1.0"">
+  <title>{safeTitle}</title>
+</head>
+<body style=""margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f4f6f8;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;"">
+  <div style=""max-width:440px;width:calc(100% - 32px);background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:32px;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.05);box-sizing:border-box;"">
+    <div style=""width:56px;height:56px;margin:0 auto 16px;border-radius:50%;background:{color}1a;color:{color};display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;"">{icon}</div>
+    <h1 style=""margin:0 0 10px;font-size:20px;color:#1f2937;"">{safeTitle}</h1>
+    <p style=""margin:0;font-size:14px;line-height:1.7;color:#4b5563;"">{safeMessage}</p>
+    <p style=""margin:22px 0 0;font-size:12px;color:#9ca3af;"">MSLX 白名单助手</p>
+  </div>
+</body>
+</html>";
+
+        return Content(html, "text/html; charset=utf-8");
     }
 
     #endregion

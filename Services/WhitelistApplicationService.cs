@@ -193,7 +193,9 @@ public class WhitelistApplicationService
         string qq,
         string code,
         string username,
-        string clientIp)
+        string accountType,
+        string clientIp,
+        string reviewBaseUrl)
     {
         var cleanQq = qq?.Trim() ?? "";
         var cleanName = username?.Trim() ?? "";
@@ -229,6 +231,31 @@ public class WhitelistApplicationService
             return new ApplyWhitelistResult { Success = false, Message = "游戏名不符合格式要求，请输入合法的游戏 ID" };
         }
 
+        // 账号类型：online = 正版账号；offline = 离线账号；留空时沿用旧的自动判断逻辑
+        var cleanType = accountType?.Trim().ToLowerInvariant() ?? "";
+        bool? declaredOnline = cleanType switch
+        {
+            "" => null,
+            "online" => true,
+            "offline" => false,
+            _ => null
+        };
+
+        if (cleanType.Length > 0 && declaredOnline == null)
+        {
+            return new ApplyWhitelistResult { Success = false, Message = "账号类型参数无效，请选择正版账号或离线账号" };
+        }
+
+        var serverOnlineMode = _uuidResolver.IsServerOnlineMode(server.Base);
+        if (declaredOnline == false && serverOnlineMode)
+        {
+            return new ApplyWhitelistResult
+            {
+                Success = false,
+                Message = "该服务器开启了正版验证，离线账号无法进入，请选择正版账号后重新申请"
+            };
+        }
+
         // 检查模式 2（仅在线时开放申请）
         var isOnline = IsServerOnline(config.ServerId);
         if (config.ExecutionMode == WhitelistExecutionMode.OnlineOnly && !isOnline)
@@ -256,8 +283,70 @@ public class WhitelistApplicationService
             return new ApplyWhitelistResult { Success = false, Message = verifyMsg };
         }
 
-        // 解析 UUID
-        var uuid = await _uuidResolver.ResolvePlayerUuidAsync(server.Base, cleanName);
+        // 解析 UUID：玩家显式选择了账号类型时严格按其类型解析，未选择时沿用旧行为
+        var isOnlineAccount = declaredOnline ?? serverOnlineMode;
+        var uuid = declaredOnline == null
+            ? await _uuidResolver.ResolvePlayerUuidAsync(server.Base, cleanName)
+            : await _uuidResolver.ResolveUuidByAccountTypeAsync(server.Base, cleanName, isOnlineAccount);
+
+        if (string.IsNullOrWhiteSpace(uuid))
+        {
+            return new ApplyWhitelistResult
+            {
+                Success = false,
+                Message = $"未在 Mojang 正版档案中找到 '{cleanName}'，请确认名称拼写，或改选离线账号后重新申请"
+            };
+        }
+
+        // 按账号类型取用对应的控制台指令模板
+        var commandTemplate = config.GetCommandTemplate(isOnlineAccount);
+
+        // 离线账号：不立即写入白名单，先落库为待审核并邮件通知管理员
+        if (!isOnlineAccount)
+        {
+            var pendingRecord = new WhitelistRecord
+            {
+                ServerId = config.ServerId,
+                Qq = cleanQq,
+                PlayerName = cleanName,
+                PlayerUuid = uuid,
+                CreatedAt = DateTime.UtcNow,
+                ClientIp = clientIp,
+                Status = "PendingReview",
+                AppliedMode = (int)config.ExecutionMode,
+                IsOnlineAccount = false,
+                ReviewToken = Guid.NewGuid().ToString("N") + Guid.NewGuid().ToString("N"),
+                ReviewRequestedAt = DateTime.UtcNow
+            };
+
+            _configService.AddRecord(pendingRecord);
+
+            var (mailOk, mailMsg) = await SendReviewNotificationAsync(
+                config,
+                publicInfo.Title,
+                pendingRecord,
+                reviewBaseUrl);
+
+            if (!mailOk)
+            {
+                // 通知发不出去，撤销这条待审核记录，避免留下管理员看不到的悬空申请
+                _configService.RemoveRecord(config.ServerId, pendingRecord.Id);
+                return new ApplyWhitelistResult
+                {
+                    Success = false,
+                    Message = $"审核通知发送失败，申请未提交：{mailMsg}"
+                };
+            }
+
+            return new ApplyWhitelistResult
+            {
+                Success = true,
+                Message = "离线账号申请已提交，已邮件通知管理员审核。审核通过后白名单才会生效。",
+                PlayerName = cleanName,
+                PlayerUuid = uuid,
+                Status = "PendingReview"
+            };
+        }
 
         var finalStatus = "Active";
 
@@ -267,7 +356,7 @@ public class WhitelistApplicationService
             case WhitelistExecutionMode.DirectFile: // 模式 1：在线发指令并落盘，离线精准改写 whitelist.json
                 if (isOnline)
                 {
-                    _commandExecutor.ExecuteAddCommand(config.ServerId, config.CommandTemplate, cleanName, uuid);
+                    _commandExecutor.ExecuteAddCommand(config.ServerId, commandTemplate, cleanName, uuid);
                 }
                 else
                 {
@@ -280,13 +369,13 @@ public class WhitelistApplicationService
                 break;
 
             case WhitelistExecutionMode.OnlineOnly: // 模式 2：仅在线时执行
-                _commandExecutor.ExecuteAddCommand(config.ServerId, config.CommandTemplate, cleanName, uuid);
+                _commandExecutor.ExecuteAddCommand(config.ServerId, commandTemplate, cleanName, uuid);
                 break;
 
             case WhitelistExecutionMode.QueueReplay: // 模式 3：在线发指令，离线入队开机重放
                 if (isOnline)
                 {
-                    _commandExecutor.ExecuteAddCommand(config.ServerId, config.CommandTemplate, cleanName, uuid);
+                    _commandExecutor.ExecuteAddCommand(config.ServerId, commandTemplate, cleanName, uuid);
                 }
                 else
                 {
@@ -305,7 +394,8 @@ public class WhitelistApplicationService
             CreatedAt = DateTime.UtcNow,
             ClientIp = clientIp,
             Status = finalStatus,
-            AppliedMode = (int)config.ExecutionMode
+            AppliedMode = (int)config.ExecutionMode,
+            IsOnlineAccount = isOnlineAccount
         };
 
         _configService.AddRecord(record);
@@ -316,9 +406,10 @@ public class WhitelistApplicationService
             _pendingQueue.Enqueue(record);
         }
 
+        var accountLabel = isOnlineAccount ? "正版账号" : "离线账号";
         var successMsg = finalStatus == "Pending"
             ? $"白名单申请已登记！当前服务器离线，系统将在开机就绪后自动为您载入白名单。"
-            : $"恭喜，白名单申请成功！您现在可以使用游戏 ID '{cleanName}' 登录服务器。";
+            : $"恭喜，白名单申请成功！已按{accountLabel}的 UUID 写入白名单，您现在可以使用游戏 ID '{cleanName}' 登录服务器。";
 
         return new ApplyWhitelistResult
         {
@@ -351,5 +442,173 @@ public class WhitelistApplicationService
         }
 
         return _configService.RemoveRecord(serverId, recordId);
+    }
+
+    /// <summary>
+    /// 向管理员发送离线账号审核通知
+    /// </summary>
+    private async Task<(bool Success, string Message)> SendReviewNotificationAsync(
+        InstanceWhitelistConfig config,
+        string serverTitle,
+        WhitelistRecord record,
+        string reviewBaseUrl)
+    {
+        var smtp = _configService.GetSmtpConfig();
+        var adminMails = SplitEmails(config.ReviewEmail);
+        if (adminMails.Count == 0)
+        {
+            adminMails = SplitEmails(smtp.FromEmail);
+        }
+
+        var baseUrl = string.IsNullOrWhiteSpace(reviewBaseUrl) ? "" : reviewBaseUrl.TrimEnd('/');
+        var approveUrl = $"{baseUrl}/api/plugin/mslx-plugin-qq-whitelist/whitelist/public/review?token={record.ReviewToken}&action=approve";
+        var rejectUrl = $"{baseUrl}/api/plugin/mslx-plugin-qq-whitelist/whitelist/public/review?token={record.ReviewToken}&action=reject";
+
+        return await _emailService.SendReviewRequestAsync(
+            smtp,
+            adminMails,
+            serverTitle,
+            record.PlayerName,
+            record.PlayerUuid,
+            record.Qq,
+            approveUrl,
+            rejectUrl,
+            record.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss"));
+    }
+
+    private static List<string> SplitEmails(string? raw)
+    {
+        if (string.IsNullOrWhiteSpace(raw)) return new List<string>();
+
+        return raw
+            .Split(new[] { ',', ';', ' ', '\n', '\r', '\t' }, StringSplitOptions.RemoveEmptyEntries)
+            .Select(x => x.Trim())
+            .Where(x => x.Contains('@'))
+            .Distinct(StringComparer.OrdinalIgnoreCase)
+            .ToList();
+    }
+
+    /// <summary>
+    /// 按审核令牌处理离线账号申请（邮件一键审核）
+    /// </summary>
+    public (bool Success, string Message) ReviewByToken(string? token, bool approve)
+    {
+        if (string.IsNullOrWhiteSpace(token))
+        {
+            return (false, "审核令牌无效");
+        }
+
+        var record = _configService.GetAllRecords()
+            .FirstOrDefault(x => string.Equals(x.ReviewToken, token.Trim(), StringComparison.Ordinal));
+
+        if (record == null)
+        {
+            return (false, "审核链接无效或已被处理");
+        }
+
+        if (record.Status != "PendingReview")
+        {
+            return (false, "该申请已被处理，无需重复审核");
+        }
+
+        return ReviewRecord(record, approve);
+    }
+
+    /// <summary>
+    /// 管理员在面板中按记录 ID 处理离线账号申请
+    /// </summary>
+    public (bool Success, string Message) ReviewById(uint serverId, string recordId, bool approve)
+    {
+        var record = _configService.GetRecordsByServerId(serverId).FirstOrDefault(x => x.Id == recordId);
+        if (record == null) return (false, "目标记录不存在");
+        if (record.Status != "PendingReview") return (false, "该申请不是待审核状态");
+
+        return ReviewRecord(record, approve);
+    }
+
+    private (bool Success, string Message) ReviewRecord(WhitelistRecord record, bool approve)
+    {
+        if (!approve)
+        {
+            record.Status = "Rejected";
+            record.ReviewToken = "";
+            _configService.UpdateRecord(record);
+            return (true, $"已驳回玩家 {record.PlayerName} 的离线账号申请");
+        }
+
+        var config = _configService.GetInstanceConfig(record.ServerId);
+        var server = SDK.MSLX.Config.Servers.GetServer(record.ServerId);
+        if (server == null)
+        {
+            return (false, "目标服务器实例不存在，无法写入白名单");
+        }
+
+        // 审核时再次确认同名角色没有被其他申请占用
+        var conflict = _configService.GetAllRecords().Any(x =>
+            x.ServerId == record.ServerId &&
+            x.Id != record.Id &&
+            (x.Status == "Active" || x.Status == "Pending") &&
+            string.Equals(x.PlayerName.Trim(), record.PlayerName.Trim(), StringComparison.OrdinalIgnoreCase));
+
+        if (conflict)
+        {
+            record.Status = "Rejected";
+            record.ReviewToken = "";
+            _configService.UpdateRecord(record);
+            return (false, $"角色 {record.PlayerName} 已在白名单中，本次申请已自动驳回");
+        }
+
+        var isOnline = IsServerOnline(record.ServerId);
+        var template = config.GetCommandTemplate(false);
+        var newStatus = "Active";
+
+        switch (config.ExecutionMode)
+        {
+            case WhitelistExecutionMode.DirectFile:
+                if (isOnline)
+                {
+                    _commandExecutor.ExecuteAddCommand(record.ServerId, template, record.PlayerName, record.PlayerUuid);
+                }
+                else
+                {
+                    var fileRes = _fileWriter.AddPlayer(server.Base, record.PlayerName, record.PlayerUuid);
+                    if (!fileRes.Success)
+                    {
+                        return (false, fileRes.Message);
+                    }
+                }
+                break;
+
+            case WhitelistExecutionMode.OnlineOnly:
+                if (!isOnline)
+                {
+                    return (false, "服务器当前离线，无法下发指令，请开机后再审核通过");
+                }
+                _commandExecutor.ExecuteAddCommand(record.ServerId, template, record.PlayerName, record.PlayerUuid);
+                break;
+
+            case WhitelistExecutionMode.QueueReplay:
+                if (isOnline)
+                {
+                    _commandExecutor.ExecuteAddCommand(record.ServerId, template, record.PlayerName, record.PlayerUuid);
+                }
+                else
+                {
+                    newStatus = "Pending";
+                }
+                break;
+        }
+
+        record.Status = newStatus;
+        record.ReviewToken = "";
+        _configService.UpdateRecord(record);
+
+        if (newStatus == "Pending")
+        {
+            _pendingQueue.Enqueue(record);
+            return (true, $"已通过 {record.PlayerName} 的申请，服务器开机就绪后将自动载入白名单");
+        }
+
+        return (true, $"已通过 {record.PlayerName} 的离线账号申请，白名单已生效");
     }
 }

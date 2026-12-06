@@ -15,6 +15,8 @@ import {
   saveInstanceWhitelistConfig,
   getWhitelistRecords,
   deleteWhitelistRecord,
+  approveWhitelistRecord,
+  rejectWhitelistRecord,
 } from '../api/whitelist';
 import SmtpSettingsDialog from './SmtpSettingsDialog.vue';
 import type { InstanceWhitelistConfig, WhitelistRecord } from '../types';
@@ -49,10 +51,13 @@ const formData = ref<InstanceWhitelistConfig>({
   notice: '请如实填写 QQ 号及 Minecraft 游戏 ID，严禁作弊或利用白名单扰乱服务器秩序。',
   executionMode: 1, // 1: 改写配置文件 (默认首选), 2: 仅在线, 3: 开启后填充
   commandTemplate: 'whitelist add {username}',
+  onlineCommandTemplate: 'whitelist add {username}',
+  offlineCommandTemplate: 'whitelist add {username}',
   maxAccountsPerQq: 1,
   allowedNameRegex: '^[a-zA-Z0-9_]{3,16}$',
   codeExpireMinutes: 5,
   codeCooldownSeconds: 60,
+  reviewEmail: '',
   isSmtpConfigured: false,
 });
 
@@ -108,10 +113,13 @@ const loadConfig = async () => {
         notice: res.notice || '请如实填写 QQ 号及 Minecraft 游戏 ID，严禁作弊或利用白名单扰乱服务器秩序。',
         executionMode: res.executionMode || 1,
         commandTemplate: res.commandTemplate || 'whitelist add {username}',
+        onlineCommandTemplate: res.onlineCommandTemplate || res.commandTemplate || 'whitelist add {username}',
+        offlineCommandTemplate: res.offlineCommandTemplate || res.commandTemplate || 'whitelist add {username}',
         maxAccountsPerQq: res.maxAccountsPerQq || 1,
         allowedNameRegex: res.allowedNameRegex || '^[a-zA-Z0-9_]{3,16}$',
         codeExpireMinutes: res.codeExpireMinutes || 5,
         codeCooldownSeconds: res.codeCooldownSeconds || 60,
+        reviewEmail: res.reviewEmail || '',
         isSmtpConfigured: res.isSmtpConfigured ?? false,
       };
     }
@@ -175,6 +183,26 @@ const handleRevokeRecord = async (record: WhitelistRecord) => {
   }
 };
 
+const handleApproveRecord = async (record: WhitelistRecord) => {
+  try {
+    const msg = await approveWhitelistRecord(currentServerId.value, record.id, httpClient);
+    MessagePlugin.success(msg);
+    await loadRecords();
+  } catch (err: any) {
+    MessagePlugin.error(err?.message || '审核通过失败');
+  }
+};
+
+const handleRejectRecord = async (record: WhitelistRecord) => {
+  try {
+    const msg = await rejectWhitelistRecord(currentServerId.value, record.id, httpClient);
+    MessagePlugin.success(msg);
+    await loadRecords();
+  } catch (err: any) {
+    MessagePlugin.error(err?.message || '驳回失败');
+  }
+};
+
 const handleSave = async () => {
   if (!currentServerId.value) return;
 
@@ -194,6 +222,9 @@ const handleSave = async () => {
         title: formData.value.title.trim(),
         notice: formData.value.notice.trim(),
         commandTemplate: formData.value.commandTemplate.trim(),
+        onlineCommandTemplate: formData.value.onlineCommandTemplate.trim(),
+        offlineCommandTemplate: formData.value.offlineCommandTemplate.trim(),
+        reviewEmail: formData.value.reviewEmail.trim(),
         allowedNameRegex: formData.value.allowedNameRegex.trim(),
       },
       httpClient
@@ -211,6 +242,7 @@ const handleSave = async () => {
 const tableColumns = [
   { colKey: 'qq', title: 'QQ 号', width: 120 },
   { colKey: 'playerName', title: 'Minecraft 游戏 ID', width: 150 },
+  { colKey: 'isOnlineAccount', title: '账号类型', width: 100 },
   { colKey: 'createdAt', title: '申请时间 (服务器时区)', width: 170 },
   { colKey: 'clientIp', title: '申请 IP', width: 130 },
   { colKey: 'status', title: '状态', width: 100 },
@@ -366,16 +398,36 @@ const tableColumns = [
         </div>
       </div>
 
-      <!-- 控制台指令模板 -->
+      <!-- 控制台指令模板（按账号类型拆分） -->
       <div class="flex flex-col md:flex-row md:items-start justify-between p-3 md:p-4 border-b border-dashed border-[var(--td-component-border)] hover:bg-[var(--td-bg-color-secondarycontainer)] transition-colors rounded-xl">
         <div class="flex-1 pr-0 md:pr-8 mb-3 md:mb-0 min-w-[200px]">
           <div class="text-sm font-medium text-[var(--td-text-color-primary)] leading-snug">控制台执行指令模板</div>
           <div class="text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed">
-            向服务端发送的指令，占位符为 {username} 与 {uuid}；装有 EasyWhitelist 等插件的服务器可自定义为 easywhitelist add {username}。
+            按玩家申报的账号类型分别下发指令，占位符为 {username} 与 {uuid}。混开服务器常用登录插件区分正版与离线账号，例如正版走 easywhitelist add {username}，离线走 easywhitelist add {username} {uuid}。
+          </div>
+        </div>
+        <div class="w-full md:w-[340px] shrink-0 flex flex-col gap-3">
+          <div class="flex flex-col gap-1">
+            <span class="text-[11px] text-[var(--td-text-color-secondary)]">正版账号指令模板</span>
+            <t-input v-model="formData.onlineCommandTemplate" placeholder="whitelist add {username}" clearable />
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="text-[11px] text-[var(--td-text-color-secondary)]">离线账号指令模板</span>
+            <t-input v-model="formData.offlineCommandTemplate" placeholder="whitelist add {username}" clearable />
+          </div>
+        </div>
+      </div>
+
+      <!-- 离线账号人工审核邮箱 -->
+      <div class="flex flex-col md:flex-row md:items-start justify-between p-3 md:p-4 border-b border-dashed border-[var(--td-component-border)] hover:bg-[var(--td-bg-color-secondarycontainer)] transition-colors rounded-xl">
+        <div class="flex-1 pr-0 md:pr-8 mb-3 md:mb-0 min-w-[200px]">
+          <div class="text-sm font-medium text-[var(--td-text-color-primary)] leading-snug">离线账号审核通知邮箱</div>
+          <div class="text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed">
+            离线账号的申请不会直接生效，系统会把玩家的名称、离线 UUID 与 QQ 发送到这些邮箱，管理员点击邮件里的链接通过后才会写入白名单。多个地址用逗号分隔，留空时回退到全局发件邮箱。
           </div>
         </div>
         <div class="w-full md:w-[340px] shrink-0">
-          <t-input v-model="formData.commandTemplate" placeholder="whitelist add {username}" clearable />
+          <t-input v-model="formData.reviewEmail" placeholder="admin@example.com" clearable />
         </div>
       </div>
 
@@ -468,6 +520,10 @@ const tableColumns = [
           <template #playerName="{ row }">
             <span class="font-medium text-[var(--td-text-color-primary)]">{{ row.playerName }}</span>
           </template>
+          <template #isOnlineAccount="{ row }">
+            <t-tag v-if="row.isOnlineAccount" theme="primary" variant="light" size="small">正版</t-tag>
+            <t-tag v-else theme="default" variant="light" size="small">离线</t-tag>
+          </template>
           <template #createdAt="{ row }">
             <span class="text-xs font-mono text-[var(--td-text-color-secondary)]">{{ row.createdAt }}</span>
           </template>
@@ -477,10 +533,21 @@ const tableColumns = [
           <template #status="{ row }">
             <t-tag v-if="row.status === 'Active'" theme="success" variant="light" size="small">生效中</t-tag>
             <t-tag v-else-if="row.status === 'Pending'" theme="warning" variant="light" size="small">待生效</t-tag>
+            <t-tag v-else-if="row.status === 'PendingReview'" theme="warning" variant="outline" size="small">待审核</t-tag>
+            <t-tag v-else-if="row.status === 'Rejected'" theme="danger" variant="light" size="small">已驳回</t-tag>
             <t-tag v-else theme="default" variant="light" size="small">已撤销</t-tag>
           </template>
           <template #action="{ row }">
+            <template v-if="row.status === 'PendingReview'">
+              <t-button size="small" variant="text" theme="primary" @click="handleApproveRecord(row)">
+                通过
+              </t-button>
+              <t-button size="small" variant="text" theme="danger" @click="handleRejectRecord(row)">
+                驳回
+              </t-button>
+            </template>
             <t-popconfirm
+              v-else
               content="确认撤销该玩家的白名单资格吗？"
               theme="danger"
               @confirm="handleRevokeRecord(row)"
