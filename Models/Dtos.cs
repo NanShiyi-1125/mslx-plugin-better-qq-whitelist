@@ -23,6 +23,8 @@ public class InstanceWhitelistConfigDto
     public string ReviewPassword { get; set; } = "";
     public bool ClearReviewPassword { get; set; }
     public bool HasReviewPassword { get; set; }
+    public bool ReviewOnlineAccounts { get; set; }
+    public bool ReviewOfflineAccounts { get; set; } = true;
     public bool IsSmtpConfigured { get; set; }
 }
 
@@ -68,6 +70,8 @@ public class PublicServerInfoDto
     public string AllowedNameRegex { get; set; } = "";
     public bool HasServerIcon { get; set; }
     public string? ServerIconUrl { get; set; }
+    public bool ReviewOnlineAccounts { get; set; }
+    public bool ReviewOfflineAccounts { get; set; }
 }
 
 /// <summary>

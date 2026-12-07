@@ -216,6 +216,8 @@ public class QqWhitelistConfigService
             current.CodeCooldownSeconds = Math.Clamp(dto.CodeCooldownSeconds, 10, 300);
             current.ReviewEmail = dto.ReviewEmail?.Trim() ?? "";
             current.HybridServer = dto.HybridServer;
+            current.ReviewOnlineAccounts = dto.ReviewOnlineAccounts;
+            current.ReviewOfflineAccounts = dto.ReviewOfflineAccounts;
 
             if (dto.ClearReviewPassword)
             {

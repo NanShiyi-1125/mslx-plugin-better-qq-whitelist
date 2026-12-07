@@ -1,14 +1,14 @@
-(function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode("@keyframes t-spin{0%{transform:rotate(0)}to{transform:rotate(360deg)}}.t-icon{display:inline-block;vertical-align:middle;width:1em;height:1em}.t-icon:before{font-family:unset}.t-icon-loading{animation:t-spin 1s linear infinite}.t-icon.t-size-s,i.t-size-s{font-size:14px}.t-icon.t-size-m,i.t-size-m{font-size:16px}.t-icon.t-size-l,i.t-size-l{font-size:18px}.smtp-dialog-content[data-v-d14b38ef]{width:100%}.visible[data-v-d14b38ef]{visibility:visible}.absolute[data-v-d14b38ef]{position:absolute}.grid[data-v-d14b38ef]{display:grid}.grid-cols-1[data-v-d14b38ef]{grid-template-columns:repeat(1,minmax(0,1fr))}.mt-0\\.5[data-v-d14b38ef]{margin-top:.125rem}.hidden[data-v-d14b38ef]{display:none}.w-full[data-v-d14b38ef]{width:100%}.flex[data-v-d14b38ef]{display:flex}.flex-1[data-v-d14b38ef]{flex:1 1 0%}.shrink-0[data-v-d14b38ef]{flex-shrink:0}.flex-col[data-v-d14b38ef]{flex-direction:column}.flex-wrap[data-v-d14b38ef]{flex-wrap:wrap}.cursor-pointer[data-v-d14b38ef]{cursor:pointer}.items-start[data-v-d14b38ef]{align-items:flex-start}.items-center[data-v-d14b38ef]{align-items:center}.justify-end[data-v-d14b38ef]{justify-content:flex-end}.justify-between[data-v-d14b38ef]{justify-content:space-between}.gap-1\\.5[data-v-d14b38ef]{gap:.375rem}.gap-2[data-v-d14b38ef]{gap:.5rem}.gap-2\\.5[data-v-d14b38ef]{gap:.625rem}.gap-3[data-v-d14b38ef]{gap:.75rem}.gap-4[data-v-d14b38ef]{gap:1rem}.break-all[data-v-d14b38ef]{word-break:break-all}.border[data-v-d14b38ef]{border-width:1px}.border-t[data-v-d14b38ef]{border-top-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-d14b38ef]{border-color:var(--td-component-border)}.border-blue-500\\/20[data-v-d14b38ef]{border-color:#3b82f633}.border-emerald-500\\/20[data-v-d14b38ef]{border-color:#10b98133}.border-rose-500\\/20[data-v-d14b38ef]{border-color:#f43f5e33}.rounded-lg[data-v-d14b38ef]{border-radius:.5rem}.rounded-xl[data-v-d14b38ef]{border-radius:.75rem}.bg-\\[var\\(--td-bg-color-container\\)\\][data-v-d14b38ef]{background-color:var(--td-bg-color-container)}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-d14b38ef]{background-color:var(--td-bg-color-secondarycontainer)}.bg-blue-500\\/10[data-v-d14b38ef]{background-color:#3b82f61a}.bg-emerald-500\\/10[data-v-d14b38ef]{background-color:#10b9811a}.bg-rose-500\\/10[data-v-d14b38ef]{background-color:#f43f5e1a}.p-2\\.5[data-v-d14b38ef]{padding:.625rem}.p-3[data-v-d14b38ef]{padding:.75rem}.p-3\\.5[data-v-d14b38ef]{padding:.875rem}.p-4[data-v-d14b38ef]{padding:1rem}.py-1[data-v-d14b38ef]{padding-top:.25rem;padding-bottom:.25rem}.pt-3[data-v-d14b38ef]{padding-top:.75rem}.text-\\[11px\\][data-v-d14b38ef]{font-size:11px}.text-xs[data-v-d14b38ef]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-blue-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.dark .dark\\:text-emerald-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(52 211 153 / var(--un-text-opacity))}.dark .dark\\:text-rose-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(251 113 133 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-d14b38ef]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-d14b38ef]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-d14b38ef]{color:var(--td-text-color-secondary)}.text-blue-500[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(5 150 105 / var(--un-text-opacity))}.text-rose-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(225 29 72 / var(--un-text-opacity))}.hover\\:text-\\[var\\(--td-text-color-primary\\)\\][data-v-d14b38ef]:hover{color:var(--td-text-color-primary)}.font-bold[data-v-d14b38ef]{font-weight:700}.font-medium[data-v-d14b38ef]{font-weight:500}.leading-relaxed[data-v-d14b38ef]{line-height:1.625}.outline[data-v-d14b38ef]{outline-style:solid}.transition-colors[data-v-d14b38ef]{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}@media(min-width:640px){.sm\\:col-span-2[data-v-d14b38ef]{grid-column:span 2/span 2}.sm\\:grid-cols-2[data-v-d14b38ef]{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\\:grid-cols-3[data-v-d14b38ef]{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\\:text-sm[data-v-d14b38ef]{font-size:.875rem;line-height:1.25rem}}.instance-whitelist-settings[data-v-0a301028]{width:100%}.grid[data-v-0a301028]{display:grid}.grid-cols-2[data-v-0a301028]{grid-template-columns:repeat(2,minmax(0,1fr))}.m-0[data-v-0a301028]{margin:0}.mx-auto[data-v-0a301028]{margin-left:auto;margin-right:auto}.mb-3[data-v-0a301028]{margin-bottom:.75rem}.mb-4[data-v-0a301028]{margin-bottom:1rem}.mb-5[data-v-0a301028]{margin-bottom:1.25rem}.mt-0\\.5[data-v-0a301028]{margin-top:.125rem}.mt-1[data-v-0a301028]{margin-top:.25rem}.mt-2[data-v-0a301028]{margin-top:.5rem}.mt-8[data-v-0a301028]{margin-top:2rem}.h-4[data-v-0a301028]{height:1rem}.min-w-\\[200px\\][data-v-0a301028]{min-width:200px}.w-1[data-v-0a301028]{width:.25rem}.w-48[data-v-0a301028]{width:12rem}.w-full[data-v-0a301028]{width:100%}.flex[data-v-0a301028]{display:flex}.flex-1[data-v-0a301028]{flex:1 1 0%}.shrink-0[data-v-0a301028]{flex-shrink:0}.flex-col[data-v-0a301028]{flex-direction:column}.select-all[data-v-0a301028]{-webkit-user-select:all;user-select:all}.select-none[data-v-0a301028]{-webkit-user-select:none;user-select:none}.items-start[data-v-0a301028]{align-items:flex-start}.items-center[data-v-0a301028]{align-items:center}.justify-end[data-v-0a301028]{justify-content:flex-end}.justify-between[data-v-0a301028]{justify-content:space-between}.gap-1[data-v-0a301028]{gap:.25rem}.gap-1\\.5[data-v-0a301028]{gap:.375rem}.gap-2[data-v-0a301028]{gap:.5rem}.gap-2\\.5[data-v-0a301028]{gap:.625rem}.gap-3[data-v-0a301028]{gap:.75rem}.overflow-x-auto[data-v-0a301028]{overflow-x:auto}.break-all[data-v-0a301028]{word-break:break-all}.border[data-v-0a301028]{border-width:1px}.border-b[data-v-0a301028]{border-bottom-width:1px}.border-t[data-v-0a301028]{border-top-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-0a301028]{border-color:var(--td-component-border)}.border-amber-500\\/20[data-v-0a301028]{border-color:#f59e0b33}.border-blue-500\\/20[data-v-0a301028]{border-color:#3b82f633}.rounded[data-v-0a301028]{border-radius:.25rem}.rounded-full[data-v-0a301028]{border-radius:9999px}.rounded-lg[data-v-0a301028]{border-radius:.5rem}.rounded-xl[data-v-0a301028]{border-radius:.75rem}.border-dashed[data-v-0a301028]{border-style:dashed}.bg-\\[var\\(--color-primary\\)\\][data-v-0a301028]{background-color:var(--color-primary)}.bg-\\[var\\(--td-bg-color-component\\)\\][data-v-0a301028]{background-color:var(--td-bg-color-component)}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-0a301028]{background-color:var(--td-bg-color-secondarycontainer)}.bg-amber-500\\/10[data-v-0a301028]{background-color:#f59e0b1a}.bg-blue-500\\/10[data-v-0a301028]{background-color:#3b82f61a}.hover\\:bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-0a301028]:hover{background-color:var(--td-bg-color-secondarycontainer)}.p-2[data-v-0a301028]{padding:.5rem}.p-2\\.5[data-v-0a301028]{padding:.625rem}.p-3[data-v-0a301028]{padding:.75rem}.p-3\\.5[data-v-0a301028]{padding:.875rem}.p-4[data-v-0a301028]{padding:1rem}.px-1[data-v-0a301028]{padding-left:.25rem;padding-right:.25rem}.py-0\\.5[data-v-0a301028]{padding-top:.125rem;padding-bottom:.125rem}.pb-2[data-v-0a301028]{padding-bottom:.5rem}.pb-8[data-v-0a301028]{padding-bottom:2rem}.pr-0[data-v-0a301028]{padding-right:0}.pt-1[data-v-0a301028]{padding-top:.25rem}.pt-4[data-v-0a301028]{padding-top:1rem}.text-\\[11px\\][data-v-0a301028]{font-size:11px}.text-base[data-v-0a301028]{font-size:1rem;line-height:1.5rem}.text-sm[data-v-0a301028]{font-size:.875rem;line-height:1.25rem}.text-xs[data-v-0a301028]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-amber-400[data-v-0a301028]{--un-text-opacity:1;color:rgb(251 191 36 / var(--un-text-opacity))}.dark .dark\\:text-blue-400[data-v-0a301028]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-0a301028]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-0a301028]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-0a301028]{color:var(--td-text-color-secondary)}.text-amber-500[data-v-0a301028]{--un-text-opacity:1;color:rgb(245 158 11 / var(--un-text-opacity))}.text-amber-600[data-v-0a301028]{--un-text-opacity:1;color:rgb(217 119 6 / var(--un-text-opacity))}.text-blue-500[data-v-0a301028]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-0a301028]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-500[data-v-0a301028]{--un-text-opacity:1;color:rgb(16 185 129 / var(--un-text-opacity))}.font-bold[data-v-0a301028]{font-weight:700}.font-medium[data-v-0a301028]{font-weight:500}.leading-relaxed[data-v-0a301028]{line-height:1.625}.leading-snug[data-v-0a301028]{line-height:1.375}.font-mono[data-v-0a301028]{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.outline[data-v-0a301028]{outline-style:solid}.transition-colors[data-v-0a301028]{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}@media(min-width:640px){.sm\\:flex-row[data-v-0a301028]{flex-direction:row}.sm\\:items-center[data-v-0a301028]{align-items:center}.sm\\:text-sm[data-v-0a301028]{font-size:.875rem;line-height:1.25rem}}@media(min-width:768px){.md\\:mb-0[data-v-0a301028]{margin-bottom:0}.md\\:w-\\[340px\\][data-v-0a301028]{width:340px}.md\\:flex-row[data-v-0a301028]{flex-direction:row}.md\\:items-start[data-v-0a301028]{align-items:flex-start}.md\\:p-4[data-v-0a301028]{padding:1rem}.md\\:pr-8[data-v-0a301028]{padding-right:2rem}}.public-whitelist-wrapper[data-v-3b41de0b]{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif}.absolute[data-v-3b41de0b]{position:absolute}.relative[data-v-3b41de0b]{position:relative}.z-10[data-v-3b41de0b]{z-index:10}.m-0[data-v-3b41de0b]{margin:0}.mt-0\\.5[data-v-3b41de0b]{margin-top:.125rem}.mt-1[data-v-3b41de0b]{margin-top:.25rem}.mt-2[data-v-3b41de0b]{margin-top:.5rem}.block[data-v-3b41de0b]{display:block}.hidden[data-v-3b41de0b]{display:none}.h-1\\.5[data-v-3b41de0b]{height:.375rem}.h-10[data-v-3b41de0b]{height:2.5rem}.h-11[data-v-3b41de0b]{height:2.75rem}.h-12[data-v-3b41de0b]{height:3rem}.h-16[data-v-3b41de0b]{height:4rem}.h-full[data-v-3b41de0b]{height:100%}.max-w-\\[200px\\][data-v-3b41de0b]{max-width:200px}.max-w-lg[data-v-3b41de0b]{max-width:32rem}.max-w-md[data-v-3b41de0b]{max-width:28rem}.min-w-\\[110px\\][data-v-3b41de0b]{min-width:110px}.w-1\\.5[data-v-3b41de0b]{width:.375rem}.w-10[data-v-3b41de0b]{width:2.5rem}.w-11[data-v-3b41de0b]{width:2.75rem}.w-16[data-v-3b41de0b]{width:4rem}.w-full[data-v-3b41de0b]{width:100%}.flex[data-v-3b41de0b]{display:flex}.flex-1[data-v-3b41de0b]{flex:1 1 0%}.shrink-0[data-v-3b41de0b]{flex-shrink:0}.flex-col[data-v-3b41de0b]{flex-direction:column}@keyframes fade-in-3b41de0b{0%{opacity:0}to{opacity:1}}@keyframes pulse-3b41de0b{0%,to{opacity:1}50%{opacity:.5}}.animate-fade-in[data-v-3b41de0b]{animation:fade-in-3b41de0b 1s linear 1}.animate-pulse[data-v-3b41de0b]{animation:pulse-3b41de0b 2s cubic-bezier(.4,0,.6,1) infinite}.items-start[data-v-3b41de0b]{align-items:flex-start}.items-center[data-v-3b41de0b]{align-items:center}.justify-center[data-v-3b41de0b]{justify-content:center}.justify-between[data-v-3b41de0b]{justify-content:space-between}.gap-1\\.5[data-v-3b41de0b]{gap:.375rem}.gap-2[data-v-3b41de0b]{gap:.5rem}.gap-2\\.5[data-v-3b41de0b]{gap:.625rem}.gap-3[data-v-3b41de0b]{gap:.75rem}.gap-4[data-v-3b41de0b]{gap:1rem}.gap-6[data-v-3b41de0b]{gap:1.5rem}.overflow-hidden[data-v-3b41de0b]{overflow:hidden}.truncate[data-v-3b41de0b]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-words[data-v-3b41de0b]{overflow-wrap:break-word}.border[data-v-3b41de0b]{border-width:1px}.border-b[data-v-3b41de0b]{border-bottom-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-3b41de0b]{border-color:var(--td-component-border)}.border-blue-100[data-v-3b41de0b]{--un-border-opacity:1;border-color:rgb(219 234 254 / var(--un-border-opacity))}.border-emerald-500\\/20[data-v-3b41de0b]{border-color:#10b98133}.border-rose-500\\/20[data-v-3b41de0b]{border-color:#f43f5e33}.border-slate-100[data-v-3b41de0b]{--un-border-opacity:1;border-color:rgb(241 245 249 / var(--un-border-opacity))}.border-slate-200[data-v-3b41de0b]{--un-border-opacity:1;border-color:rgb(226 232 240 / var(--un-border-opacity))}.border-slate-200\\/80[data-v-3b41de0b]{border-color:#e2e8f0cc}.border-slate-500\\/20[data-v-3b41de0b]{border-color:#64748b33}.dark .dark\\:border-slate-700[data-v-3b41de0b]{--un-border-opacity:1;border-color:rgb(51 65 85 / var(--un-border-opacity))}.dark .dark\\:border-slate-700\\/60[data-v-3b41de0b]{border-color:#33415599}.dark .dark\\:border-slate-700\\/80[data-v-3b41de0b]{border-color:#334155cc}.dark .dark\\:border-slate-800\\/80[data-v-3b41de0b]{border-color:#1e293bcc}.rounded-2xl[data-v-3b41de0b]{border-radius:1rem}.rounded-3xl[data-v-3b41de0b]{border-radius:1.5rem}.rounded-full[data-v-3b41de0b]{border-radius:9999px}.rounded-lg[data-v-3b41de0b]{border-radius:.5rem}.rounded-xl[data-v-3b41de0b]{border-radius:.75rem}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-3b41de0b]{background-color:var(--td-bg-color-secondarycontainer)}.bg-blue-50\\/60[data-v-3b41de0b]{background-color:#eff6ff99}.bg-blue-600[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(37 99 235 / var(--un-bg-opacity))}.bg-emerald-500[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(16 185 129 / var(--un-bg-opacity))}.bg-emerald-500\\/10[data-v-3b41de0b]{background-color:#10b9811a}.bg-rose-500\\/10[data-v-3b41de0b]{background-color:#f43f5e1a}.bg-slate-100[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(241 245 249 / var(--un-bg-opacity))}.bg-slate-400[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(148 163 184 / var(--un-bg-opacity))}.bg-slate-500\\/10[data-v-3b41de0b]{background-color:#64748b1a}.dark .dark\\:bg-slate-800[data-v-3b41de0b]{--un-bg-opacity:1;background-color:rgb(30 41 59 / var(--un-bg-opacity))}.dark .dark\\:bg-slate-800\\/50[data-v-3b41de0b]{background-color:#1e293b80}.object-cover[data-v-3b41de0b]{object-fit:cover}.object-contain[data-v-3b41de0b]{object-fit:contain}.p-0\\.5[data-v-3b41de0b]{padding:.125rem}.p-3[data-v-3b41de0b]{padding:.75rem}.p-4[data-v-3b41de0b]{padding:1rem}.p-6[data-v-3b41de0b]{padding:1.5rem}.p-8[data-v-3b41de0b]{padding:2rem}.p\\[0\\][data-v-3b41de0b]{padding:0}.px-2\\.5[data-v-3b41de0b]{padding-left:.625rem;padding-right:.625rem}.py-1[data-v-3b41de0b]{padding-top:.25rem;padding-bottom:.25rem}.pb-5[data-v-3b41de0b]{padding-bottom:1.25rem}.pt-2[data-v-3b41de0b]{padding-top:.5rem}.text-center[data-v-3b41de0b]{text-align:center}.text-left[data-v-3b41de0b]{text-align:left}.text-\\[11px\\][data-v-3b41de0b]{font-size:11px}.text-lg[data-v-3b41de0b]{font-size:1.125rem;line-height:1.75rem}.text-sm[data-v-3b41de0b]{font-size:.875rem;line-height:1.25rem}.text-xl[data-v-3b41de0b]{font-size:1.25rem;line-height:1.75rem}.text-xs[data-v-3b41de0b]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-blue-400[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.dark .dark\\:text-emerald-400[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(52 211 153 / var(--un-text-opacity))}.dark .dark\\:text-rose-400[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(251 113 133 / var(--un-text-opacity))}.dark .dark\\:text-slate-300[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(203 213 225 / var(--un-text-opacity))}.dark .dark\\:text-slate-400[data-v-3b41de0b],.text-slate-400[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(148 163 184 / var(--un-text-opacity))}.dark .dark\\:text-white[data-v-3b41de0b],.text-white[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(255 255 255 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-3b41de0b]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-3b41de0b]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-3b41de0b]{color:var(--td-text-color-secondary)}.text-amber-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(245 158 11 / var(--un-text-opacity))}.text-blue-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(16 185 129 / var(--un-text-opacity))}.text-emerald-600[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(5 150 105 / var(--un-text-opacity))}.text-rose-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(244 63 94 / var(--un-text-opacity))}.text-rose-600[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(225 29 72 / var(--un-text-opacity))}.text-slate-500[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(100 116 139 / var(--un-text-opacity))}.text-slate-600[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(71 85 105 / var(--un-text-opacity))}.text-slate-700[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(51 65 85 / var(--un-text-opacity))}.text-slate-900[data-v-3b41de0b]{--un-text-opacity:1;color:rgb(15 23 42 / var(--un-text-opacity))}.font-bold[data-v-3b41de0b]{font-weight:700}.font-medium[data-v-3b41de0b]{font-weight:500}.font-normal[data-v-3b41de0b]{font-weight:400}.font-semibold[data-v-3b41de0b]{font-weight:600}.leading-relaxed[data-v-3b41de0b]{line-height:1.625}.leading-tight[data-v-3b41de0b]{line-height:1.25}.tracking-tight[data-v-3b41de0b]{letter-spacing:-.025em}.tracking-wide[data-v-3b41de0b]{letter-spacing:.025em}.font-mono[data-v-3b41de0b]{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.shadow-2xl[data-v-3b41de0b]{--un-shadow:var(--un-shadow-inset) 0 25px 50px -12px var(--un-shadow-color, rgb(0 0 0 / .25));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-blue-500\\/20[data-v-3b41de0b]{--un-shadow-color:rgb(59 130 246 / .2)}.shadow-inner[data-v-3b41de0b]{--un-shadow:inset 0 2px 4px 0 var(--un-shadow-color, rgb(0 0 0 / .05));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-md[data-v-3b41de0b]{--un-shadow:var(--un-shadow-inset) 0 4px 6px -1px var(--un-shadow-color, rgb(0 0 0 / .1)),var(--un-shadow-inset) 0 2px 4px -2px var(--un-shadow-color, rgb(0 0 0 / .1));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-xl[data-v-3b41de0b]{--un-shadow:var(--un-shadow-inset) 0 20px 25px -5px var(--un-shadow-color, rgb(0 0 0 / .1)),var(--un-shadow-inset) 0 8px 10px -6px var(--un-shadow-color, rgb(0 0 0 / .1));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.outline[data-v-3b41de0b]{outline-style:solid}.backdrop-blur-xl[data-v-3b41de0b]{--un-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--un-backdrop-blur) var(--un-backdrop-brightness) var(--un-backdrop-contrast) var(--un-backdrop-grayscale) var(--un-backdrop-hue-rotate) var(--un-backdrop-invert) var(--un-backdrop-opacity) var(--un-backdrop-saturate) var(--un-backdrop-sepia);backdrop-filter:var(--un-backdrop-blur) var(--un-backdrop-brightness) var(--un-backdrop-contrast) var(--un-backdrop-grayscale) var(--un-backdrop-hue-rotate) var(--un-backdrop-invert) var(--un-backdrop-opacity) var(--un-backdrop-saturate) var(--un-backdrop-sepia)}@media(min-width:640px){.sm\\:p-6[data-v-3b41de0b]{padding:1.5rem}.sm\\:p-8[data-v-3b41de0b]{padding:2rem}.sm\\:text-sm[data-v-3b41de0b]{font-size:.875rem;line-height:1.25rem}.sm\\:text-xl[data-v-3b41de0b]{font-size:1.25rem;line-height:1.75rem}}")),document.head.appendChild(a)}}catch(t){console.error("vite-plugin-css-injected-by-js",t)}})();
+(function(){"use strict";try{if(typeof document<"u"){var a=document.createElement("style");a.appendChild(document.createTextNode("@keyframes t-spin{0%{transform:rotate(0)}to{transform:rotate(360deg)}}.t-icon{display:inline-block;vertical-align:middle;width:1em;height:1em}.t-icon:before{font-family:unset}.t-icon-loading{animation:t-spin 1s linear infinite}.t-icon.t-size-s,i.t-size-s{font-size:14px}.t-icon.t-size-m,i.t-size-m{font-size:16px}.t-icon.t-size-l,i.t-size-l{font-size:18px}.smtp-dialog-content[data-v-d14b38ef]{width:100%}.visible[data-v-d14b38ef]{visibility:visible}.absolute[data-v-d14b38ef]{position:absolute}.grid[data-v-d14b38ef]{display:grid}.grid-cols-1[data-v-d14b38ef]{grid-template-columns:repeat(1,minmax(0,1fr))}.mt-0\\.5[data-v-d14b38ef]{margin-top:.125rem}.hidden[data-v-d14b38ef]{display:none}.w-full[data-v-d14b38ef]{width:100%}.flex[data-v-d14b38ef]{display:flex}.flex-1[data-v-d14b38ef]{flex:1 1 0%}.shrink-0[data-v-d14b38ef]{flex-shrink:0}.flex-col[data-v-d14b38ef]{flex-direction:column}.flex-wrap[data-v-d14b38ef]{flex-wrap:wrap}.cursor-pointer[data-v-d14b38ef]{cursor:pointer}.items-start[data-v-d14b38ef]{align-items:flex-start}.items-center[data-v-d14b38ef]{align-items:center}.justify-end[data-v-d14b38ef]{justify-content:flex-end}.justify-between[data-v-d14b38ef]{justify-content:space-between}.gap-1\\.5[data-v-d14b38ef]{gap:.375rem}.gap-2[data-v-d14b38ef]{gap:.5rem}.gap-2\\.5[data-v-d14b38ef]{gap:.625rem}.gap-3[data-v-d14b38ef]{gap:.75rem}.gap-4[data-v-d14b38ef]{gap:1rem}.break-all[data-v-d14b38ef]{word-break:break-all}.border[data-v-d14b38ef]{border-width:1px}.border-t[data-v-d14b38ef]{border-top-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-d14b38ef]{border-color:var(--td-component-border)}.border-blue-500\\/20[data-v-d14b38ef]{border-color:#3b82f633}.border-emerald-500\\/20[data-v-d14b38ef]{border-color:#10b98133}.border-rose-500\\/20[data-v-d14b38ef]{border-color:#f43f5e33}.rounded-lg[data-v-d14b38ef]{border-radius:.5rem}.rounded-xl[data-v-d14b38ef]{border-radius:.75rem}.bg-\\[var\\(--td-bg-color-container\\)\\][data-v-d14b38ef]{background-color:var(--td-bg-color-container)}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-d14b38ef]{background-color:var(--td-bg-color-secondarycontainer)}.bg-blue-500\\/10[data-v-d14b38ef]{background-color:#3b82f61a}.bg-emerald-500\\/10[data-v-d14b38ef]{background-color:#10b9811a}.bg-rose-500\\/10[data-v-d14b38ef]{background-color:#f43f5e1a}.p-2\\.5[data-v-d14b38ef]{padding:.625rem}.p-3[data-v-d14b38ef]{padding:.75rem}.p-3\\.5[data-v-d14b38ef]{padding:.875rem}.p-4[data-v-d14b38ef]{padding:1rem}.py-1[data-v-d14b38ef]{padding-top:.25rem;padding-bottom:.25rem}.pt-3[data-v-d14b38ef]{padding-top:.75rem}.text-\\[11px\\][data-v-d14b38ef]{font-size:11px}.text-xs[data-v-d14b38ef]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-blue-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.dark .dark\\:text-emerald-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(52 211 153 / var(--un-text-opacity))}.dark .dark\\:text-rose-400[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(251 113 133 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-d14b38ef]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-d14b38ef]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-d14b38ef]{color:var(--td-text-color-secondary)}.text-blue-500[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(5 150 105 / var(--un-text-opacity))}.text-rose-600[data-v-d14b38ef]{--un-text-opacity:1;color:rgb(225 29 72 / var(--un-text-opacity))}.hover\\:text-\\[var\\(--td-text-color-primary\\)\\][data-v-d14b38ef]:hover{color:var(--td-text-color-primary)}.font-bold[data-v-d14b38ef]{font-weight:700}.font-medium[data-v-d14b38ef]{font-weight:500}.leading-relaxed[data-v-d14b38ef]{line-height:1.625}.outline[data-v-d14b38ef]{outline-style:solid}.transition-colors[data-v-d14b38ef]{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}@media(min-width:640px){.sm\\:col-span-2[data-v-d14b38ef]{grid-column:span 2/span 2}.sm\\:grid-cols-2[data-v-d14b38ef]{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\\:grid-cols-3[data-v-d14b38ef]{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\\:text-sm[data-v-d14b38ef]{font-size:.875rem;line-height:1.25rem}}.instance-whitelist-settings[data-v-3ea2f1bf]{width:100%}.grid[data-v-3ea2f1bf]{display:grid}.grid-cols-2[data-v-3ea2f1bf]{grid-template-columns:repeat(2,minmax(0,1fr))}.m-0[data-v-3ea2f1bf]{margin:0}.mx-auto[data-v-3ea2f1bf]{margin-left:auto;margin-right:auto}.mb-3[data-v-3ea2f1bf]{margin-bottom:.75rem}.mb-4[data-v-3ea2f1bf]{margin-bottom:1rem}.mb-5[data-v-3ea2f1bf]{margin-bottom:1.25rem}.mt-0\\.5[data-v-3ea2f1bf]{margin-top:.125rem}.mt-1[data-v-3ea2f1bf]{margin-top:.25rem}.mt-2[data-v-3ea2f1bf]{margin-top:.5rem}.mt-8[data-v-3ea2f1bf]{margin-top:2rem}.h-4[data-v-3ea2f1bf]{height:1rem}.min-w-\\[200px\\][data-v-3ea2f1bf]{min-width:200px}.w-1[data-v-3ea2f1bf]{width:.25rem}.w-48[data-v-3ea2f1bf]{width:12rem}.w-full[data-v-3ea2f1bf]{width:100%}.flex[data-v-3ea2f1bf]{display:flex}.flex-1[data-v-3ea2f1bf]{flex:1 1 0%}.shrink-0[data-v-3ea2f1bf]{flex-shrink:0}.flex-col[data-v-3ea2f1bf]{flex-direction:column}.select-all[data-v-3ea2f1bf]{-webkit-user-select:all;user-select:all}.select-none[data-v-3ea2f1bf]{-webkit-user-select:none;user-select:none}.items-start[data-v-3ea2f1bf]{align-items:flex-start}.items-center[data-v-3ea2f1bf]{align-items:center}.justify-end[data-v-3ea2f1bf]{justify-content:flex-end}.justify-between[data-v-3ea2f1bf]{justify-content:space-between}.gap-1[data-v-3ea2f1bf]{gap:.25rem}.gap-1\\.5[data-v-3ea2f1bf]{gap:.375rem}.gap-2[data-v-3ea2f1bf]{gap:.5rem}.gap-2\\.5[data-v-3ea2f1bf]{gap:.625rem}.gap-3[data-v-3ea2f1bf]{gap:.75rem}.overflow-x-auto[data-v-3ea2f1bf]{overflow-x:auto}.break-all[data-v-3ea2f1bf]{word-break:break-all}.border[data-v-3ea2f1bf]{border-width:1px}.border-b[data-v-3ea2f1bf]{border-bottom-width:1px}.border-t[data-v-3ea2f1bf]{border-top-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-3ea2f1bf]{border-color:var(--td-component-border)}.border-amber-500\\/20[data-v-3ea2f1bf]{border-color:#f59e0b33}.border-blue-500\\/20[data-v-3ea2f1bf]{border-color:#3b82f633}.rounded[data-v-3ea2f1bf]{border-radius:.25rem}.rounded-full[data-v-3ea2f1bf]{border-radius:9999px}.rounded-lg[data-v-3ea2f1bf]{border-radius:.5rem}.rounded-xl[data-v-3ea2f1bf]{border-radius:.75rem}.border-dashed[data-v-3ea2f1bf]{border-style:dashed}.bg-\\[var\\(--color-primary\\)\\][data-v-3ea2f1bf]{background-color:var(--color-primary)}.bg-\\[var\\(--td-bg-color-component\\)\\][data-v-3ea2f1bf]{background-color:var(--td-bg-color-component)}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-3ea2f1bf]{background-color:var(--td-bg-color-secondarycontainer)}.bg-amber-500\\/10[data-v-3ea2f1bf]{background-color:#f59e0b1a}.bg-blue-500\\/10[data-v-3ea2f1bf]{background-color:#3b82f61a}.hover\\:bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-3ea2f1bf]:hover{background-color:var(--td-bg-color-secondarycontainer)}.p-2[data-v-3ea2f1bf]{padding:.5rem}.p-2\\.5[data-v-3ea2f1bf]{padding:.625rem}.p-3[data-v-3ea2f1bf]{padding:.75rem}.p-3\\.5[data-v-3ea2f1bf]{padding:.875rem}.p-4[data-v-3ea2f1bf]{padding:1rem}.px-1[data-v-3ea2f1bf]{padding-left:.25rem;padding-right:.25rem}.py-0\\.5[data-v-3ea2f1bf]{padding-top:.125rem;padding-bottom:.125rem}.pb-2[data-v-3ea2f1bf]{padding-bottom:.5rem}.pb-8[data-v-3ea2f1bf]{padding-bottom:2rem}.pr-0[data-v-3ea2f1bf]{padding-right:0}.pt-1[data-v-3ea2f1bf]{padding-top:.25rem}.pt-4[data-v-3ea2f1bf]{padding-top:1rem}.text-\\[11px\\][data-v-3ea2f1bf]{font-size:11px}.text-base[data-v-3ea2f1bf]{font-size:1rem;line-height:1.5rem}.text-sm[data-v-3ea2f1bf]{font-size:.875rem;line-height:1.25rem}.text-xs[data-v-3ea2f1bf]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-amber-400[data-v-3ea2f1bf]{--un-text-opacity:1;color:rgb(251 191 36 / var(--un-text-opacity))}.dark .dark\\:text-blue-400[data-v-3ea2f1bf]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-3ea2f1bf]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-3ea2f1bf]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-3ea2f1bf]{color:var(--td-text-color-secondary)}.text-amber-500[data-v-3ea2f1bf]{--un-text-opacity:1;color:rgb(245 158 11 / var(--un-text-opacity))}.text-amber-600[data-v-3ea2f1bf]{--un-text-opacity:1;color:rgb(217 119 6 / var(--un-text-opacity))}.text-blue-500[data-v-3ea2f1bf]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-3ea2f1bf]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-500[data-v-3ea2f1bf]{--un-text-opacity:1;color:rgb(16 185 129 / var(--un-text-opacity))}.font-bold[data-v-3ea2f1bf]{font-weight:700}.font-medium[data-v-3ea2f1bf]{font-weight:500}.leading-relaxed[data-v-3ea2f1bf]{line-height:1.625}.leading-snug[data-v-3ea2f1bf]{line-height:1.375}.font-mono[data-v-3ea2f1bf]{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.outline[data-v-3ea2f1bf]{outline-style:solid}.transition-colors[data-v-3ea2f1bf]{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}@media(min-width:640px){.sm\\:flex-row[data-v-3ea2f1bf]{flex-direction:row}.sm\\:items-center[data-v-3ea2f1bf]{align-items:center}.sm\\:text-sm[data-v-3ea2f1bf]{font-size:.875rem;line-height:1.25rem}}@media(min-width:768px){.md\\:mb-0[data-v-3ea2f1bf]{margin-bottom:0}.md\\:w-\\[340px\\][data-v-3ea2f1bf]{width:340px}.md\\:flex-row[data-v-3ea2f1bf]{flex-direction:row}.md\\:items-start[data-v-3ea2f1bf]{align-items:flex-start}.md\\:p-4[data-v-3ea2f1bf]{padding:1rem}.md\\:pr-8[data-v-3ea2f1bf]{padding-right:2rem}}.public-whitelist-wrapper[data-v-82c7ca0c]{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif}.absolute[data-v-82c7ca0c]{position:absolute}.relative[data-v-82c7ca0c]{position:relative}.z-10[data-v-82c7ca0c]{z-index:10}.m-0[data-v-82c7ca0c]{margin:0}.mt-0\\.5[data-v-82c7ca0c]{margin-top:.125rem}.mt-1[data-v-82c7ca0c]{margin-top:.25rem}.mt-2[data-v-82c7ca0c]{margin-top:.5rem}.block[data-v-82c7ca0c]{display:block}.hidden[data-v-82c7ca0c]{display:none}.h-1\\.5[data-v-82c7ca0c]{height:.375rem}.h-10[data-v-82c7ca0c]{height:2.5rem}.h-11[data-v-82c7ca0c]{height:2.75rem}.h-12[data-v-82c7ca0c]{height:3rem}.h-16[data-v-82c7ca0c]{height:4rem}.h-full[data-v-82c7ca0c]{height:100%}.max-w-\\[200px\\][data-v-82c7ca0c]{max-width:200px}.max-w-lg[data-v-82c7ca0c]{max-width:32rem}.max-w-md[data-v-82c7ca0c]{max-width:28rem}.min-w-\\[110px\\][data-v-82c7ca0c]{min-width:110px}.w-1\\.5[data-v-82c7ca0c]{width:.375rem}.w-10[data-v-82c7ca0c]{width:2.5rem}.w-11[data-v-82c7ca0c]{width:2.75rem}.w-16[data-v-82c7ca0c]{width:4rem}.w-full[data-v-82c7ca0c]{width:100%}.flex[data-v-82c7ca0c]{display:flex}.flex-1[data-v-82c7ca0c]{flex:1 1 0%}.shrink-0[data-v-82c7ca0c]{flex-shrink:0}.flex-col[data-v-82c7ca0c]{flex-direction:column}@keyframes fade-in-82c7ca0c{0%{opacity:0}to{opacity:1}}@keyframes pulse-82c7ca0c{0%,to{opacity:1}50%{opacity:.5}}.animate-fade-in[data-v-82c7ca0c]{animation:fade-in-82c7ca0c 1s linear 1}.animate-pulse[data-v-82c7ca0c]{animation:pulse-82c7ca0c 2s cubic-bezier(.4,0,.6,1) infinite}.items-start[data-v-82c7ca0c]{align-items:flex-start}.items-center[data-v-82c7ca0c]{align-items:center}.justify-center[data-v-82c7ca0c]{justify-content:center}.justify-between[data-v-82c7ca0c]{justify-content:space-between}.gap-1\\.5[data-v-82c7ca0c]{gap:.375rem}.gap-2[data-v-82c7ca0c]{gap:.5rem}.gap-2\\.5[data-v-82c7ca0c]{gap:.625rem}.gap-3[data-v-82c7ca0c]{gap:.75rem}.gap-4[data-v-82c7ca0c]{gap:1rem}.gap-6[data-v-82c7ca0c]{gap:1.5rem}.overflow-hidden[data-v-82c7ca0c]{overflow:hidden}.truncate[data-v-82c7ca0c]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-words[data-v-82c7ca0c]{overflow-wrap:break-word}.border[data-v-82c7ca0c]{border-width:1px}.border-b[data-v-82c7ca0c]{border-bottom-width:1px}.border-\\[var\\(--td-component-border\\)\\][data-v-82c7ca0c]{border-color:var(--td-component-border)}.border-blue-100[data-v-82c7ca0c]{--un-border-opacity:1;border-color:rgb(219 234 254 / var(--un-border-opacity))}.border-emerald-500\\/20[data-v-82c7ca0c]{border-color:#10b98133}.border-rose-500\\/20[data-v-82c7ca0c]{border-color:#f43f5e33}.border-slate-100[data-v-82c7ca0c]{--un-border-opacity:1;border-color:rgb(241 245 249 / var(--un-border-opacity))}.border-slate-200[data-v-82c7ca0c]{--un-border-opacity:1;border-color:rgb(226 232 240 / var(--un-border-opacity))}.border-slate-200\\/80[data-v-82c7ca0c]{border-color:#e2e8f0cc}.border-slate-500\\/20[data-v-82c7ca0c]{border-color:#64748b33}.dark .dark\\:border-slate-700[data-v-82c7ca0c]{--un-border-opacity:1;border-color:rgb(51 65 85 / var(--un-border-opacity))}.dark .dark\\:border-slate-700\\/60[data-v-82c7ca0c]{border-color:#33415599}.dark .dark\\:border-slate-700\\/80[data-v-82c7ca0c]{border-color:#334155cc}.dark .dark\\:border-slate-800\\/80[data-v-82c7ca0c]{border-color:#1e293bcc}.rounded-2xl[data-v-82c7ca0c]{border-radius:1rem}.rounded-3xl[data-v-82c7ca0c]{border-radius:1.5rem}.rounded-full[data-v-82c7ca0c]{border-radius:9999px}.rounded-lg[data-v-82c7ca0c]{border-radius:.5rem}.rounded-xl[data-v-82c7ca0c]{border-radius:.75rem}.bg-\\[var\\(--td-bg-color-secondarycontainer\\)\\][data-v-82c7ca0c]{background-color:var(--td-bg-color-secondarycontainer)}.bg-blue-50\\/60[data-v-82c7ca0c]{background-color:#eff6ff99}.bg-blue-600[data-v-82c7ca0c]{--un-bg-opacity:1;background-color:rgb(37 99 235 / var(--un-bg-opacity))}.bg-emerald-500[data-v-82c7ca0c]{--un-bg-opacity:1;background-color:rgb(16 185 129 / var(--un-bg-opacity))}.bg-emerald-500\\/10[data-v-82c7ca0c]{background-color:#10b9811a}.bg-rose-500\\/10[data-v-82c7ca0c]{background-color:#f43f5e1a}.bg-slate-100[data-v-82c7ca0c]{--un-bg-opacity:1;background-color:rgb(241 245 249 / var(--un-bg-opacity))}.bg-slate-400[data-v-82c7ca0c]{--un-bg-opacity:1;background-color:rgb(148 163 184 / var(--un-bg-opacity))}.bg-slate-500\\/10[data-v-82c7ca0c]{background-color:#64748b1a}.dark .dark\\:bg-slate-800[data-v-82c7ca0c]{--un-bg-opacity:1;background-color:rgb(30 41 59 / var(--un-bg-opacity))}.dark .dark\\:bg-slate-800\\/50[data-v-82c7ca0c]{background-color:#1e293b80}.object-cover[data-v-82c7ca0c]{object-fit:cover}.object-contain[data-v-82c7ca0c]{object-fit:contain}.p-0\\.5[data-v-82c7ca0c]{padding:.125rem}.p-3[data-v-82c7ca0c]{padding:.75rem}.p-4[data-v-82c7ca0c]{padding:1rem}.p-6[data-v-82c7ca0c]{padding:1.5rem}.p-8[data-v-82c7ca0c]{padding:2rem}.p\\[0\\][data-v-82c7ca0c]{padding:0}.px-2\\.5[data-v-82c7ca0c]{padding-left:.625rem;padding-right:.625rem}.py-1[data-v-82c7ca0c]{padding-top:.25rem;padding-bottom:.25rem}.pb-5[data-v-82c7ca0c]{padding-bottom:1.25rem}.pt-2[data-v-82c7ca0c]{padding-top:.5rem}.text-center[data-v-82c7ca0c]{text-align:center}.text-left[data-v-82c7ca0c]{text-align:left}.text-\\[11px\\][data-v-82c7ca0c]{font-size:11px}.text-lg[data-v-82c7ca0c]{font-size:1.125rem;line-height:1.75rem}.text-sm[data-v-82c7ca0c]{font-size:.875rem;line-height:1.25rem}.text-xl[data-v-82c7ca0c]{font-size:1.25rem;line-height:1.75rem}.text-xs[data-v-82c7ca0c]{font-size:.75rem;line-height:1rem}.dark .dark\\:text-blue-400[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(96 165 250 / var(--un-text-opacity))}.dark .dark\\:text-emerald-400[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(52 211 153 / var(--un-text-opacity))}.dark .dark\\:text-rose-400[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(251 113 133 / var(--un-text-opacity))}.dark .dark\\:text-slate-300[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(203 213 225 / var(--un-text-opacity))}.dark .dark\\:text-slate-400[data-v-82c7ca0c],.text-slate-400[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(148 163 184 / var(--un-text-opacity))}.dark .dark\\:text-white[data-v-82c7ca0c],.text-white[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(255 255 255 / var(--un-text-opacity))}.text-\\[var\\(--td-text-color-placeholder\\)\\][data-v-82c7ca0c]{color:var(--td-text-color-placeholder)}.text-\\[var\\(--td-text-color-primary\\)\\][data-v-82c7ca0c]{color:var(--td-text-color-primary)}.text-\\[var\\(--td-text-color-secondary\\)\\][data-v-82c7ca0c]{color:var(--td-text-color-secondary)}.text-amber-500[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(245 158 11 / var(--un-text-opacity))}.text-blue-500[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(59 130 246 / var(--un-text-opacity))}.text-blue-600[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(37 99 235 / var(--un-text-opacity))}.text-emerald-500[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(16 185 129 / var(--un-text-opacity))}.text-emerald-600[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(5 150 105 / var(--un-text-opacity))}.text-rose-500[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(244 63 94 / var(--un-text-opacity))}.text-rose-600[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(225 29 72 / var(--un-text-opacity))}.text-slate-500[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(100 116 139 / var(--un-text-opacity))}.text-slate-600[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(71 85 105 / var(--un-text-opacity))}.text-slate-700[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(51 65 85 / var(--un-text-opacity))}.text-slate-900[data-v-82c7ca0c]{--un-text-opacity:1;color:rgb(15 23 42 / var(--un-text-opacity))}.font-bold[data-v-82c7ca0c]{font-weight:700}.font-medium[data-v-82c7ca0c]{font-weight:500}.font-normal[data-v-82c7ca0c]{font-weight:400}.font-semibold[data-v-82c7ca0c]{font-weight:600}.leading-relaxed[data-v-82c7ca0c]{line-height:1.625}.leading-tight[data-v-82c7ca0c]{line-height:1.25}.tracking-tight[data-v-82c7ca0c]{letter-spacing:-.025em}.tracking-wide[data-v-82c7ca0c]{letter-spacing:.025em}.font-mono[data-v-82c7ca0c]{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.shadow-2xl[data-v-82c7ca0c]{--un-shadow:var(--un-shadow-inset) 0 25px 50px -12px var(--un-shadow-color, rgb(0 0 0 / .25));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-blue-500\\/20[data-v-82c7ca0c]{--un-shadow-color:rgb(59 130 246 / .2)}.shadow-inner[data-v-82c7ca0c]{--un-shadow:inset 0 2px 4px 0 var(--un-shadow-color, rgb(0 0 0 / .05));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-md[data-v-82c7ca0c]{--un-shadow:var(--un-shadow-inset) 0 4px 6px -1px var(--un-shadow-color, rgb(0 0 0 / .1)),var(--un-shadow-inset) 0 2px 4px -2px var(--un-shadow-color, rgb(0 0 0 / .1));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.shadow-xl[data-v-82c7ca0c]{--un-shadow:var(--un-shadow-inset) 0 20px 25px -5px var(--un-shadow-color, rgb(0 0 0 / .1)),var(--un-shadow-inset) 0 8px 10px -6px var(--un-shadow-color, rgb(0 0 0 / .1));box-shadow:var(--un-ring-offset-shadow),var(--un-ring-shadow),var(--un-shadow)}.outline[data-v-82c7ca0c]{outline-style:solid}.backdrop-blur-xl[data-v-82c7ca0c]{--un-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--un-backdrop-blur) var(--un-backdrop-brightness) var(--un-backdrop-contrast) var(--un-backdrop-grayscale) var(--un-backdrop-hue-rotate) var(--un-backdrop-invert) var(--un-backdrop-opacity) var(--un-backdrop-saturate) var(--un-backdrop-sepia);backdrop-filter:var(--un-backdrop-blur) var(--un-backdrop-brightness) var(--un-backdrop-contrast) var(--un-backdrop-grayscale) var(--un-backdrop-hue-rotate) var(--un-backdrop-invert) var(--un-backdrop-opacity) var(--un-backdrop-saturate) var(--un-backdrop-sepia)}@media(min-width:640px){.sm\\:p-6[data-v-82c7ca0c]{padding:1.5rem}.sm\\:p-8[data-v-82c7ca0c]{padding:2rem}.sm\\:text-sm[data-v-82c7ca0c]{font-size:.875rem;line-height:1.25rem}.sm\\:text-xl[data-v-82c7ca0c]{font-size:1.25rem;line-height:1.75rem}}")),document.head.appendChild(a)}}catch(t){console.error("vite-plugin-css-injected-by-js",t)}})();
 function Ye(t) {
   return t && t.__esModule && Object.prototype.hasOwnProperty.call(t, "default") ? t.default : t;
 }
-var R, te;
+var H, te;
 function Je() {
-  return te || (te = 1, R = Vue), R;
+  return te || (te = 1, H = Vue), H;
 }
-var e = Je(), H, re;
+var e = Je(), Q, re;
 function et() {
-  return re || (re = 1, H = TDesign), H;
+  return re || (re = 1, Q = TDesign), Q;
 }
 var O = et();
 function q(t) {
@@ -80,7 +80,7 @@ var ae = (t) => {
   t.tag === "svg" && (r.class = o.class, r.style = o.style, r.onClick = o.onClick);
   var d = t.children ? t.children.map((C) => Te(C, o)) : [];
   return e.h(t.tag, r, d);
-}, P = (t, o) => {
+}, j = (t, o) => {
   var r = "t-icon-".concat(o.iconId, "-instance-").concat(o.overlapMaskInstanceId);
   return Te(t, oe(oe({}, o), {}, {
     overlapMaskPrefix: r
@@ -120,7 +120,7 @@ function nt() {
     }
   };
 }
-function j(t) {
+function P(t) {
   var o = nt().SIZE, r = e.computed(() => t.value in o ? o[t.value] : ""), l = e.computed(() => t.value === void 0 || t.value in o ? {} : {
     fontSize: t.value
   });
@@ -241,19 +241,19 @@ var st = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-browse-off", w.value]), V = e.computed(() => se(se({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-browse-off", w.value]), V = e.computed(() => se(se({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -261,16 +261,16 @@ var st = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "browse-off",
       overlapMaskInstanceId: p
     }));
-    return () => P(st, u.value);
+    return () => j(st, u.value);
   }
 });
 function ie(t, o) {
@@ -448,19 +448,19 @@ var ct = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-browse", w.value]), V = e.computed(() => ce(ce({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-browse", w.value]), V = e.computed(() => ce(ce({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -468,16 +468,16 @@ var ct = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "browse",
       overlapMaskInstanceId: p
     }));
-    return () => P(ct, u.value);
+    return () => j(ct, u.value);
   }
 });
 function de(t, o) {
@@ -538,19 +538,19 @@ var dt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-check-circle-filled", w.value]), V = e.computed(() => ue(ue({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-check-circle-filled", w.value]), V = e.computed(() => ue(ue({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -558,16 +558,16 @@ var dt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "check-circle-filled",
       overlapMaskInstanceId: p
     }));
-    return () => P(dt, u.value);
+    return () => j(dt, u.value);
   }
 });
 function me(t, o) {
@@ -698,19 +698,19 @@ var mt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-check-circle", w.value]), V = e.computed(() => fe(fe({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-check-circle", w.value]), V = e.computed(() => fe(fe({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -718,16 +718,16 @@ var mt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "check-circle",
       overlapMaskInstanceId: p
     }));
-    return () => P(mt, u.value);
+    return () => j(mt, u.value);
   }
 });
 function ve(t, o) {
@@ -788,19 +788,19 @@ var vt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-error-circle-filled", w.value]), V = e.computed(() => Ce(Ce({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-error-circle-filled", w.value]), V = e.computed(() => Ce(Ce({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -808,16 +808,16 @@ var vt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "error-circle-filled",
       overlapMaskInstanceId: p
     }));
-    return () => P(vt, u.value);
+    return () => j(vt, u.value);
   }
 });
 function pe(t, o) {
@@ -926,7 +926,7 @@ var pt = {
       }
     }]
   }]
-}, K = e.defineComponent({
+}, X = e.defineComponent({
   name: "InfoCircleIcon",
   props: {
     size: {
@@ -948,19 +948,19 @@ var pt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-info-circle", w.value]), V = e.computed(() => ge(ge({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-info-circle", w.value]), V = e.computed(() => ge(ge({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -968,16 +968,16 @@ var pt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "info-circle",
       overlapMaskInstanceId: p
     }));
-    return () => P(pt, u.value);
+    return () => j(pt, u.value);
   }
 });
 function ke(t, o) {
@@ -1047,19 +1047,19 @@ var gt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-link", w.value]), V = e.computed(() => ye(ye({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-link", w.value]), V = e.computed(() => ye(ye({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -1067,19 +1067,19 @@ var gt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "link",
       overlapMaskInstanceId: p
     }));
-    return () => P(gt, u.value);
+    return () => j(gt, u.value);
   }
 });
-function he(t, o) {
+function xe(t, o) {
   var r = Object.keys(t);
   if (Object.getOwnPropertySymbols) {
     var l = Object.getOwnPropertySymbols(t);
@@ -1089,12 +1089,12 @@ function he(t, o) {
   }
   return r;
 }
-function xe(t) {
+function he(t) {
   for (var o = 1; o < arguments.length; o++) {
     var r = arguments[o] != null ? arguments[o] : {};
-    o % 2 ? he(Object(r), !0).forEach(function(l) {
+    o % 2 ? xe(Object(r), !0).forEach(function(l) {
       _(t, l, r[l]);
-    }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(t, Object.getOwnPropertyDescriptors(r)) : he(Object(r)).forEach(function(l) {
+    }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(t, Object.getOwnPropertyDescriptors(r)) : xe(Object(r)).forEach(function(l) {
       Object.defineProperty(t, l, Object.getOwnPropertyDescriptor(r, l));
     });
   }
@@ -1216,19 +1216,19 @@ var yt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-lock-on", w.value]), V = e.computed(() => xe(xe({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-lock-on", w.value]), V = e.computed(() => he(he({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -1236,16 +1236,16 @@ var yt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "lock-on",
       overlapMaskInstanceId: p
     }));
-    return () => P(yt, u.value);
+    return () => j(yt, u.value);
   }
 });
 function be(t, o) {
@@ -1269,7 +1269,7 @@ function we(t) {
   }
   return t;
 }
-var ht = {
+var xt = {
   tag: "svg",
   attrs: {
     fill: "none",
@@ -1382,7 +1382,7 @@ var ht = {
       }
     }]
   }]
-}, X = e.defineComponent({
+}, G = e.defineComponent({
   name: "MailIcon",
   props: {
     size: {
@@ -1404,19 +1404,19 @@ var ht = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-mail", w.value]), V = e.computed(() => we(we({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-mail", w.value]), V = e.computed(() => we(we({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -1424,16 +1424,16 @@ var ht = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "mail",
       overlapMaskInstanceId: p
     }));
-    return () => P(ht, u.value);
+    return () => j(xt, u.value);
   }
 });
 function Ve(t, o) {
@@ -1457,7 +1457,7 @@ function Ne(t) {
   }
   return t;
 }
-var xt = {
+var ht = {
   tag: "svg",
   attrs: {
     fill: "none",
@@ -1503,19 +1503,19 @@ var xt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-refresh", w.value]), V = e.computed(() => Ne(Ne({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-refresh", w.value]), V = e.computed(() => Ne(Ne({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -1523,16 +1523,16 @@ var xt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "refresh",
       overlapMaskInstanceId: p
     }));
-    return () => P(xt, u.value);
+    return () => j(ht, u.value);
   }
 });
 function Oe(t, o) {
@@ -1545,7 +1545,7 @@ function Oe(t, o) {
   }
   return r;
 }
-function Se(t) {
+function Ee(t) {
   for (var o = 1; o < arguments.length; o++) {
     var r = arguments[o] != null ? arguments[o] : {};
     o % 2 ? Oe(Object(r), !0).forEach(function(l) {
@@ -1695,19 +1695,19 @@ var wt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-search", w.value]), V = e.computed(() => Se(Se({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-search", w.value]), V = e.computed(() => Ee(Ee({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -1715,19 +1715,19 @@ var wt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "search",
       overlapMaskInstanceId: p
     }));
-    return () => P(wt, u.value);
+    return () => j(wt, u.value);
   }
 });
-function Ee(t, o) {
+function Se(t, o) {
   var r = Object.keys(t);
   if (Object.getOwnPropertySymbols) {
     var l = Object.getOwnPropertySymbols(t);
@@ -1740,9 +1740,9 @@ function Ee(t, o) {
 function _e(t) {
   for (var o = 1; o < arguments.length; o++) {
     var r = arguments[o] != null ? arguments[o] : {};
-    o % 2 ? Ee(Object(r), !0).forEach(function(l) {
+    o % 2 ? Se(Object(r), !0).forEach(function(l) {
       _(t, l, r[l]);
-    }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(t, Object.getOwnPropertyDescriptors(r)) : Ee(Object(r)).forEach(function(l) {
+    }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(t, Object.getOwnPropertyDescriptors(r)) : Se(Object(r)).forEach(function(l) {
       Object.defineProperty(t, l, Object.getOwnPropertyDescriptor(r, l));
     });
   }
@@ -1861,19 +1861,19 @@ var Nt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-secured", w.value]), V = e.computed(() => _e(_e({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-secured", w.value]), V = e.computed(() => _e(_e({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -1881,19 +1881,19 @@ var Nt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "secured",
       overlapMaskInstanceId: p
     }));
-    return () => P(Nt, u.value);
+    return () => j(Nt, u.value);
   }
 });
-function Pe(t, o) {
+function je(t, o) {
   var r = Object.keys(t);
   if (Object.getOwnPropertySymbols) {
     var l = Object.getOwnPropertySymbols(t);
@@ -1903,18 +1903,18 @@ function Pe(t, o) {
   }
   return r;
 }
-function je(t) {
+function Pe(t) {
   for (var o = 1; o < arguments.length; o++) {
     var r = arguments[o] != null ? arguments[o] : {};
-    o % 2 ? Pe(Object(r), !0).forEach(function(l) {
+    o % 2 ? je(Object(r), !0).forEach(function(l) {
       _(t, l, r[l]);
-    }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(t, Object.getOwnPropertyDescriptors(r)) : Pe(Object(r)).forEach(function(l) {
+    }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(t, Object.getOwnPropertyDescriptors(r)) : je(Object(r)).forEach(function(l) {
       Object.defineProperty(t, l, Object.getOwnPropertyDescriptor(r, l));
     });
   }
   return t;
 }
-var St = {
+var Et = {
   tag: "svg",
   attrs: {
     fill: "none",
@@ -1982,7 +1982,7 @@ var St = {
       }
     }]
   }]
-}, Et = e.defineComponent({
+}, St = e.defineComponent({
   name: "SendIcon",
   props: {
     size: {
@@ -2004,19 +2004,19 @@ var St = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-send", w.value]), V = e.computed(() => je(je({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-send", w.value]), V = e.computed(() => Pe(Pe({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -2024,16 +2024,16 @@ var St = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "send",
       overlapMaskInstanceId: p
     }));
-    return () => P(St, u.value);
+    return () => j(Et, u.value);
   }
 });
 function Ie(t, o) {
@@ -2166,19 +2166,19 @@ var _t = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-server", w.value]), V = e.computed(() => Ae(Ae({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-server", w.value]), V = e.computed(() => Ae(Ae({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -2186,16 +2186,16 @@ var _t = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "server",
       overlapMaskInstanceId: p
     }));
-    return () => P(_t, u.value);
+    return () => j(_t, u.value);
   }
 });
 function Me(t, o) {
@@ -2219,7 +2219,7 @@ function $e(t) {
   }
   return t;
 }
-var Pt = {
+var jt = {
   tag: "svg",
   attrs: {
     fill: "none",
@@ -2345,7 +2345,7 @@ var Pt = {
       }
     }]
   }]
-}, jt = e.defineComponent({
+}, Pt = e.defineComponent({
   name: "SettingIcon",
   props: {
     size: {
@@ -2367,19 +2367,19 @@ var Pt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-setting", w.value]), V = e.computed(() => $e($e({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-setting", w.value]), V = e.computed(() => $e($e({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -2387,16 +2387,16 @@ var Pt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "setting",
       overlapMaskInstanceId: p
     }));
-    return () => P(Pt, u.value);
+    return () => j(jt, u.value);
   }
 });
 function Le(t, o) {
@@ -2518,19 +2518,19 @@ var It = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-user-add", w.value]), V = e.computed(() => We(We({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-user-add", w.value]), V = e.computed(() => We(We({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -2538,16 +2538,16 @@ var It = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "user-add",
       overlapMaskInstanceId: p
     }));
-    return () => P(It, u.value);
+    return () => j(It, u.value);
   }
 });
 function Ue(t, o) {
@@ -2680,19 +2680,19 @@ var Mt = {
   setup(t, o) {
     var r, l, {
       attrs: n
-    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), g = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
+    } = o, d = e.useId, C = d ? d() : "".concat((r = (l = e.getCurrentInstance()) === null || l === void 0 ? void 0 : l.uid) !== null && r !== void 0 ? r : "unknown"), p = C.replace(/[^a-zA-Z0-9_]/g, ""), i = e.computed(() => t.size), k = e.computed(() => t.strokeColor ? Array.isArray(t.strokeColor) ? t.strokeColor[0] : t.strokeColor : "currentColor"), s = e.computed(() => {
       var a;
       return t.strokeColor ? Array.isArray(t.strokeColor) ? (a = t.strokeColor[1]) !== null && a !== void 0 ? a : t.strokeColor[0] : t.strokeColor : "currentColor";
     }), y = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "transparent"), b = e.computed(() => {
       var a;
       return t.fillColor ? Array.isArray(t.fillColor) ? (a = t.fillColor[1]) !== null && a !== void 0 ? a : t.fillColor[0] : t.fillColor : "transparent";
-    }), f = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
+    }), v = e.computed(() => t.fillColor ? Array.isArray(t.fillColor) ? t.fillColor[0] : t.fillColor : "currentColor"), {
       className: w,
-      style: h
-    } = j(i), x = e.computed(() => ["t-icon", "t-icon-user", w.value]), V = e.computed(() => ze(ze({
+      style: x
+    } = P(i), h = e.computed(() => ["t-icon", "t-icon-user", w.value]), V = e.computed(() => ze(ze({
       fill: "none"
-    }, h.value), n.style)), u = e.computed(() => ({
-      class: x.value,
+    }, x.value), n.style)), u = e.computed(() => ({
+      class: h.value,
       style: V.value,
       onClick: (a) => {
         var c;
@@ -2700,20 +2700,20 @@ var Mt = {
           e: a
         });
       },
-      strokeColor1: g.value,
+      strokeColor1: k.value,
       strokeColor2: s.value,
       fillColor1: y.value,
       fillColor2: b.value,
       strokeWidth: t.strokeWidth || 2,
-      filledColor: f.value,
+      filledColor: v.value,
       iconId: "user",
       overlapMaskInstanceId: p
     }));
-    return () => P(Mt, u.value);
+    return () => j(Mt, u.value);
   }
-}), Q, De;
+}), F, De;
 function Lt() {
-  return De || (De = 1, Q = mslxRequest), Q;
+  return De || (De = 1, F = mslxRequest), F;
 }
 var Wt = Lt();
 const I = /* @__PURE__ */ Ye(Wt), A = "/api/plugin/mslx-plugin-qq-whitelist/whitelist";
@@ -2801,11 +2801,11 @@ const Xt = /* @__PURE__ */ e.defineComponent({
       hasPassword: !1,
       subjectTemplate: "【{server_name}】白名单申请验证码",
       customHtmlTemplate: ""
-    }), g = e.ref(""), s = e.ref(null), y = r, f = window.MSLX_NodeContext?.use?.()?.request;
+    }), k = e.ref(""), s = e.ref(null), y = r, v = window.MSLX_NodeContext?.use?.()?.request;
     o({ open: async () => {
       l.value = !0, s.value = null, n.value = !0;
       try {
-        const u = await Dt(f);
+        const u = await Dt(v);
         u && (i.value = {
           host: u.host || "smtp.qq.com",
           port: u.port || 465,
@@ -2824,10 +2824,10 @@ const Xt = /* @__PURE__ */ e.defineComponent({
         n.value = !1;
       }
     } });
-    const h = (u) => {
+    const x = (u) => {
       u === "qq" ? (i.value.host = "smtp.qq.com", i.value.port = 465, i.value.enableSsl = !0, O.MessagePlugin.success("已填入 QQ 邮箱 SMTP 标准参数（端口 465 SSL）")) : u === "163" ? (i.value.host = "smtp.163.com", i.value.port = 465, i.value.enableSsl = !0, O.MessagePlugin.success("已填入 163 网易邮箱 SMTP 标准参数（端口 465 SSL）")) : u === "outlook" && (i.value.host = "smtp.office365.com", i.value.port = 587, i.value.enableSsl = !0, O.MessagePlugin.success("已填入 Outlook / Microsoft 365 标准参数（端口 587 STARTTLS）"));
-    }, x = async () => {
-      const u = g.value.trim();
+    }, h = async () => {
+      const u = k.value.trim();
       if (!u || !u.includes("@")) {
         O.MessagePlugin.warning("请输入有效的测试收件邮箱地址");
         return;
@@ -2845,7 +2845,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
             username: i.value.username,
             password: i.value.password
           },
-          f
+          v
         );
         s.value = { success: !0, message: a }, O.MessagePlugin.success("测试邮件发送成功，请查收收件箱");
       } catch (a) {
@@ -2868,7 +2868,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
       }
       d.value = !0;
       try {
-        await qt(i.value, f), O.MessagePlugin.success("发信策略已成功保存"), l.value = !1, y("saved");
+        await qt(i.value, v), O.MessagePlugin.success("发信策略已成功保存"), l.value = !1, y("saved");
       } catch (u) {
         O.MessagePlugin.error(u?.message || "保存发信策略失败");
       } finally {
@@ -2876,7 +2876,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
       }
     };
     return (u, a) => {
-      const c = e.resolveComponent("t-button"), M = e.resolveComponent("t-input"), W = e.resolveComponent("t-input-number"), E = e.resolveComponent("t-switch"), S = e.resolveComponent("t-loading"), L = e.resolveComponent("t-dialog");
+      const c = e.resolveComponent("t-button"), M = e.resolveComponent("t-input"), W = e.resolveComponent("t-input-number"), S = e.resolveComponent("t-switch"), E = e.resolveComponent("t-loading"), L = e.resolveComponent("t-dialog");
       return e.openBlock(), e.createBlock(L, {
         attach: "body",
         visible: l.value,
@@ -2886,7 +2886,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
         footer: !1
       }, {
         default: e.withCtx(() => [
-          e.createVNode(S, { loading: n.value }, {
+          e.createVNode(E, { loading: n.value }, {
             default: e.withCtx(() => [
               e.createElementVNode("div", { class: "smtp-dialog-content flex flex-col gap-4 text-xs sm:text-sm text-[var(--td-text-color-primary)]" }, [
                 e.createElementVNode("div", {
@@ -2913,7 +2913,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                     size: "small",
                     variant: "outline",
                     theme: "default",
-                    onClick: a[0] || (a[0] = (N) => h("qq"))
+                    onClick: a[0] || (a[0] = (N) => x("qq"))
                   }, {
                     default: e.withCtx(() => [
                       e.createTextVNode(" QQ 邮箱 (465 SSL) ")
@@ -2924,7 +2924,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                     size: "small",
                     variant: "outline",
                     theme: "default",
-                    onClick: a[1] || (a[1] = (N) => h("163"))
+                    onClick: a[1] || (a[1] = (N) => x("163"))
                   }, {
                     default: e.withCtx(() => [
                       e.createTextVNode(" 163 邮箱 (465 SSL) ")
@@ -2935,7 +2935,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                     size: "small",
                     variant: "outline",
                     theme: "default",
-                    onClick: a[2] || (a[2] = (N) => h("outlook"))
+                    onClick: a[2] || (a[2] = (N) => x("outlook"))
                   }, {
                     default: e.withCtx(() => [
                       e.createTextVNode(" Outlook / M365 (587 TLS) ")
@@ -2976,7 +2976,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                       e.createElementVNode("div", { class: "text-xs font-medium" }, "启用 SSL / TLS 安全加密"),
                       e.createElementVNode("div", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "465 端口请开启 SSL；587 端口走 STARTTLS")
                     ]),
-                    e.createVNode(E, {
+                    e.createVNode(S, {
                       modelValue: i.value.enableSsl,
                       "onUpdate:modelValue": a[5] || (a[5] = (N) => i.value.enableSsl = N)
                     }, null, 8, ["modelValue"])
@@ -2993,7 +2993,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                         clearable: ""
                       }, {
                         "prefix-icon": e.withCtx(() => [
-                          e.createVNode(e.unref(X))
+                          e.createVNode(e.unref(G))
                         ]),
                         _: 1
                       }, 8, ["modelValue"])
@@ -3066,14 +3066,14 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("div", { class: "p-3.5 rounded-xl border border-[var(--td-component-border)] bg-[var(--td-bg-color-container)] flex flex-col gap-2.5" }, [
                   e.createElementVNode("div", { class: "flex items-center justify-between" }, [
                     e.createElementVNode("div", { class: "text-xs font-bold text-[var(--td-text-color-primary)] flex items-center gap-1.5" }, [
-                      e.createVNode(e.unref(Et), { class: "text-blue-500" }),
+                      e.createVNode(e.unref(St), { class: "text-blue-500" }),
                       e.createElementVNode("span", null, "测试发信通道连通性")
                     ])
                   ]),
                   e.createElementVNode("div", { class: "flex items-center gap-2" }, [
                     e.createVNode(M, {
-                      modelValue: g.value,
-                      "onUpdate:modelValue": a[12] || (a[12] = (N) => g.value = N),
+                      modelValue: k.value,
+                      "onUpdate:modelValue": a[12] || (a[12] = (N) => k.value = N),
                       placeholder: "输入接收测试邮件的邮箱地址",
                       class: "flex-1",
                       clearable: ""
@@ -3082,7 +3082,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                       theme: "primary",
                       variant: "outline",
                       loading: C.value,
-                      onClick: x
+                      onClick: h
                     }, {
                       default: e.withCtx(() => [
                         e.createTextVNode(" 发送测试邮件 ")
@@ -3135,12 +3135,12 @@ const Xt = /* @__PURE__ */ e.defineComponent({
       }, 8, ["visible"]);
     };
   }
-}), G = (t, o) => {
+}), Y = (t, o) => {
   const r = t.__vccOpts || t;
   for (const [l, n] of o)
     r[l] = n;
   return r;
-}, Gt = /* @__PURE__ */ G(Xt, [["__scopeId", "data-v-d14b38ef"]]), Yt = /* @__PURE__ */ e.defineComponent({
+}, Gt = /* @__PURE__ */ Y(Xt, [["__scopeId", "data-v-d14b38ef"]]), Yt = /* @__PURE__ */ e.defineComponent({
   __name: "InstanceWhitelistSettings",
   props: {
     serverId: {},
@@ -3148,7 +3148,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
   },
   emits: ["success", "saved"],
   setup(t, { emit: o }) {
-    const r = t, l = o, n = e.computed(() => r.serverId || r.instanceId || 0), d = window.MSLX_NodeContext?.use?.(), C = d?.request, p = e.ref(!1), i = e.ref(!1), g = e.ref(null), s = e.ref({
+    const r = t, l = o, n = e.computed(() => r.serverId || r.instanceId || 0), d = window.MSLX_NodeContext?.use?.(), C = d?.request, p = e.ref(!1), i = e.ref(!1), k = e.ref(null), s = e.ref({
       serverId: 0,
       enabled: !1,
       slug: "",
@@ -3168,54 +3168,58 @@ const Xt = /* @__PURE__ */ e.defineComponent({
       reviewPassword: "",
       clearReviewPassword: !1,
       hasReviewPassword: !1,
+      reviewOnlineAccounts: !1,
+      reviewOfflineAccounts: !0,
       isSmtpConfigured: !1
-    }), y = e.ref([]), b = e.ref(!1), f = e.ref(""), w = e.computed(() => !!(d && d.nodeId && d.nodeId !== "local")), h = e.computed(() => {
+    }), y = e.ref([]), b = e.ref(!1), v = e.ref(""), w = e.computed(() => !!(d && d.nodeId && d.nodeId !== "local")), x = e.computed(() => {
       try {
         if (w.value) {
-          const v = d.getTarget?.();
-          if (v?.baseUrl)
-            return v.baseUrl.replace(/\/+$/, "");
+          const f = d.getTarget?.();
+          if (f?.baseUrl)
+            return f.baseUrl.replace(/\/+$/, "");
         }
-      } catch (v) {
-        console.warn("[QqWhitelist] 获取子节点目标地址失败，回退至当前面板", v);
+      } catch (f) {
+        console.warn("[QqWhitelist] 获取子节点目标地址失败，回退至当前面板", f);
       }
       return typeof window < "u" ? window.location.origin : "";
-    }), x = e.computed(() => {
-      const v = s.value.slug.trim() || `server-${n.value}`;
-      return `${h.value}/public/whitelist/${v}`;
+    }), h = e.computed(() => {
+      const f = s.value.slug.trim() || `server-${n.value}`;
+      return `${x.value}/public/whitelist/${f}`;
     }), V = e.computed(() => {
-      const v = f.value.trim().toLowerCase();
-      return v ? y.value.filter(
-        (m) => m.qq.toLowerCase().includes(v) || m.playerName.toLowerCase().includes(v) || m.clientIp && m.clientIp.toLowerCase().includes(v)
+      const f = v.value.trim().toLowerCase();
+      return f ? y.value.filter(
+        (m) => m.qq.toLowerCase().includes(f) || m.playerName.toLowerCase().includes(f) || m.clientIp && m.clientIp.toLowerCase().includes(f)
       ) : y.value;
     }), u = async () => {
       if (n.value) {
         p.value = !0;
         try {
-          const v = await Ut(n.value, C);
-          v && (s.value = {
+          const f = await Ut(n.value, C);
+          f && (s.value = {
             serverId: n.value,
-            enabled: v.enabled ?? !1,
-            slug: v.slug || `server-${n.value}`,
-            title: v.title || "",
-            notice: v.notice || "请如实填写 QQ 号及 Minecraft 游戏 ID，严禁作弊或利用白名单扰乱服务器秩序。",
-            executionMode: v.executionMode || 1,
-            commandTemplate: v.commandTemplate || "whitelist add {username}",
-            onlineCommandTemplate: v.onlineCommandTemplate || v.commandTemplate || "whitelist add {username}",
-            offlineCommandTemplate: v.offlineCommandTemplate || v.commandTemplate || "whitelist add {username}",
-            maxAccountsPerQq: v.maxAccountsPerQq || 1,
-            allowedNameRegex: v.allowedNameRegex || "^[a-zA-Z0-9_]{3,16}$",
-            codeExpireMinutes: v.codeExpireMinutes || 5,
-            codeCooldownSeconds: v.codeCooldownSeconds || 60,
-            reviewEmail: v.reviewEmail || "",
-            hybridServer: v.hybridServer ?? !1,
+            enabled: f.enabled ?? !1,
+            slug: f.slug || `server-${n.value}`,
+            title: f.title || "",
+            notice: f.notice || "请如实填写 QQ 号及 Minecraft 游戏 ID，严禁作弊或利用白名单扰乱服务器秩序。",
+            executionMode: f.executionMode || 1,
+            commandTemplate: f.commandTemplate || "whitelist add {username}",
+            onlineCommandTemplate: f.onlineCommandTemplate || f.commandTemplate || "whitelist add {username}",
+            offlineCommandTemplate: f.offlineCommandTemplate || f.commandTemplate || "whitelist add {username}",
+            maxAccountsPerQq: f.maxAccountsPerQq || 1,
+            allowedNameRegex: f.allowedNameRegex || "^[a-zA-Z0-9_]{3,16}$",
+            codeExpireMinutes: f.codeExpireMinutes || 5,
+            codeCooldownSeconds: f.codeCooldownSeconds || 60,
+            reviewEmail: f.reviewEmail || "",
+            hybridServer: f.hybridServer ?? !1,
             reviewPassword: "",
             clearReviewPassword: !1,
-            hasReviewPassword: v.hasReviewPassword ?? !1,
-            isSmtpConfigured: v.isSmtpConfigured ?? !1
+            hasReviewPassword: f.hasReviewPassword ?? !1,
+            reviewOnlineAccounts: f.reviewOnlineAccounts ?? !1,
+            reviewOfflineAccounts: f.reviewOfflineAccounts ?? !0,
+            isSmtpConfigured: f.isSmtpConfigured ?? !1
           }), await a();
-        } catch (v) {
-          O.MessagePlugin.error(v?.message || "获取实例白名单配置失败");
+        } catch (f) {
+          O.MessagePlugin.error(f?.message || "获取实例白名单配置失败");
         } finally {
           p.value = !1;
         }
@@ -3224,10 +3228,10 @@ const Xt = /* @__PURE__ */ e.defineComponent({
       if (n.value) {
         b.value = !0;
         try {
-          const v = await Bt(n.value, C);
-          y.value = Array.isArray(v) ? v : [];
-        } catch (v) {
-          console.error("Failed to load records", v);
+          const f = await Bt(n.value, C);
+          y.value = Array.isArray(f) ? f : [];
+        } catch (f) {
+          console.error("Failed to load records", f);
         } finally {
           b.value = !1;
         }
@@ -3235,47 +3239,47 @@ const Xt = /* @__PURE__ */ e.defineComponent({
     };
     e.watch(
       () => n.value,
-      (v) => {
-        v && u();
+      (f) => {
+        f && u();
       },
       { immediate: !0 }
     );
     const c = async () => {
       try {
-        await navigator.clipboard.writeText(x.value), O.MessagePlugin.success("公开申请链接已复制到剪贴板");
+        await navigator.clipboard.writeText(h.value), O.MessagePlugin.success("公开申请链接已复制到剪贴板");
       } catch {
         O.MessagePlugin.warning("复制失败，请手动选中文本复制");
       }
     }, M = () => {
-      window.open(x.value, "_blank");
+      window.open(h.value, "_blank");
     }, W = () => {
-      g.value?.open();
-    }, E = () => {
+      k.value?.open();
+    }, S = () => {
       s.value.isSmtpConfigured = !0;
-    }, S = async (v) => {
+    }, E = async (f) => {
       try {
-        await Zt(n.value, v.id, C), O.MessagePlugin.success(`已撤销玩家 ${v.playerName} 的白名单`), await a();
+        await Zt(n.value, f.id, C), O.MessagePlugin.success(`已撤销玩家 ${f.playerName} 的白名单`), await a();
       } catch (m) {
         O.MessagePlugin.error(m?.message || "撤销失败");
       }
-    }, L = async (v) => {
+    }, L = async (f) => {
       try {
-        const m = await Rt(n.value, v.id, C);
+        const m = await Rt(n.value, f.id, C);
         O.MessagePlugin.success(m), await a();
       } catch (m) {
         O.MessagePlugin.error(m?.message || "审核通过失败");
       }
-    }, N = async (v) => {
+    }, N = async (f) => {
       try {
-        const m = await Ht(n.value, v.id, C);
+        const m = await Ht(n.value, f.id, C);
         O.MessagePlugin.success(m), await a();
       } catch (m) {
         O.MessagePlugin.error(m?.message || "驳回失败");
       }
     }, D = async () => {
       if (!n.value) return;
-      const v = s.value.slug.trim();
-      if (!/^[a-zA-Z0-9_-]{1,32}$/.test(v)) {
+      const f = s.value.slug.trim();
+      if (!/^[a-zA-Z0-9_-]{1,32}$/.test(f)) {
         O.MessagePlugin.warning("路径别名仅支持 1-32 位英文字母、数字、下划线及短横线");
         return;
       }
@@ -3285,7 +3289,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
           n.value,
           {
             ...s.value,
-            slug: v,
+            slug: f,
             title: s.value.title.trim(),
             notice: s.value.notice.trim(),
             commandTemplate: s.value.commandTemplate.trim(),
@@ -3310,8 +3314,8 @@ const Xt = /* @__PURE__ */ e.defineComponent({
       { colKey: "status", title: "状态", width: 100 },
       { colKey: "action", title: "操作", width: 90 }
     ];
-    return (v, m) => {
-      const $ = e.resolveComponent("t-button"), Y = e.resolveComponent("t-switch"), U = e.resolveComponent("t-input"), He = e.resolveComponent("t-textarea"), Z = e.resolveComponent("t-option"), Qe = e.resolveComponent("t-select"), Fe = e.resolveComponent("t-checkbox"), J = e.resolveComponent("t-input-number"), z = e.resolveComponent("t-tag"), Ke = e.resolveComponent("t-popconfirm"), Xe = e.resolveComponent("t-table"), Ge = e.resolveComponent("t-loading");
+    return (f, m) => {
+      const $ = e.resolveComponent("t-button"), B = e.resolveComponent("t-switch"), U = e.resolveComponent("t-input"), He = e.resolveComponent("t-textarea"), R = e.resolveComponent("t-option"), Qe = e.resolveComponent("t-select"), Fe = e.resolveComponent("t-checkbox"), J = e.resolveComponent("t-input-number"), z = e.resolveComponent("t-tag"), Ke = e.resolveComponent("t-popconfirm"), Xe = e.resolveComponent("t-table"), Ge = e.resolveComponent("t-loading");
       return e.openBlock(), e.createElementBlock("div", { class: "instance-whitelist-settings flex flex-col mx-auto w-full pb-8 text-xs sm:text-sm text-[var(--td-text-color-primary)]" }, [
         e.createVNode(Ge, { loading: p.value }, {
           default: e.withCtx(() => [
@@ -3320,7 +3324,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
               class: "mb-5 p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-xs text-amber-600 dark:text-amber-400 flex flex-col sm:flex-row sm:items-center justify-between gap-3 leading-relaxed"
             }, [
               e.createElementVNode("div", { class: "flex items-start gap-2.5" }, [
-                e.createVNode(e.unref(K), { class: "text-base shrink-0 mt-0.5" }),
+                e.createVNode(e.unref(X), { class: "text-base shrink-0 mt-0.5" }),
                 e.createElementVNode("div", null, [
                   e.createElementVNode("strong", null, "发件配置未就绪："),
                   e.createTextVNode("系统尚未配置发信邮箱凭据，外部玩家将无法正常接收 QQ 邮箱验证码。 ")
@@ -3348,9 +3352,9 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("div", { class: "text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed" }, " 开启后，外部玩家可通过专用网页通道自助验证 QQ 邮箱并添加白名单。 ")
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex items-center justify-end" }, [
-                e.createVNode(Y, {
+                e.createVNode(B, {
                   modelValue: s.value.enabled,
-                  "onUpdate:modelValue": m[0] || (m[0] = (k) => s.value.enabled = k),
+                  "onUpdate:modelValue": m[0] || (m[0] = (g) => s.value.enabled = g),
                   size: "large"
                 }, null, 8, ["modelValue"])
               ])
@@ -3363,7 +3367,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0" }, [
                 e.createVNode(U, {
                   modelValue: s.value.title,
-                  "onUpdate:modelValue": m[1] || (m[1] = (k) => s.value.title = k),
+                  "onUpdate:modelValue": m[1] || (m[1] = (g) => s.value.title = g),
                   placeholder: "留空默认使用实例名称",
                   clearable: ""
                 }, null, 8, ["modelValue"])
@@ -3377,7 +3381,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex flex-col gap-2" }, [
                 e.createVNode(U, {
                   modelValue: s.value.slug,
-                  "onUpdate:modelValue": m[2] || (m[2] = (k) => s.value.slug = k),
+                  "onUpdate:modelValue": m[2] || (m[2] = (g) => s.value.slug = g),
                   placeholder: "例如 survival",
                   clearable: ""
                 }, {
@@ -3391,12 +3395,12 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                     e.createVNode(e.unref(kt), { size: "14px" }),
                     e.createElementVNode("span", null, "公开访问链接：")
                   ]),
-                  e.createElementVNode("div", { class: "font-mono text-[var(--td-text-color-primary)] break-all select-all" }, e.toDisplayString(x.value), 1),
+                  e.createElementVNode("div", { class: "font-mono text-[var(--td-text-color-primary)] break-all select-all" }, e.toDisplayString(h.value), 1),
                   w.value ? (e.openBlock(), e.createElementBlock("div", {
                     key: 0,
                     class: "text-[11px] text-blue-600 dark:text-blue-400 flex items-start gap-1.5 leading-relaxed bg-blue-500/10 p-2 rounded border border-blue-500/20"
                   }, [
-                    e.createVNode(e.unref(K), {
+                    e.createVNode(e.unref(X), {
                       size: "14px",
                       class: "shrink-0 mt-0.5"
                     }),
@@ -3440,7 +3444,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0" }, [
                 e.createVNode(He, {
                   modelValue: s.value.notice,
-                  "onUpdate:modelValue": m[3] || (m[3] = (k) => s.value.notice = k),
+                  "onUpdate:modelValue": m[3] || (m[3] = (g) => s.value.notice = g),
                   autosize: { minRows: 2, maxRows: 4 },
                   placeholder: "请输入申请须知说明"
                 }, null, 8, ["modelValue"])
@@ -3456,9 +3460,9 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                 e.createElementVNode("div", { class: "text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed" }, " 开启后正版与离线账号都可以提交申请，不再以 server.properties 的 online-mode 阻断离线账号。适用于 online-mode=true 但通过登录插件放行离线玩家的服务器。 ")
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex items-center justify-end" }, [
-                e.createVNode(Y, {
+                e.createVNode(B, {
                   modelValue: s.value.hybridServer,
-                  "onUpdate:modelValue": m[4] || (m[4] = (k) => s.value.hybridServer = k),
+                  "onUpdate:modelValue": m[4] || (m[4] = (g) => s.value.hybridServer = g),
                   size: "large"
                 }, null, 8, ["modelValue"])
               ])
@@ -3471,18 +3475,18 @@ const Xt = /* @__PURE__ */ e.defineComponent({
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex flex-col gap-2" }, [
                 e.createVNode(Qe, {
                   modelValue: s.value.executionMode,
-                  "onUpdate:modelValue": m[5] || (m[5] = (k) => s.value.executionMode = k)
+                  "onUpdate:modelValue": m[5] || (m[5] = (g) => s.value.executionMode = g)
                 }, {
                   default: e.withCtx(() => [
-                    e.createVNode(Z, {
+                    e.createVNode(R, {
                       value: 1,
                       label: "在线 / 离线均可申请 (改写配置文件模式)"
                     }),
-                    e.createVNode(Z, {
+                    e.createVNode(R, {
                       value: 2,
                       label: "仅在线时可申请"
                     }),
-                    e.createVNode(Z, {
+                    e.createVNode(R, {
                       value: 3,
                       label: "在线 / 离线均可申请 (开启后填充重放模式)"
                     })
@@ -3515,7 +3519,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                   e.createElementVNode("span", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "正版账号指令模板"),
                   e.createVNode(U, {
                     modelValue: s.value.onlineCommandTemplate,
-                    "onUpdate:modelValue": m[6] || (m[6] = (k) => s.value.onlineCommandTemplate = k),
+                    "onUpdate:modelValue": m[6] || (m[6] = (g) => s.value.onlineCommandTemplate = g),
                     placeholder: "whitelist add {username}",
                     clearable: ""
                   }, null, 8, ["modelValue"])
@@ -3524,7 +3528,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                   e.createElementVNode("span", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "离线账号指令模板"),
                   e.createVNode(U, {
                     modelValue: s.value.offlineCommandTemplate,
-                    "onUpdate:modelValue": m[7] || (m[7] = (k) => s.value.offlineCommandTemplate = k),
+                    "onUpdate:modelValue": m[7] || (m[7] = (g) => s.value.offlineCommandTemplate = g),
                     placeholder: "whitelist add {username}",
                     clearable: ""
                   }, null, 8, ["modelValue"])
@@ -3539,7 +3543,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0" }, [
                 e.createVNode(U, {
                   modelValue: s.value.reviewEmail,
-                  "onUpdate:modelValue": m[8] || (m[8] = (k) => s.value.reviewEmail = k),
+                  "onUpdate:modelValue": m[8] || (m[8] = (g) => s.value.reviewEmail = g),
                   placeholder: "admin@example.com",
                   clearable: ""
                 }, null, 8, ["modelValue"])
@@ -3547,13 +3551,37 @@ const Xt = /* @__PURE__ */ e.defineComponent({
             ]),
             e.createElementVNode("div", { class: "flex flex-col md:flex-row md:items-start justify-between p-3 md:p-4 border-b border-dashed border-[var(--td-component-border)] hover:bg-[var(--td-bg-color-secondarycontainer)] transition-colors rounded-xl" }, [
               e.createElementVNode("div", { class: "flex-1 pr-0 md:pr-8 mb-3 md:mb-0 min-w-[200px]" }, [
+                e.createElementVNode("div", { class: "text-sm font-medium text-[var(--td-text-color-primary)] leading-snug" }, "申请审核开关"),
+                e.createElementVNode("div", { class: "text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed" }, " 分别控制两类账号是否需要管理员确认。关闭审核表示申请提交后直接写入白名单，并给管理员发一封知会邮件；开启审核则只发待审核记录，管理员在处理前不会写入。 ")
+              ]),
+              e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex flex-col gap-3" }, [
+                e.createElementVNode("div", { class: "flex items-center justify-between" }, [
+                  e.createElementVNode("span", { class: "text-xs text-[var(--td-text-color-secondary)]" }, "正版账号需审核"),
+                  e.createVNode(B, {
+                    modelValue: s.value.reviewOnlineAccounts,
+                    "onUpdate:modelValue": m[9] || (m[9] = (g) => s.value.reviewOnlineAccounts = g),
+                    size: "large"
+                  }, null, 8, ["modelValue"])
+                ]),
+                e.createElementVNode("div", { class: "flex items-center justify-between" }, [
+                  e.createElementVNode("span", { class: "text-xs text-[var(--td-text-color-secondary)]" }, "离线账号需审核"),
+                  e.createVNode(B, {
+                    modelValue: s.value.reviewOfflineAccounts,
+                    "onUpdate:modelValue": m[10] || (m[10] = (g) => s.value.reviewOfflineAccounts = g),
+                    size: "large"
+                  }, null, 8, ["modelValue"])
+                ])
+              ])
+            ]),
+            e.createElementVNode("div", { class: "flex flex-col md:flex-row md:items-start justify-between p-3 md:p-4 border-b border-dashed border-[var(--td-component-border)] hover:bg-[var(--td-bg-color-secondarycontainer)] transition-colors rounded-xl" }, [
+              e.createElementVNode("div", { class: "flex-1 pr-0 md:pr-8 mb-3 md:mb-0 min-w-[200px]" }, [
                 e.createElementVNode("div", { class: "text-sm font-medium text-[var(--td-text-color-primary)] leading-snug" }, "离线审核口令"),
-                e.createElementVNode("div", { class: "text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed" }, " 设置后，邮件里的通过/驳回链接只会打开确认页，必须输入该口令才会真正执行，避免邮箱被盗或链接被转发后直接放行。留空表示不修改已设置的口令。 ")
+                e.createElementVNode("div", { class: "text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed" }, " 设置后，邮件里的通过/驳回链接只会打开确认页，必须输入该口令才会执行，避免邮箱被盗或链接被转发后直接放行。在面板的申请记录里点通过/驳回不需要口令。留空表示不修改已设置的口令。 ")
               ]),
               e.createElementVNode("div", { class: "w-full md:w-[340px] shrink-0 flex flex-col gap-2" }, [
                 e.createVNode(U, {
                   modelValue: s.value.reviewPassword,
-                  "onUpdate:modelValue": m[9] || (m[9] = (k) => s.value.reviewPassword = k),
+                  "onUpdate:modelValue": m[11] || (m[11] = (g) => s.value.reviewPassword = g),
                   type: "password",
                   placeholder: s.value.hasReviewPassword ? "已设置，留空则不修改" : "请输入审核口令",
                   clearable: ""
@@ -3563,7 +3591,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                   s.value.hasReviewPassword ? (e.openBlock(), e.createBlock(Fe, {
                     key: 0,
                     modelValue: s.value.clearReviewPassword,
-                    "onUpdate:modelValue": m[10] || (m[10] = (k) => s.value.clearReviewPassword = k)
+                    "onUpdate:modelValue": m[12] || (m[12] = (g) => s.value.clearReviewPassword = g)
                   }, {
                     default: e.withCtx(() => [
                       e.createTextVNode(" 清除口令 ")
@@ -3583,7 +3611,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                   e.createElementVNode("span", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "单 QQ 绑定上限"),
                   e.createVNode(J, {
                     modelValue: s.value.maxAccountsPerQq,
-                    "onUpdate:modelValue": m[11] || (m[11] = (k) => s.value.maxAccountsPerQq = k),
+                    "onUpdate:modelValue": m[13] || (m[13] = (g) => s.value.maxAccountsPerQq = g),
                     min: 1,
                     max: 10,
                     theme: "column",
@@ -3594,7 +3622,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                   e.createElementVNode("span", { class: "text-[11px] text-[var(--td-text-color-secondary)]" }, "验证码有效期 (分)"),
                   e.createVNode(J, {
                     modelValue: s.value.codeExpireMinutes,
-                    "onUpdate:modelValue": m[12] || (m[12] = (k) => s.value.codeExpireMinutes = k),
+                    "onUpdate:modelValue": m[14] || (m[14] = (g) => s.value.codeExpireMinutes = g),
                     min: 1,
                     max: 60,
                     theme: "column",
@@ -3615,7 +3643,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                 onClick: W
               }, {
                 icon: e.withCtx(() => [
-                  e.createVNode(e.unref(jt))
+                  e.createVNode(e.unref(Pt))
                 ]),
                 default: e.withCtx(() => [
                   e.createTextVNode(" 配置发信策略 (SMTP) ")
@@ -3625,7 +3653,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
             ]),
             e.createElementVNode("div", { class: "p-4 rounded-xl border border-[var(--td-component-border)] bg-[var(--td-bg-color-secondarycontainer)] flex items-center justify-between" }, [
               e.createElementVNode("div", { class: "flex items-center gap-3" }, [
-                e.createVNode(e.unref(X), {
+                e.createVNode(e.unref(G), {
                   size: "24px",
                   class: "text-blue-500"
                 }),
@@ -3662,8 +3690,8 @@ const Xt = /* @__PURE__ */ e.defineComponent({
               ]),
               e.createElementVNode("div", { class: "flex items-center gap-2" }, [
                 e.createVNode(U, {
-                  modelValue: f.value,
-                  "onUpdate:modelValue": m[13] || (m[13] = (k) => f.value = k),
+                  modelValue: v.value,
+                  "onUpdate:modelValue": m[15] || (m[15] = (g) => v.value = g),
                   placeholder: "搜索 QQ 号或游戏 ID",
                   clearable: "",
                   size: "small",
@@ -3696,14 +3724,14 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                 empty: "暂无白名单申请记录",
                 size: "small"
               }, {
-                qq: e.withCtx(({ row: k }) => [
-                  e.createElementVNode("span", { class: "font-mono" }, e.toDisplayString(k.qq), 1)
+                qq: e.withCtx(({ row: g }) => [
+                  e.createElementVNode("span", { class: "font-mono" }, e.toDisplayString(g.qq), 1)
                 ]),
-                playerName: e.withCtx(({ row: k }) => [
-                  e.createElementVNode("span", { class: "font-medium text-[var(--td-text-color-primary)]" }, e.toDisplayString(k.playerName), 1)
+                playerName: e.withCtx(({ row: g }) => [
+                  e.createElementVNode("span", { class: "font-medium text-[var(--td-text-color-primary)]" }, e.toDisplayString(g.playerName), 1)
                 ]),
-                isOnlineAccount: e.withCtx(({ row: k }) => [
-                  k.isOnlineAccount ? (e.openBlock(), e.createBlock(z, {
+                isOnlineAccount: e.withCtx(({ row: g }) => [
+                  g.isOnlineAccount ? (e.openBlock(), e.createBlock(z, {
                     key: 0,
                     theme: "primary",
                     variant: "light",
@@ -3725,14 +3753,14 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                     _: 1
                   }))
                 ]),
-                createdAt: e.withCtx(({ row: k }) => [
-                  e.createElementVNode("span", { class: "text-xs font-mono text-[var(--td-text-color-secondary)]" }, e.toDisplayString(k.createdAt), 1)
+                createdAt: e.withCtx(({ row: g }) => [
+                  e.createElementVNode("span", { class: "text-xs font-mono text-[var(--td-text-color-secondary)]" }, e.toDisplayString(g.createdAt), 1)
                 ]),
-                clientIp: e.withCtx(({ row: k }) => [
-                  e.createElementVNode("span", { class: "font-mono text-xs text-[var(--td-text-color-secondary)]" }, e.toDisplayString(k.clientIp || "-"), 1)
+                clientIp: e.withCtx(({ row: g }) => [
+                  e.createElementVNode("span", { class: "font-mono text-xs text-[var(--td-text-color-secondary)]" }, e.toDisplayString(g.clientIp || "-"), 1)
                 ]),
-                status: e.withCtx(({ row: k }) => [
-                  k.status === "Active" ? (e.openBlock(), e.createBlock(z, {
+                status: e.withCtx(({ row: g }) => [
+                  g.status === "Active" ? (e.openBlock(), e.createBlock(z, {
                     key: 0,
                     theme: "success",
                     variant: "light",
@@ -3742,7 +3770,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                       e.createTextVNode("生效中")
                     ]),
                     _: 1
-                  })) : k.status === "Pending" ? (e.openBlock(), e.createBlock(z, {
+                  })) : g.status === "Pending" ? (e.openBlock(), e.createBlock(z, {
                     key: 1,
                     theme: "warning",
                     variant: "light",
@@ -3752,7 +3780,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                       e.createTextVNode("待生效")
                     ]),
                     _: 1
-                  })) : k.status === "PendingReview" ? (e.openBlock(), e.createBlock(z, {
+                  })) : g.status === "PendingReview" ? (e.openBlock(), e.createBlock(z, {
                     key: 2,
                     theme: "warning",
                     variant: "outline",
@@ -3762,7 +3790,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                       e.createTextVNode("待审核")
                     ]),
                     _: 1
-                  })) : k.status === "Rejected" ? (e.openBlock(), e.createBlock(z, {
+                  })) : g.status === "Rejected" ? (e.openBlock(), e.createBlock(z, {
                     key: 3,
                     theme: "danger",
                     variant: "light",
@@ -3784,13 +3812,13 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                     _: 1
                   }))
                 ]),
-                action: e.withCtx(({ row: k }) => [
-                  k.status === "PendingReview" ? (e.openBlock(), e.createElementBlock(e.Fragment, { key: 0 }, [
+                action: e.withCtx(({ row: g }) => [
+                  g.status === "PendingReview" ? (e.openBlock(), e.createElementBlock(e.Fragment, { key: 0 }, [
                     e.createVNode($, {
                       size: "small",
                       variant: "text",
                       theme: "primary",
-                      onClick: (ee) => L(k)
+                      onClick: (ee) => L(g)
                     }, {
                       default: e.withCtx(() => [
                         e.createTextVNode(" 通过 ")
@@ -3801,7 +3829,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                       size: "small",
                       variant: "text",
                       theme: "danger",
-                      onClick: (ee) => N(k)
+                      onClick: (ee) => N(g)
                     }, {
                       default: e.withCtx(() => [
                         e.createTextVNode(" 驳回 ")
@@ -3812,7 +3840,7 @@ const Xt = /* @__PURE__ */ e.defineComponent({
                     key: 1,
                     content: "确认撤销该玩家的白名单资格吗？",
                     theme: "danger",
-                    onConfirm: (ee) => S(k)
+                    onConfirm: (ee) => E(g)
                   }, {
                     default: e.withCtx(() => [
                       e.createVNode($, {
@@ -3859,32 +3887,32 @@ const Xt = /* @__PURE__ */ e.defineComponent({
         }, 8, ["loading"]),
         e.createVNode(Gt, {
           ref_key: "smtpDialogRef",
-          ref: g,
-          onSaved: E
+          ref: k,
+          onSaved: S
         }, null, 512)
       ]);
     };
   }
-}), Jt = /* @__PURE__ */ G(Yt, [["__scopeId", "data-v-0a301028"]]);
-var F, qe;
+}), Jt = /* @__PURE__ */ Y(Yt, [["__scopeId", "data-v-3ea2f1bf"]]);
+var K, qe;
 function er() {
-  return qe || (qe = 1, F = VueRouter), F;
+  return qe || (qe = 1, K = VueRouter), K;
 }
 var tr = er();
 const rr = /* @__PURE__ */ e.defineComponent({
   __name: "PublicWhitelistPage",
   setup(t) {
-    const o = tr.useRoute(), r = e.ref(!0), l = e.ref(null), n = e.ref(""), d = e.ref(""), C = e.ref(""), p = e.ref(""), i = e.ref(""), g = e.ref(0);
+    const o = tr.useRoute(), r = e.ref(!0), l = e.ref(null), n = e.ref(""), d = e.ref(""), C = e.ref(""), p = e.ref(""), i = e.ref(""), k = e.ref(0);
     let s = null;
-    const y = e.ref(!1), b = e.ref(!1), f = e.ref(null), w = e.ref(!1), h = e.ref(!1), x = e.computed(() => {
-      const E = o.params.slug;
-      return Array.isArray(E) ? E[0] || "" : E || "";
+    const y = e.ref(!1), b = e.ref(!1), v = e.ref(null), w = e.ref(!1), x = e.ref(!1), h = e.computed(() => {
+      const S = o.params.slug;
+      return Array.isArray(S) ? S[0] || "" : S || "";
     }), V = e.computed(() => {
-      const E = d.value.trim();
-      return E ? `验证码邮件将发送至 ${E}@qq.com` : "请输入您的常用 QQ 号码";
+      const S = d.value.trim();
+      return S ? `验证码邮件将发送至 ${S}@qq.com` : "请输入您的常用 QQ 号码";
     }), u = e.computed(() => {
-      const E = p.value.trim();
-      return !E || E.length < 3 || i.value !== "online" ? "" : `https://mc-heads.net/avatar/${encodeURIComponent(E)}/64`;
+      const S = p.value.trim();
+      return !S || S.length < 3 || i.value !== "online" ? "" : `https://mc-heads.net/avatar/${encodeURIComponent(S)}/64`;
     });
     e.watch(
       () => p.value,
@@ -3893,12 +3921,12 @@ const rr = /* @__PURE__ */ e.defineComponent({
       }
     );
     const a = async () => {
-      r.value = !0, n.value = "", f.value = null, h.value = !1;
+      r.value = !0, n.value = "", v.value = null, x.value = !1;
       try {
-        const E = x.value, S = await Qt({ slug: E || void 0 });
-        S && S.enabled ? l.value = S : n.value = "该服务器未开启白名单申请通道，或访问路径不存在。";
-      } catch (E) {
-        n.value = E?.message || "获取服务器白名单通道信息失败";
+        const S = h.value, E = await Qt({ slug: S || void 0 });
+        E && E.enabled ? l.value = E : n.value = "该服务器未开启白名单申请通道，或访问路径不存在。";
+      } catch (S) {
+        n.value = S?.message || "获取服务器白名单通道信息失败";
       } finally {
         r.value = !1;
       }
@@ -3912,35 +3940,35 @@ const rr = /* @__PURE__ */ e.defineComponent({
       }
     );
     const c = async () => {
-      const E = d.value.trim();
-      if (!/^[1-9]\d{4,9}$/.test(E)) {
+      const S = d.value.trim();
+      if (!/^[1-9]\d{4,9}$/.test(S)) {
         O.MessagePlugin.warning("请输入有效的 5-10 位 QQ 号码（首位非 0）");
         return;
       }
-      if (!(g.value > 0)) {
+      if (!(k.value > 0)) {
         y.value = !0;
         try {
-          const S = await Ft({
-            slug: x.value || void 0,
+          const E = await Ft({
+            slug: h.value || void 0,
             serverId: l.value?.serverId,
-            qq: E
+            qq: S
           });
-          O.MessagePlugin.success(S || "验证码已发送至 QQ 邮箱"), g.value = 60, s && clearInterval(s), s = setInterval(() => {
-            g.value--, g.value <= 0 && clearInterval(s);
+          O.MessagePlugin.success(E || "验证码已发送至 QQ 邮箱"), k.value = 60, s && clearInterval(s), s = setInterval(() => {
+            k.value--, k.value <= 0 && clearInterval(s);
           }, 1e3);
-        } catch (S) {
-          O.MessagePlugin.error(S?.message || "发送验证码失败");
+        } catch (E) {
+          O.MessagePlugin.error(E?.message || "发送验证码失败");
         } finally {
           y.value = !1;
         }
       }
     }, M = async () => {
-      const E = d.value.trim(), S = C.value.trim(), L = p.value.trim();
-      if (!/^[1-9]\d{4,9}$/.test(E)) {
+      const S = d.value.trim(), E = C.value.trim(), L = p.value.trim();
+      if (!/^[1-9]\d{4,9}$/.test(S)) {
         O.MessagePlugin.warning("请输入有效的 5-10 位 QQ 号码（首位非 0）");
         return;
       }
-      if (!/^\d{6}$/.test(S)) {
+      if (!/^\d{6}$/.test(E)) {
         O.MessagePlugin.warning("请输入 6 位数字验证码");
         return;
       }
@@ -3959,24 +3987,24 @@ const rr = /* @__PURE__ */ e.defineComponent({
       b.value = !0;
       try {
         const N = await Kt({
-          slug: x.value || void 0,
+          slug: h.value || void 0,
           serverId: l.value?.serverId,
-          qq: E,
-          code: S,
+          qq: S,
+          code: E,
           username: L,
           accountType: i.value
         });
-        f.value = N, O.MessagePlugin.success(N.message || "白名单申请成功");
+        v.value = N, O.MessagePlugin.success(N.message || "白名单申请成功");
       } catch (N) {
         O.MessagePlugin.error(N?.message || "申请白名单失败");
       } finally {
         b.value = !1;
       }
     }, W = () => {
-      f.value = null, C.value = "", p.value = "";
+      v.value = null, C.value = "", p.value = "";
     };
-    return (E, S) => {
-      const L = e.resolveComponent("t-loading"), N = e.resolveComponent("t-button"), D = e.resolveComponent("t-input"), T = e.resolveComponent("t-radio-button"), v = e.resolveComponent("t-radio-group");
+    return (S, E) => {
+      const L = e.resolveComponent("t-loading"), N = e.resolveComponent("t-button"), D = e.resolveComponent("t-input"), T = e.resolveComponent("t-radio-button"), f = e.resolveComponent("t-radio-group");
       return e.openBlock(), e.createElementBlock("div", { class: "public-whitelist-wrapper flex-1 w-full flex flex-col items-center justify-center p-4 sm:p-6" }, [
         r.value ? (e.openBlock(), e.createElementBlock("div", {
           key: 0,
@@ -3994,7 +4022,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
           }),
           e.createElementVNode("h3", { class: "text-lg font-bold text-rose-600 dark:text-rose-400 m-0" }, "通道不可用"),
           e.createElementVNode("p", { class: "text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed m-0" }, e.toDisplayString(n.value), 1)
-        ])) : f.value ? (e.openBlock(), e.createElementBlock("div", {
+        ])) : v.value ? (e.openBlock(), e.createElementBlock("div", {
           key: 2,
           class: "design-card relative z-10 max-w-md w-full p-6 sm:p-8 rounded-3xl border border-[var(--td-component-border)] shadow-xl flex flex-col items-center text-center gap-4 animate-fade-in backdrop-blur-xl"
         }, [
@@ -4002,8 +4030,8 @@ const rr = /* @__PURE__ */ e.defineComponent({
             e.createVNode(e.unref(ut), { size: "40px" })
           ]),
           e.createElementVNode("div", null, [
-            e.createElementVNode("h2", { class: "text-xl font-bold text-[var(--td-text-color-primary)] m-0" }, e.toDisplayString(f.value.status === "PendingReview" ? "申请已提交，等待审核" : f.value.status === "Pending" ? "申请已成功登记" : "白名单申请成功"), 1),
-            e.createElementVNode("p", { class: "text-xs sm:text-sm text-[var(--td-text-color-secondary)] mt-1 leading-relaxed" }, e.toDisplayString(f.value.message), 1)
+            e.createElementVNode("h2", { class: "text-xl font-bold text-[var(--td-text-color-primary)] m-0" }, e.toDisplayString(v.value.status === "PendingReview" ? "申请已提交，等待审核" : v.value.status === "Pending" ? "申请已成功登记" : "白名单申请成功"), 1),
+            e.createElementVNode("p", { class: "text-xs sm:text-sm text-[var(--td-text-color-secondary)] mt-1 leading-relaxed" }, e.toDisplayString(v.value.message), 1)
           ]),
           e.createElementVNode("div", { class: "w-full p-4 rounded-2xl bg-[var(--td-bg-color-secondarycontainer)] border border-[var(--td-component-border)] flex flex-col gap-2.5 text-xs text-left" }, [
             e.createElementVNode("div", { class: "flex items-center justify-between" }, [
@@ -4012,7 +4040,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
             ]),
             e.createElementVNode("div", { class: "flex items-center justify-between" }, [
               e.createElementVNode("span", { class: "text-[var(--td-text-color-placeholder)]" }, "已授权角色:"),
-              e.createElementVNode("span", { class: "font-mono font-bold text-blue-600 dark:text-blue-400 text-sm" }, e.toDisplayString(f.value.playerName), 1)
+              e.createElementVNode("span", { class: "font-mono font-bold text-blue-600 dark:text-blue-400 text-sm" }, e.toDisplayString(v.value.playerName), 1)
             ]),
             e.createElementVNode("div", { class: "flex items-center justify-between" }, [
               e.createElementVNode("span", { class: "text-[var(--td-text-color-placeholder)]" }, "账号类型:"),
@@ -4026,15 +4054,15 @@ const rr = /* @__PURE__ */ e.defineComponent({
               e.createElementVNode("span", { class: "text-[var(--td-text-color-placeholder)]" }, "UUID 映射:"),
               e.createElementVNode("span", {
                 class: "font-mono text-[11px] text-[var(--td-text-color-secondary)] truncate max-w-[200px]",
-                title: f.value.playerUuid
-              }, e.toDisplayString(f.value.playerUuid), 9, ["title"])
+                title: v.value.playerUuid
+              }, e.toDisplayString(v.value.playerUuid), 9, ["title"])
             ]),
             e.createElementVNode("div", { class: "flex items-center justify-between" }, [
               e.createElementVNode("span", { class: "text-[var(--td-text-color-placeholder)]" }, "状态:"),
-              f.value.status === "Pending" ? (e.openBlock(), e.createElementBlock("span", {
+              v.value.status === "Pending" ? (e.openBlock(), e.createElementBlock("span", {
                 key: 0,
                 class: "text-amber-500 font-medium"
-              }, "待开机自动载入")) : f.value.status === "PendingReview" ? (e.openBlock(), e.createElementBlock("span", {
+              }, "待开机自动载入")) : v.value.status === "PendingReview" ? (e.openBlock(), e.createElementBlock("span", {
                 key: 1,
                 class: "text-amber-500 font-medium"
               }, "待管理员审核")) : (e.openBlock(), e.createElementBlock("span", {
@@ -4063,7 +4091,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
           e.createElementVNode("div", { class: "flex flex-col gap-2 border-b border-slate-100 dark:border-slate-800/80 pb-5" }, [
             e.createElementVNode("div", { class: "flex items-center justify-between" }, [
               e.createElementVNode("div", { class: "flex items-center gap-3" }, [
-                l.value?.serverIconUrl && !h.value ? (e.openBlock(), e.createElementBlock("div", {
+                l.value?.serverIconUrl && !x.value ? (e.openBlock(), e.createElementBlock("div", {
                   key: 0,
                   class: "w-11 h-11 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-slate-700/80 bg-slate-100 dark:bg-slate-800 shrink-0 shadow-md flex items-center justify-center p-0.5"
                 }, [
@@ -4071,7 +4099,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
                     src: l.value.serverIconUrl,
                     alt: "Server Icon",
                     class: "w-full h-full object-contain rounded-xl",
-                    onError: S[0] || (S[0] = (m) => h.value = !0)
+                    onError: E[0] || (E[0] = (m) => x.value = !0)
                   }, null, 40, ["src"])
                 ])) : (e.openBlock(), e.createElementBlock("div", {
                   key: 1,
@@ -4102,7 +4130,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
               key: 0,
               class: "mt-2 p-3 rounded-xl bg-blue-50/60 dark:bg-slate-800/50 border border-blue-100 dark:border-slate-700/60 text-xs text-slate-600 dark:text-slate-300 leading-relaxed flex items-start gap-2"
             }, [
-              e.createVNode(e.unref(K), { class: "text-blue-500 shrink-0 mt-0.5 text-sm" }),
+              e.createVNode(e.unref(X), { class: "text-blue-500 shrink-0 mt-0.5 text-sm" }),
               e.createElementVNode("div", { class: "break-words" }, e.toDisplayString(l.value.notice), 1)
             ])) : e.createCommentVNode("", !0)
           ]),
@@ -4132,7 +4160,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
               e.createElementVNode("div", { class: "flex items-center gap-2" }, [
                 e.createVNode(D, {
                   modelValue: d.value,
-                  "onUpdate:modelValue": S[1] || (S[1] = (m) => d.value = m),
+                  "onUpdate:modelValue": E[1] || (E[1] = (m) => d.value = m),
                   placeholder: "请输入您的 5-10 位 QQ 号",
                   size: "large",
                   maxlength: "10",
@@ -4144,7 +4172,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
                   class: "flex-1"
                 }, {
                   "prefix-icon": e.withCtx(() => [
-                    e.createVNode(e.unref(X), { class: "text-slate-400" })
+                    e.createVNode(e.unref(G), { class: "text-slate-400" })
                   ]),
                   _: 1
                 }, 8, ["modelValue"]),
@@ -4153,12 +4181,12 @@ const rr = /* @__PURE__ */ e.defineComponent({
                   theme: "primary",
                   variant: "outline",
                   loading: y.value,
-                  disabled: g.value > 0,
+                  disabled: k.value > 0,
                   onClick: c,
                   class: "shrink-0 min-w-[110px]"
                 }, {
                   default: e.withCtx(() => [
-                    e.createTextVNode(e.toDisplayString(g.value > 0 ? `${g.value}s 后可重发` : "获取验证码"), 1)
+                    e.createTextVNode(e.toDisplayString(k.value > 0 ? `${k.value}s 后可重发` : "获取验证码"), 1)
                   ]),
                   _: 1
                 }, 8, ["loading", "disabled"])
@@ -4168,7 +4196,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
               e.createElementVNode("label", { class: "text-xs font-semibold text-slate-700 dark:text-slate-300" }, " 6 位邮箱验证码 "),
               e.createVNode(D, {
                 modelValue: C.value,
-                "onUpdate:modelValue": S[2] || (S[2] = (m) => C.value = m),
+                "onUpdate:modelValue": E[2] || (E[2] = (m) => C.value = m),
                 placeholder: "请输入 QQ 邮箱收到的 6 位验证码",
                 size: "large",
                 maxlength: "6",
@@ -4187,9 +4215,9 @@ const rr = /* @__PURE__ */ e.defineComponent({
             ]),
             e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
               e.createElementVNode("label", { class: "text-xs font-semibold text-slate-700 dark:text-slate-300" }, " 账号类型 "),
-              e.createVNode(v, {
+              e.createVNode(f, {
                 modelValue: i.value,
-                "onUpdate:modelValue": S[3] || (S[3] = (m) => i.value = m),
+                "onUpdate:modelValue": E[3] || (E[3] = (m) => i.value = m),
                 variant: "default-filled",
                 size: "large"
               }, {
@@ -4209,14 +4237,14 @@ const rr = /* @__PURE__ */ e.defineComponent({
                 ]),
                 _: 1
               }, 8, ["modelValue"]),
-              e.createElementVNode("p", { class: "text-[11px] leading-relaxed text-slate-400 m-0" }, e.toDisplayString(i.value === "online" ? "将通过 Mojang 官方档案核对并写入正版 UUID，请填写正版账号的游戏 ID。" : i.value === "offline" ? "将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。" : "请先确认自己使用的是正版账号还是离线账号，两种类型的 UUID 不同，选错会进不了服务器。"), 1)
+              e.createElementVNode("p", { class: "text-[11px] leading-relaxed text-slate-400 m-0" }, e.toDisplayString(i.value === "online" ? l.value?.reviewOnlineAccounts ? "将通过 Mojang 官方档案核对并写入正版 UUID，提交后需管理员审核通过才会生效。" : "将通过 Mojang 官方档案核对并写入正版 UUID，提交后立即生效。" : i.value === "offline" ? l.value?.reviewOfflineAccounts ? "将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。" : "将按离线 UUID（UUIDv3）直接写入白名单，提交后立即生效。" : "请先确认自己使用的是正版账号还是离线账号，两种类型的 UUID 不同，选错会进不了服务器。"), 1)
             ]),
             e.createElementVNode("div", { class: "flex flex-col gap-1.5" }, [
               e.createElementVNode("label", { class: "text-xs font-semibold text-slate-700 dark:text-slate-300" }, " Minecraft 游戏角色名 (Game ID) "),
               e.createElementVNode("div", { class: "flex items-center gap-3" }, [
                 e.createVNode(D, {
                   modelValue: p.value,
-                  "onUpdate:modelValue": S[4] || (S[4] = (m) => p.value = m),
+                  "onUpdate:modelValue": E[4] || (E[4] = (m) => p.value = m),
                   placeholder: "例如 Steve / Alex",
                   size: "large",
                   name: "minecraft_username_field",
@@ -4240,7 +4268,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
                     src: u.value,
                     alt: "Head",
                     class: "w-full h-full object-cover",
-                    onError: S[5] || (S[5] = (m) => w.value = !0)
+                    onError: E[5] || (E[5] = (m) => w.value = !0)
                   }, null, 40, ["src"])
                 ])) : e.createCommentVNode("", !0)
               ])
@@ -4269,7 +4297,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
       ]);
     };
   }
-}), B = /* @__PURE__ */ G(rr, [["__scopeId", "data-v-3b41de0b"]]), lr = {
+}), Z = /* @__PURE__ */ Y(rr, [["__scopeId", "data-v-82c7ca0c"]]), lr = {
   name: "MSLX.Plugin.QqWhitelist",
   version: "1.0.0",
   // 免登录独立全屏公开页面路由 (使用官方专属公共布局 PLUGINS_PUBLIC_LAYOUT)
@@ -4284,7 +4312,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
         {
           path: "",
           name: "PublicWhitelistRoot",
-          component: B,
+          component: Z,
           meta: {
             title: "自助申请白名单",
             anonymous: !0,
@@ -4294,7 +4322,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
         {
           path: ":slug",
           name: "PublicWhitelistSlug",
-          component: B,
+          component: Z,
           meta: {
             title: "自助申请白名单",
             anonymous: !0,
@@ -4313,7 +4341,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
         {
           path: "",
           name: "MslxPluginQqWhitelistPublic",
-          component: B,
+          component: Z,
           meta: {
             title: "自助申请白名单",
             anonymous: !0,
@@ -4323,7 +4351,7 @@ const rr = /* @__PURE__ */ e.defineComponent({
         {
           path: ":slug",
           name: "MslxPluginQqWhitelistPublicSlug",
-          component: B,
+          component: Z,
           meta: {
             title: "自助申请白名单",
             anonymous: !0,

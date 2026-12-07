@@ -17,6 +17,8 @@ export interface InstanceWhitelistConfig {
   reviewPassword?: string;
   clearReviewPassword?: boolean;
   hasReviewPassword: boolean;
+  reviewOnlineAccounts: boolean;
+  reviewOfflineAccounts: boolean;
   isSmtpConfigured: boolean;
 }
 
@@ -58,6 +60,8 @@ export interface PublicServerInfo {
   allowedNameRegex: string;
   hasServerIcon?: boolean;
   serverIconUrl?: string;
+  reviewOnlineAccounts?: boolean;
+  reviewOfflineAccounts?: boolean;
 }
 
 export interface ApplyWhitelistResult {

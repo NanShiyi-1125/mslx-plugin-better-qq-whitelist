@@ -248,6 +248,7 @@ public class EmailSenderService
     /// </summary>
     public static string BuildReviewHtmlTemplate(
         string serverName,
+        string accountLabel,
         string playerName,
         string uuid,
         string qq,
@@ -266,13 +267,13 @@ public class EmailSenderService
     <tr>
       <td>
         <div style=""display: inline-block; padding: 3px 8px; background-color: #fff7ed; border: 1px solid #fed7aa; border-radius: 6px; font-size: 11px; font-weight: 600; color: #c2410c; letter-spacing: 0.5px;"">
-          离线账号 · 人工审核
+          {accountLabel} · 人工审核
         </div>
         <h2 style=""margin: 12px 0 6px 0; font-size: 20px; font-weight: 700; color: #0052d9; line-height: 1.3;"">
           {serverName}
         </h2>
         <p style=""margin: 0 0 20px 0; font-size: 14px; color: #4b5563; line-height: 1.6;"">
-          有玩家以<strong>离线账号</strong>身份申请加入白名单，需要您确认后才会真正写入。请核对以下信息：
+          有玩家以<strong>{accountLabel}</strong>身份申请加入白名单，需要您确认后才会真正写入。请核对以下信息：
         </p>
         <table border=""0"" cellpadding=""7"" cellspacing=""0"" width=""100%"" style=""background-color: #f8fafc; border-radius: 8px; font-size: 13px; color: #475569; margin-bottom: 22px;"">
           <tr><td width=""96"" style=""color: #64748b;"">游戏 ID:</td><td><strong style=""color: #1f2937; font-size: 14px;"">{playerName}</strong></td></tr>
@@ -308,6 +309,7 @@ public class EmailSenderService
         SmtpConfig config,
         IEnumerable<string> toEmails,
         string serverName,
+        string accountLabel,
         string playerName,
         string uuid,
         string qq,
@@ -342,11 +344,11 @@ public class EmailSenderService
                 message.To.Add(new MailboxAddress(mail, mail));
             }
 
-            message.Subject = $"【{serverName}】离线账号白名单审核：{playerName}";
+            message.Subject = $"【{serverName}】{accountLabel}白名单审核：{playerName}";
 
             var bodyBuilder = new BodyBuilder
             {
-                HtmlBody = BuildReviewHtmlTemplate(serverName, playerName, uuid, qq, appliedAt, approveUrl, rejectUrl)
+                HtmlBody = BuildReviewHtmlTemplate(serverName, accountLabel, playerName, uuid, qq, appliedAt, approveUrl, rejectUrl)
             };
             message.Body = bodyBuilder.ToMessageBody();
 

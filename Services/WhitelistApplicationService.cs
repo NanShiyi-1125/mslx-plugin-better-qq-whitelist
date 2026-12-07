@@ -111,7 +111,9 @@ public class WhitelistApplicationService
             MaxAccountsPerQq = config.MaxAccountsPerQq,
             AllowedNameRegex = config.AllowedNameRegex,
             HasServerIcon = hasIcon,
-            ServerIconUrl = iconUrl
+            ServerIconUrl = iconUrl,
+            ReviewOnlineAccounts = config.ReviewOnlineAccounts,
+            ReviewOfflineAccounts = config.ReviewOfflineAccounts
         };
     }
 
@@ -298,11 +300,10 @@ public class WhitelistApplicationService
             };
         }
 
-        // 按账号类型取用对应的控制台指令模板
-        var commandTemplate = config.GetCommandTemplate(isOnlineAccount);
+        var needReview = isOnlineAccount ? config.ReviewOnlineAccounts : config.ReviewOfflineAccounts;
 
-        // 离线账号：不立即写入白名单，先落库为待审核并邮件通知管理员
-        if (!isOnlineAccount)
+        // 需要审核：先落库为待审核并邮件通知管理员，通过后才写入白名单
+        if (needReview)
         {
             var pendingRecord = new WhitelistRecord
             {
@@ -314,7 +315,7 @@ public class WhitelistApplicationService
                 ClientIp = clientIp,
                 Status = "PendingReview",
                 AppliedMode = (int)config.ExecutionMode,
-                IsOnlineAccount = false,
+                IsOnlineAccount = isOnlineAccount,
                 ReviewToken = Guid.NewGuid().ToString("N") + Guid.NewGuid().ToString("N"),
                 ReviewRequestedAt = DateTime.UtcNow
             };
@@ -338,15 +339,59 @@ public class WhitelistApplicationService
                 };
             }
 
+            var pendingTypeLabel = isOnlineAccount ? "正版账号" : "离线账号";
             return new ApplyWhitelistResult
             {
                 Success = true,
-                Message = "离线账号申请已提交，已邮件通知管理员审核。审核通过后白名单才会生效。",
+                Message = $"{pendingTypeLabel}申请已提交，已邮件通知管理员审核。审核通过后白名单才会生效。",
                 PlayerName = cleanName,
                 PlayerUuid = uuid,
                 Status = "PendingReview"
             };
         }
+
+        // 离线账号未开启审核：直接写入白名单（在线模式下不能用 /whitelist add）
+        if (!isOnlineAccount)
+        {
+            var offlineRes = await ApplyOfflineWhitelistAsync(config, server.Base, cleanName, uuid, isOnline);
+            if (!offlineRes.Success)
+            {
+                return new ApplyWhitelistResult { Success = false, Message = offlineRes.Message };
+            }
+
+            var offlineRecord = new WhitelistRecord
+            {
+                ServerId = config.ServerId,
+                Qq = cleanQq,
+                PlayerName = cleanName,
+                PlayerUuid = uuid,
+                CreatedAt = DateTime.UtcNow,
+                ClientIp = clientIp,
+                Status = offlineRes.Status,
+                AppliedMode = (int)config.ExecutionMode,
+                IsOnlineAccount = false
+            };
+
+            _configService.AddRecord(offlineRecord);
+            if (offlineRecord.Status == "Pending")
+            {
+                _pendingQueue.Enqueue(offlineRecord);
+            }
+
+            await NotifyApplicantAsync(offlineRecord, true, "白名单已生效，现在即可使用该游戏 ID 进服");
+            await NotifyAdminsForOnlineApplyAsync(config, publicInfo.Title, offlineRecord, offlineRecord.Status);
+
+            return new ApplyWhitelistResult
+            {
+                Success = true,
+                Message = $"恭喜，白名单申请成功！已按离线账号的 UUID 写入白名单，您现在可以使用游戏 ID '{cleanName}' 登录服务器。",
+                PlayerName = cleanName,
+                PlayerUuid = uuid,
+                Status = offlineRecord.Status
+            };
+        }
+
+        var commandTemplate = config.GetCommandTemplate(true);
 
         var finalStatus = "Active";
 
@@ -502,6 +547,7 @@ public class WhitelistApplicationService
             smtp,
             adminMails,
             serverTitle,
+            record.IsOnlineAccount ? "正版账号" : "离线账号",
             record.PlayerName,
             record.PlayerUuid,
             record.Qq,
@@ -583,6 +629,58 @@ public class WhitelistApplicationService
         return await ReviewRecordAsync(record, approve);
     }
 
+    /// <summary>
+    /// 把离线账号写入白名单：优先使用自定义离线指令模板（如 EasyWhitelist），
+    /// 未配置或执行失败时直接改写 whitelist.json 并让服务端重载
+    /// </summary>
+    private async Task<(bool Success, string Message, string Status)> ApplyOfflineWhitelistAsync(
+        InstanceWhitelistConfig config,
+        string serverBasePath,
+        string username,
+        string uuid,
+        bool serverRunning)
+    {
+        if (!serverRunning && config.ExecutionMode == WhitelistExecutionMode.OnlineOnly)
+        {
+            return (false, "服务器当前离线，无法下发指令，请开机后再试", "");
+        }
+
+        var offlineTemplate = config.GetCommandTemplate(false);
+        var isVanillaWhitelist = offlineTemplate
+            .TrimStart()
+            .StartsWith("whitelist add", StringComparison.OrdinalIgnoreCase);
+
+        if (!isVanillaWhitelist && serverRunning)
+        {
+            _commandExecutor.ExecuteAddCommand(config.ServerId, offlineTemplate, username, uuid);
+
+            // 给服务端一点时间落盘，再确认是否真的写进了文件
+            await Task.Delay(800);
+            var written = _fileWriter.ReadWhitelist(serverBasePath)
+                .Any(x => string.Equals(x.Name, username, StringComparison.OrdinalIgnoreCase));
+
+            if (written)
+            {
+                return (true, "白名单已生效", "Active");
+            }
+        }
+
+        var fileRes = _fileWriter.AddPlayer(serverBasePath, username, uuid);
+        if (!fileRes.Success)
+        {
+            return (false, fileRes.Message, "");
+        }
+
+        if (serverRunning && !_commandExecutor.ExecuteReload(config.ServerId))
+        {
+            // 重载失败必须回滚：否则服务端停机时会用内存里的旧名单覆盖掉这条记录
+            _fileWriter.RemovePlayer(serverBasePath, username);
+            return (false, "白名单文件已写入，但服务端重载失败，已回滚，请稍后重试", "");
+        }
+
+        return (true, "白名单已生效", "Active");
+    }
+
     private async Task<(bool Success, string Message)> ReviewRecordAsync(WhitelistRecord record, bool approve)
     {
         if (!approve)
@@ -616,56 +714,19 @@ public class WhitelistApplicationService
             return (false, $"角色 {record.PlayerName} 已在白名单中，本次申请已自动驳回");
         }
 
-        // 离线账号：不能走 /whitelist add（在线模式下会按正版档案解析名字），
-        // 优先用玩家自己配置的离线指令模板（如 EasyWhitelist），失败或未配置时直接改写 whitelist.json 再重载
+        // 离线账号：不能走 /whitelist add（在线模式下会按正版档案解析名字）
         if (!record.IsOnlineAccount)
         {
-            var offlineRunning = IsServerOnline(record.ServerId);
-            if (!offlineRunning && config.ExecutionMode == WhitelistExecutionMode.OnlineOnly)
+            var offlineApplied = await ApplyOfflineWhitelistAsync(
+                config,
+                server.Base,
+                record.PlayerName,
+                record.PlayerUuid,
+                IsServerOnline(record.ServerId));
+
+            if (!offlineApplied.Success)
             {
-                return (false, "服务器当前离线，无法下发指令，请开机后再审核通过");
-            }
-
-            var offlineTemplate = config.GetCommandTemplate(false);
-            var isVanillaWhitelist = offlineTemplate
-                .TrimStart()
-                .StartsWith("whitelist add", StringComparison.OrdinalIgnoreCase);
-
-            // 装了 EasyWhitelist 这类按名字处理白名单的模组时，优先按玩家配置的模板下发
-            if (!isVanillaWhitelist && offlineRunning)
-            {
-                _commandExecutor.ExecuteAddCommand(
-                    record.ServerId,
-                    offlineTemplate,
-                    record.PlayerName,
-                    record.PlayerUuid);
-
-                // 给服务端一点时间落盘，再确认是否真的写进了文件
-                await Task.Delay(800);
-                var written = _fileWriter.ReadWhitelist(server.Base)
-                    .Any(x => string.Equals(x.Name, record.PlayerName, StringComparison.OrdinalIgnoreCase));
-
-                if (written)
-                {
-                    record.Status = "Active";
-                    record.ReviewToken = "";
-                    _configService.UpdateRecord(record);
-                    await NotifyApplicantAsync(record, true, "已通过审核，白名单已生效，现在即可进服");
-                    return (true, $"已通过 {record.PlayerName} 的离线账号申请，白名单已生效");
-                }
-            }
-
-            var offlineFileRes = _fileWriter.AddPlayer(server.Base, record.PlayerName, record.PlayerUuid);
-            if (!offlineFileRes.Success)
-            {
-                return (false, offlineFileRes.Message);
-            }
-
-            if (offlineRunning && !_commandExecutor.ExecuteReload(record.ServerId))
-            {
-                // 重载失败必须回滚：否则服务端停机时会用内存里的旧名单覆盖掉这条记录
-                _fileWriter.RemovePlayer(server.Base, record.PlayerName);
-                return (false, "白名单文件已写入，但服务端重载失败，已回滚，请稍后重试");
+                return (false, offlineApplied.Message);
             }
 
             record.Status = "Active";

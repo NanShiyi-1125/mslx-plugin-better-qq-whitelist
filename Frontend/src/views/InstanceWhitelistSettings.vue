@@ -62,6 +62,8 @@ const formData = ref<InstanceWhitelistConfig>({
   reviewPassword: '',
   clearReviewPassword: false,
   hasReviewPassword: false,
+  reviewOnlineAccounts: false,
+  reviewOfflineAccounts: true,
   isSmtpConfigured: false,
 });
 
@@ -128,6 +130,8 @@ const loadConfig = async () => {
         reviewPassword: '',
         clearReviewPassword: false,
         hasReviewPassword: res.hasReviewPassword ?? false,
+        reviewOnlineAccounts: res.reviewOnlineAccounts ?? false,
+        reviewOfflineAccounts: res.reviewOfflineAccounts ?? true,
         isSmtpConfigured: res.isSmtpConfigured ?? false,
       };
     }
@@ -453,12 +457,32 @@ const tableColumns = [
         </div>
       </div>
 
+      <!-- 审核开关 -->
+      <div class="flex flex-col md:flex-row md:items-start justify-between p-3 md:p-4 border-b border-dashed border-[var(--td-component-border)] hover:bg-[var(--td-bg-color-secondarycontainer)] transition-colors rounded-xl">
+        <div class="flex-1 pr-0 md:pr-8 mb-3 md:mb-0 min-w-[200px]">
+          <div class="text-sm font-medium text-[var(--td-text-color-primary)] leading-snug">申请审核开关</div>
+          <div class="text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed">
+            分别控制两类账号是否需要管理员确认。关闭审核表示申请提交后直接写入白名单，并给管理员发一封知会邮件；开启审核则只发待审核记录，管理员在处理前不会写入。
+          </div>
+        </div>
+        <div class="w-full md:w-[340px] shrink-0 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-[var(--td-text-color-secondary)]">正版账号需审核</span>
+            <t-switch v-model="formData.reviewOnlineAccounts" size="large" />
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-xs text-[var(--td-text-color-secondary)]">离线账号需审核</span>
+            <t-switch v-model="formData.reviewOfflineAccounts" size="large" />
+          </div>
+        </div>
+      </div>
+
       <!-- 离线审核口令 -->
       <div class="flex flex-col md:flex-row md:items-start justify-between p-3 md:p-4 border-b border-dashed border-[var(--td-component-border)] hover:bg-[var(--td-bg-color-secondarycontainer)] transition-colors rounded-xl">
         <div class="flex-1 pr-0 md:pr-8 mb-3 md:mb-0 min-w-[200px]">
           <div class="text-sm font-medium text-[var(--td-text-color-primary)] leading-snug">离线审核口令</div>
           <div class="text-xs text-[var(--td-text-color-secondary)] mt-1 leading-relaxed">
-            设置后，邮件里的通过/驳回链接只会打开确认页，必须输入该口令才会真正执行，避免邮箱被盗或链接被转发后直接放行。留空表示不修改已设置的口令。
+            设置后，邮件里的通过/驳回链接只会打开确认页，必须输入该口令才会执行，避免邮箱被盗或链接被转发后直接放行。在面板的申请记录里点通过/驳回不需要口令。留空表示不修改已设置的口令。
           </div>
         </div>
         <div class="w-full md:w-[340px] shrink-0 flex flex-col gap-2">

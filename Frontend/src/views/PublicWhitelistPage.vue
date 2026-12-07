@@ -420,9 +420,13 @@ const handleReset = () => {
           </t-radio-group>
           <p class="text-[11px] leading-relaxed text-slate-400 m-0">
             {{ inputAccountType === 'online'
-              ? '将通过 Mojang 官方档案核对并写入正版 UUID，请填写正版账号的游戏 ID。'
+              ? (serverInfo?.reviewOnlineAccounts
+                  ? '将通过 Mojang 官方档案核对并写入正版 UUID，提交后需管理员审核通过才会生效。'
+                  : '将通过 Mojang 官方档案核对并写入正版 UUID，提交后立即生效。')
               : inputAccountType === 'offline'
-                ? '将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。'
+                ? (serverInfo?.reviewOfflineAccounts
+                    ? '将按离线 UUID（UUIDv3）提交，需管理员审核通过后才会写入白名单。'
+                    : '将按离线 UUID（UUIDv3）直接写入白名单，提交后立即生效。')
                 : '请先确认自己使用的是正版账号还是离线账号，两种类型的 UUID 不同，选错会进不了服务器。' }}
           </p>
         </div>

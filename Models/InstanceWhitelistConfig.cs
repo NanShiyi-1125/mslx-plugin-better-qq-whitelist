@@ -114,6 +114,16 @@ public class InstanceWhitelistConfig
     public string ReviewPasswordHash { get; set; } = "";
 
     /// <summary>
+    /// 正版账号申请是否需要管理员审核（默认关闭，即时生效并知会管理员）
+    /// </summary>
+    public bool ReviewOnlineAccounts { get; set; } = false;
+
+    /// <summary>
+    /// 离线账号申请是否需要管理员审核（默认开启）
+    /// </summary>
+    public bool ReviewOfflineAccounts { get; set; } = true;
+
+    /// <summary>
     /// 按账号类型取用对应的控制台指令模板，未单独配置时回退到通用模板
     /// </summary>
     public string GetCommandTemplate(bool isOnlineAccount)

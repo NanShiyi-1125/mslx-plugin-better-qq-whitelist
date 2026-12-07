@@ -61,6 +61,8 @@ public class WhitelistController : ControllerBase
                 ReviewEmail = config.ReviewEmail,
                 HybridServer = config.HybridServer,
                 HasReviewPassword = !string.IsNullOrWhiteSpace(config.ReviewPasswordHash),
+                ReviewOnlineAccounts = config.ReviewOnlineAccounts,
+                ReviewOfflineAccounts = config.ReviewOfflineAccounts,
                 IsSmtpConfigured = _configService.IsSmtpConfigured()
             };
 
