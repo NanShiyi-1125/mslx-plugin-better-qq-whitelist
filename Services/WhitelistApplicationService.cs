@@ -594,14 +594,43 @@ public class WhitelistApplicationService
             return (false, $"角色 {record.PlayerName} 已在白名单中，本次申请已自动驳回");
         }
 
-        // 离线账号一律直接改写 whitelist.json 再让服务端重载
-        // 不能走 /whitelist add：在线模式下该指令会按正版档案解析名字，离线账号拿不到正确 UUID，甚至直接失败
+        // 离线账号：不能走 /whitelist add（在线模式下会按正版档案解析名字），
+        // 优先用玩家自己配置的离线指令模板（如 EasyWhitelist），失败或未配置时直接改写 whitelist.json 再重载
         if (!record.IsOnlineAccount)
         {
             var offlineRunning = IsServerOnline(record.ServerId);
             if (!offlineRunning && config.ExecutionMode == WhitelistExecutionMode.OnlineOnly)
             {
                 return (false, "服务器当前离线，无法下发指令，请开机后再审核通过");
+            }
+
+            var offlineTemplate = config.GetCommandTemplate(false);
+            var isVanillaWhitelist = offlineTemplate
+                .TrimStart()
+                .StartsWith("whitelist add", StringComparison.OrdinalIgnoreCase);
+
+            // 装了 EasyWhitelist 这类按名字处理白名单的模组时，优先按玩家配置的模板下发
+            if (!isVanillaWhitelist && offlineRunning)
+            {
+                _commandExecutor.ExecuteAddCommand(
+                    record.ServerId,
+                    offlineTemplate,
+                    record.PlayerName,
+                    record.PlayerUuid);
+
+                // 给服务端一点时间落盘，再确认是否真的写进了文件
+                await Task.Delay(800);
+                var written = _fileWriter.ReadWhitelist(server.Base)
+                    .Any(x => string.Equals(x.Name, record.PlayerName, StringComparison.OrdinalIgnoreCase));
+
+                if (written)
+                {
+                    record.Status = "Active";
+                    record.ReviewToken = "";
+                    _configService.UpdateRecord(record);
+                    await NotifyApplicantAsync(record, true, "已通过审核，白名单已生效，现在即可进服");
+                    return (true, $"已通过 {record.PlayerName} 的离线账号申请，白名单已生效");
+                }
             }
 
             var offlineFileRes = _fileWriter.AddPlayer(server.Base, record.PlayerName, record.PlayerUuid);
