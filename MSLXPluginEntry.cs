@@ -15,15 +15,15 @@ public class MSLXPluginEntry : IPlugin
     public static MSLXPluginEntry Instance { get; private set; } = null!;
 
     public string Id => "mslx-plugin-qq-whitelist";
-    public string Name => "自助QQ申请白名单";
-    public string Description => "基于 QQ 邮箱所有权验证的 Minecraft 实例自助网页白名单申请插件，支持多实例独立配置与全局发信策略";
-    public string Version => "1.3.0";
+    public string Name => "更好的自助QQ申请白名单";
+    public string Description => "基于 QQ 邮箱所有权验证的 Minecraft 自助网页白名单申请插件，支持正版与离线账号分开审核、多实例独立配置与全局发信策略";
+    public string Version => "1.3.1";
     public string Icon => "icon.png";
     public bool HasPublicPages => true;
     public string MinSDKVersion => "1.7.6";
     public string Developer => "xiaoyu";
-    public string AuthorUrl => "https://github.com/luluxiaoyu/mslx-plugin-qq-whitelist";
-    public string PluginUrl => "https://mslx-plugins.mslmc.net/plugins/mslx-plugin-qq-whitelist";
+    public string AuthorUrl => "https://github.com/NanShiyi-1125/mslx-plugin-better-qq-whitelist";
+    public string PluginUrl => "https://github.com/NanShiyi-1125/mslx-plugin-better-qq-whitelist";
     public PluginMultiNodeSupport SupportsMultiNode => PluginMultiNodeSupport.Supported;
 
     public IServiceProvider ServiceProvider { get; private set; } = null!;
