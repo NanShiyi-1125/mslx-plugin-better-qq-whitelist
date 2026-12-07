@@ -65,14 +65,33 @@ public class WhitelistCommandExecutor
     /// <summary>
     /// 向运行中的实例下发移除白名单指令
     /// </summary>
-    public bool ExecuteRemoveCommand(uint serverId, string username)
+    public bool ExecuteRemoveCommand(uint serverId, string template, string username, string uuid)
     {
         var consoleService = GetConsoleService();
         if (consoleService == null) return false;
 
-        var success = consoleService.SendCommand(serverId, $"whitelist remove {username}");
+        var cmdTemplate = string.IsNullOrWhiteSpace(template) ? "whitelist remove {username}" : template;
+        var rendered = cmdTemplate
+            .Replace("{username}", username)
+            .Replace("{uuid}", uuid ?? "");
+
+        var lines = rendered.Split(new[] { '\r', '\n', ';' }, StringSplitOptions.RemoveEmptyEntries);
+        var allSuccess = true;
+
+        foreach (var line in lines)
+        {
+            var cmd = line.Trim();
+            if (string.IsNullOrWhiteSpace(cmd)) continue;
+
+            if (!consoleService.SendCommand(serverId, cmd))
+            {
+                allSuccess = false;
+                SDK.MSLX.Logger.Warn($"[QqWhitelist] 向实例 {serverId} 下发移除指令 '{cmd}' 失败");
+            }
+        }
+
         consoleService.SendCommand(serverId, "whitelist reload");
-        return success;
+        return allSuccess;
     }
 
     /// <summary>

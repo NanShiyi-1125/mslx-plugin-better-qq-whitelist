@@ -445,15 +445,37 @@ public class WhitelistApplicationService
         var server = SDK.MSLX.Config.Servers.GetServer(serverId);
         if (server != null)
         {
+            var config = _configService.GetInstanceConfig(serverId);
+            var removeTemplate = DeriveRemoveTemplate(config.GetCommandTemplate(target.IsOnlineAccount));
             var isOnline = IsServerOnline(serverId);
+
+            // 先删文件：即使指令执行或重载失败，重启后也不会被内存里的旧名单写回
+            _fileWriter.RemovePlayer(server.Base, target.PlayerName);
+
             if (isOnline)
             {
-                _commandExecutor.ExecuteRemoveCommand(serverId, target.PlayerName);
+                _commandExecutor.ExecuteRemoveCommand(serverId, removeTemplate, target.PlayerName, target.PlayerUuid);
             }
-            _fileWriter.RemovePlayer(server.Base, target.PlayerName);
         }
 
         return _configService.RemoveRecord(serverId, recordId);
+    }
+
+    /// <summary>
+    /// 由「添加」模板推导出「移除」模板，保证正版与离线各自用对应的插件指令
+    /// 例如 easywhitelist add {username} -> easywhitelist remove {username}
+    /// </summary>
+    private static string DeriveRemoveTemplate(string? addTemplate)
+    {
+        var template = (addTemplate ?? "").Trim();
+        var idx = template.IndexOf("add", StringComparison.OrdinalIgnoreCase);
+        if (idx >= 0)
+        {
+            var candidate = template[..idx] + "remove" + template[(idx + 3)..];
+            if (candidate.Contains("{username}", StringComparison.OrdinalIgnoreCase)) return candidate;
+        }
+
+        return "whitelist remove {username}";
     }
 
     /// <summary>
