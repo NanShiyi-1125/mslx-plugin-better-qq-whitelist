@@ -74,4 +74,15 @@ public class WhitelistCommandExecutor
         consoleService.SendCommand(serverId, "whitelist reload");
         return success;
     }
+
+    /// <summary>
+    /// 让运行中的实例重新加载 whitelist.json（用于直接改写文件后的同步）
+    /// </summary>
+    public bool ExecuteReload(uint serverId)
+    {
+        var consoleService = GetConsoleService();
+        if (consoleService == null) return false;
+
+        return consoleService.SendCommand(serverId, "whitelist reload");
+    }
 }

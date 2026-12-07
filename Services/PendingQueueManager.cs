@@ -132,16 +132,30 @@ public class PendingQueueManager
             {
                 try
                 {
-                    // 按记录声明的账号类型取用对应指令模板（正版 / 离线）
-                    var config = QqWhitelistConfigService.Instance.GetInstanceConfig(record.ServerId);
-                    var template = config.GetCommandTemplate(record.IsOnlineAccount);
+                    if (!record.IsOnlineAccount)
+                    {
+                        // 离线账号不能用 /whitelist add（会按正版档案解析），直接写入文件后重载
+                        var server = SDK.MSLX.Config.Servers.GetServer(record.ServerId);
+                        if (server != null)
+                        {
+                            var writer = new WhitelistFileWriter();
+                            writer.AddPlayer(server.Base, record.PlayerName, record.PlayerUuid);
+                            _commandExecutor.ExecuteReload(record.ServerId);
+                        }
+                    }
+                    else
+                    {
+                        // 按记录声明的账号类型取用对应指令模板（正版 / 离线）
+                        var config = QqWhitelistConfigService.Instance.GetInstanceConfig(record.ServerId);
+                        var template = config.GetCommandTemplate(true);
 
-                    _commandExecutor.ExecuteAddCommand(
-                        record.ServerId,
-                        template,
-                        record.PlayerName,
-                        record.PlayerUuid
-                    );
+                        _commandExecutor.ExecuteAddCommand(
+                            record.ServerId,
+                            template,
+                            record.PlayerName,
+                            record.PlayerUuid
+                        );
+                    }
                     record.Status = "Active";
                     processedList.Add(record);
                     SDK.MSLX.Logger.Info($"[QqWhitelist] 成功为玩家 '{record.PlayerName}' 自动补发白名单指令");
