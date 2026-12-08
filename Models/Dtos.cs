@@ -112,3 +112,11 @@ public class ApplyWhitelistResult
     public string PlayerUuid { get; set; } = "";
     public string Status { get; set; } = "Active";
 }
+
+/// <summary>
+/// 管理员审核操作请求（驳回时可附带理由）
+/// </summary>
+public class ReviewActionRequest
+{
+    public string Reason { get; set; } = "";
+}

@@ -46,6 +46,7 @@ export interface WhitelistRecord {
   status: 'Active' | 'Pending' | 'Revoked' | string;
   appliedMode: number;
   isOnlineAccount: boolean;
+  rejectReason?: string;
 }
 
 export interface PublicServerInfo {

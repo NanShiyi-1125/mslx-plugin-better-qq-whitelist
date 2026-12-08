@@ -29,10 +29,36 @@ public class WhitelistController : ControllerBase
         if (!string.IsNullOrWhiteSpace(forwarded))
         {
             var ip = forwarded.Split(',')[0].Trim();
-            if (!string.IsNullOrWhiteSpace(ip)) return ip;
+            if (!string.IsNullOrWhiteSpace(ip)) return NormalizeIp(ip);
         }
 
-        return HttpContext.Connection.RemoteIpAddress?.ToString() ?? "127.0.0.1";
+        return NormalizeIp(HttpContext.Connection.RemoteIpAddress?.ToString() ?? "127.0.0.1");
+    }
+
+    /// <summary>
+    /// 把 IPv4 映射地址（::ffff:1.2.3.4）还原为普通 IPv4，避免记录里出现 IPv6 写法
+    /// </summary>
+    private static string NormalizeIp(string ip)
+    {
+        if (string.IsNullOrWhiteSpace(ip)) return ip;
+
+        var clean = ip.Trim();
+        if (clean.StartsWith("[") && clean.EndsWith("]"))
+        {
+            clean = clean[1..^1];
+        }
+
+        if (System.Net.IPAddress.TryParse(clean, out var address))
+        {
+            if (address.IsIPv4MappedToIPv6)
+            {
+                return address.MapToIPv4().ToString();
+            }
+
+            return address.ToString();
+        }
+
+        return clean;
     }
 
     #region 管理端接口 (需要管理权限)
@@ -193,10 +219,11 @@ public class WhitelistController : ControllerBase
                 r.PlayerName,
                 r.PlayerUuid,
                 CreatedAt = r.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss"),
-                r.ClientIp,
+                ClientIp = NormalizeIp(r.ClientIp),
                 r.Status,
                 r.AppliedMode,
-                r.IsOnlineAccount
+                r.IsOnlineAccount,
+                r.RejectReason
             });
             return Ok(new { code = 200, data = dtos, message = "获取成功" });
         }
@@ -248,11 +275,11 @@ public class WhitelistController : ControllerBase
     /// 管理端：驳回离线账号申请
     /// </summary>
     [HttpPost("review/{serverId}/{recordId}/reject")]
-    public async Task<IActionResult> RejectReview(uint serverId, string recordId)
+    public async Task<IActionResult> RejectReview(uint serverId, string recordId, [FromBody] ReviewActionRequest? request)
     {
         try
         {
-            var (success, message) = await _applicationService.ReviewByIdAsync(serverId, recordId, false);
+            var (success, message) = await _applicationService.ReviewByIdAsync(serverId, recordId, false, request?.Reason);
             return success
                 ? Ok(new { code = 200, message })
                 : BadRequest(new { code = 400, message });

@@ -109,10 +109,12 @@ export async function approveWhitelistRecord(
 export async function rejectWhitelistRecord(
   serverId: number,
   recordId: string,
+  reason: string = '',
   client: HttpClient = defaultRequest
 ): Promise<string> {
   const res: any = await client.post({
     url: `${BASE_URL}/review/${serverId}/${recordId}/reject`,
+    data: { reason },
   });
   return res?.message || '已驳回该申请';
 }

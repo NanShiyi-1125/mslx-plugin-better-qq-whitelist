@@ -205,13 +205,35 @@ const handleApproveRecord = async (record: WhitelistRecord) => {
   }
 };
 
-const handleRejectRecord = async (record: WhitelistRecord) => {
+const rejectDialogVisible = ref(false);
+const rejectReason = ref('');
+const rejectTarget = ref<WhitelistRecord | null>(null);
+const rejecting = ref(false);
+
+const handleRejectRecord = (record: WhitelistRecord) => {
+  rejectTarget.value = record;
+  rejectReason.value = '';
+  rejectDialogVisible.value = true;
+};
+
+const confirmRejectRecord = async () => {
+  if (!rejectTarget.value) return;
+
+  rejecting.value = true;
   try {
-    const msg = await rejectWhitelistRecord(currentServerId.value, record.id, httpClient);
+    const msg = await rejectWhitelistRecord(
+      currentServerId.value,
+      rejectTarget.value.id,
+      rejectReason.value.trim(),
+      httpClient
+    );
     MessagePlugin.success(msg);
+    rejectDialogVisible.value = false;
     await loadRecords();
   } catch (err: any) {
     MessagePlugin.error(err?.message || '驳回失败');
+  } finally {
+    rejecting.value = false;
   }
 };
 
@@ -606,7 +628,9 @@ const tableColumns = [
             <t-tag v-if="row.status === 'Active'" theme="success" variant="light" size="small">生效中</t-tag>
             <t-tag v-else-if="row.status === 'Pending'" theme="warning" variant="light" size="small">待生效</t-tag>
             <t-tag v-else-if="row.status === 'PendingReview'" theme="warning" variant="outline" size="small">待审核</t-tag>
-            <t-tag v-else-if="row.status === 'Rejected'" theme="danger" variant="light" size="small">已驳回</t-tag>
+            <t-tooltip v-else-if="row.status === 'Rejected'" :content="row.rejectReason || '未填写驳回理由'">
+              <t-tag theme="danger" variant="light" size="small">已驳回</t-tag>
+            </t-tooltip>
             <t-tag v-else theme="default" variant="light" size="small">已撤销</t-tag>
           </template>
           <template #action="{ row }">
@@ -642,6 +666,26 @@ const tableColumns = [
         </t-button>
       </div>
     </t-loading>
+
+    <!-- 驳回理由弹窗 -->
+    <t-dialog
+      v-model:visible="rejectDialogVisible"
+      header="驳回申请"
+      width="440px"
+      :confirm-btn="{ content: '确认驳回', theme: 'danger', loading: rejecting }"
+      cancel-btn="取消"
+      @confirm="confirmRejectRecord"
+    >
+      <div class="text-xs text-[var(--td-text-color-secondary)] mb-2 leading-relaxed">
+        驳回理由可以不填；填写后会随结果通知邮件一起发给申请人。
+      </div>
+      <t-textarea
+        v-model="rejectReason"
+        :autosize="{ minRows: 3, maxRows: 5 }"
+        maxlength="200"
+        placeholder="例如：游戏 ID 与申请人不符，请联系管理员核对"
+      />
+    </t-dialog>
 
     <!-- 发信策略弹窗 -->
     <smtp-settings-dialog ref="smtpDialogRef" @saved="handleSmtpSaved" />

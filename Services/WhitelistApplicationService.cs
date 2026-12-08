@@ -587,7 +587,7 @@ public class WhitelistApplicationService
         return !string.IsNullOrWhiteSpace(config.ReviewPasswordHash);
     }
 
-    public async Task<(bool Success, string Message)> ReviewByTokenAsync(string? token, bool approve, string? password)
+    public async Task<(bool Success, string Message)> ReviewByTokenAsync(string? token, bool approve, string? password, string? reason = null)
     {
         if (string.IsNullOrWhiteSpace(token))
         {
@@ -614,19 +614,19 @@ public class WhitelistApplicationService
             return (false, "审核口令错误，本次审核未执行");
         }
 
-        return await ReviewRecordAsync(record, approve);
+        return await ReviewRecordAsync(record, approve, reason);
     }
 
     /// <summary>
     /// 管理员在面板中按记录 ID 处理离线账号申请
     /// </summary>
-    public async Task<(bool Success, string Message)> ReviewByIdAsync(uint serverId, string recordId, bool approve)
+    public async Task<(bool Success, string Message)> ReviewByIdAsync(uint serverId, string recordId, bool approve, string? reason = null)
     {
         var record = _configService.GetRecordsByServerId(serverId).FirstOrDefault(x => x.Id == recordId);
         if (record == null) return (false, "目标记录不存在");
         if (record.Status != "PendingReview") return (false, "该申请不是待审核状态");
 
-        return await ReviewRecordAsync(record, approve);
+        return await ReviewRecordAsync(record, approve, reason);
     }
 
     /// <summary>
@@ -681,14 +681,21 @@ public class WhitelistApplicationService
         return (true, "白名单已生效", "Active");
     }
 
-    private async Task<(bool Success, string Message)> ReviewRecordAsync(WhitelistRecord record, bool approve)
+    private async Task<(bool Success, string Message)> ReviewRecordAsync(WhitelistRecord record, bool approve, string? reason = null)
     {
         if (!approve)
         {
+            var cleanReason = (reason ?? "").Trim();
             record.Status = "Rejected";
             record.ReviewToken = "";
+            record.RejectReason = cleanReason;
             _configService.UpdateRecord(record);
-            await NotifyApplicantAsync(record, false, "管理员审核后未通过，如有疑问请联系服务器管理员");
+            await NotifyApplicantAsync(
+                record,
+                false,
+                string.IsNullOrWhiteSpace(cleanReason)
+                    ? "管理员审核后未通过，如有疑问请联系服务器管理员"
+                    : $"驳回理由：{cleanReason}");
             return (true, $"已驳回玩家 {record.PlayerName} 的离线账号申请");
         }
 

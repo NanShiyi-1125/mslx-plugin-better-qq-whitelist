@@ -37,4 +37,9 @@ public class WhitelistRecord
     /// 待审核申请的提交时间（UTC），用于审核邮件展示与过期判断
     /// </summary>
     public DateTime? ReviewRequestedAt { get; set; }
+
+    /// <summary>
+    /// 驳回理由（可选），会随结果通知邮件发送给申请人
+    /// </summary>
+    public string RejectReason { get; set; } = "";
 }
